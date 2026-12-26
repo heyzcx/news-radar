@@ -69,3 +69,7 @@ npm run preview
 综合新闻增加网易新闻热门（netease）、凤凰新闻热点（ifeng）和财联社热门文章（cls，显示阅读数）。静态采集优先请求掘金文章热榜与快手首页，快手直采不可用时尝试 [米给热榜](https://hot.migei.com/) 半小时内的排名，再使用公开存档。小红书在没有近期有效榜单时，对比 XTikAPI 与 [OneFeedAPI](https://onefeedapi.com/zh/tools/hot-search/xiaohongshu/) 的公开日榜，保留较新的采集结果。日榜按实际采集时间标注。
 
 主站在雷达可见时每五分钟分别检查 data/kuaishou.json、data/juejin.json 与 data/rednote.json。接口由 lovejym-home Worker 提供，独立于 GitHub Pages 的静态构建。隐藏来源不会发请求，空响应不会覆盖旧榜。每张卡片的采集时间反映该榜实际数据，页面顶部时间是整包静态数据的构建基准。五分钟是检查间隔，来源可能较慢或限流。
+
+### 财经与新闻
+
+综合新闻增加新浪新闻首页要闻。财经分类集中呈现财联社、华尔街见闻、金十数据中文快讯、东方财富要闻、雪球热门股。华尔街见闻优先展示日榜及阅读数，官方日榜不可用时改用首页资讯。雪球使用 [NoobClaw](https://noobclaw.com/cn/hot-topics/) 当日或前一日日榜，仅标示日期，链接到雪球站内搜索。榜单只表示关注度。开关键为 sina、wallstreetcn、jin10、eastmoney、xueqiu。

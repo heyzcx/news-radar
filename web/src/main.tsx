@@ -41,7 +41,7 @@ type Digest = {
   items: PickStory[];
 };
 type Board = {
-  origin?: "direct" | "hub" | "migei" | "onefeed";
+  origin?: "direct" | "hub" | "migei" | "onefeed" | "noobclaw";
   name: string;
   key: string;
   status: string;
@@ -86,6 +86,10 @@ const metrics: Record<string, string> = {
   hupu: "回复",
   netease: "热门顺序",
   ifeng: "热点顺序",
+  sina: "首页要闻",
+  jin10: "中文快讯",
+  eastmoney: "财经要闻",
+  xueqiu: "热门股",
   cls: "阅读",
   baidu: "热度",
   toutiao: "热度",
@@ -111,6 +115,11 @@ const colors: Record<string, string> = {
   掘金: "#1e80ff",
   网易新闻: "#db3036",
   凤凰新闻: "#cc621b",
+  新浪新闻: "#df3941",
+  华尔街见闻: "#235384",
+  金十数据: "#bd7617",
+  东方财富: "#ed5922",
+  雪球: "#087cd0",
   财联社: "#28569e",
   百度热搜: "#3455ef",
   今日头条: "#e83a34",
@@ -144,6 +153,11 @@ function Source({ name }: { name: string }) {
             掘金: "掘",
             网易新闻: "易",
             凤凰新闻: "凤",
+            新浪新闻: "新",
+            华尔街见闻: "见",
+            金十数据: "金",
+            东方财富: "东",
+            雪球: "雪",
             财联社: "财",
             百度热搜: "百",
             今日头条: "头",
@@ -240,7 +254,8 @@ function Landscape() {
 }
 const groups: Record<string, string[]> = {
   全网热搜: ["baidu", "weibo", "zhihu"],
-  综合新闻: ["toutiao", "tencent", "thepaper", "netease", "ifeng", "cls"],
+  综合新闻: ["toutiao", "tencent", "thepaper", "netease", "ifeng", "sina"],
+  财经: ["cls", "wallstreetcn", "jin10", "eastmoney", "xueqiu"],
   视频生活: ["xiaohongshu", "douyin", "kuaishou", "bilibili"],
   社区讨论: ["tieba", "douban", "hupu", "v2ex"],
   国内科技: ["kr", "ithome", "sspai", "juejin"],
@@ -264,8 +279,10 @@ function Ranking({
     .map((r, i) => ({ r, rank: i + 1 }))
     .filter(({ r }) => match(r));
   const hub = b.origin !== "direct" && ["juejin", "kuaishou"].includes(b.key);
-  const shared = hub || ["weibo", "douyin", "xiaohongshu"].includes(b.key);
-  const archive = b.items[0]?.category === "日榜";
+  const stocks = b.key === "xueqiu";
+  const shared =
+    stocks || hub || ["weibo", "douyin", "xiaohongshu"].includes(b.key);
+  const archive = stocks || b.items[0]?.category === "日榜";
   const label =
     b.status === "fallback"
       ? "历史快照"
@@ -288,19 +305,23 @@ function Ranking({
         <span className="groupname">{category(b.key)}</span>
       </div>
       <small className="rankmeta">
-        <time>{time(b.updated_at)}</time> ·{" "}
+        <time>{stocks ? b.updated_at.slice(0, 10) : time(b.updated_at)}</time> ·{" "}
         {shared ? (
           <a
             href={
-              b.origin === "migei"
-                ? "https://hot.migei.com/"
-                : b.origin === "onefeed"
-                  ? "https://onefeedapi.com/zh/tools/hot-search/xiaohongshu/"
-                  : hub
-                    ? "https://github.com/cxyfreedom/website-hot-hub"
-                    : archive
-                      ? "https://xtikapi.com/zh/trends/xiaohongshu"
-                      : "https://github.com/solarhell/hot-search-crawler"
+              stocks
+                ? "https://noobclaw.com/cn/hot-topics/" +
+                  b.updated_at.slice(0, 10) +
+                  "/"
+                : b.origin === "migei"
+                  ? "https://hot.migei.com/"
+                  : b.origin === "onefeed"
+                    ? "https://onefeedapi.com/zh/tools/hot-search/xiaohongshu/"
+                    : hub
+                      ? "https://github.com/cxyfreedom/website-hot-hub"
+                      : archive
+                        ? "https://xtikapi.com/zh/trends/xiaohongshu"
+                        : "https://github.com/solarhell/hot-search-crawler"
             }
             target="_blank"
             rel="noreferrer"
@@ -311,7 +332,14 @@ function Ranking({
         ) : (
           label
         )}{" "}
-        · {metrics[b.key] ?? "订阅顺序"}
+        ·{" "}
+        {b.key === "wallstreetcn"
+          ? b.items[0]?.hot_score != null
+            ? "日榜阅读"
+            : "首页资讯"
+          : b.key === "kuaishou" && b.items.some((r) => r.hot_score != null)
+            ? "热度"
+            : (metrics[b.key] ?? "订阅顺序")}
       </small>
       {list.slice(0, full ? list.length : 6).map(({ r, rank }) => (
         <a

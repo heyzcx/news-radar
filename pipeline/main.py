@@ -40,7 +40,7 @@ def get(url):
 
 
 def collect(key):
-    path = CACHE/(key+('-v4' if key in ('kuaishou','xiaohongshu') else '-v3' if key=='juejin' else '')+'.json')
+    path = CACHE/(key+('-v5' if key=='kuaishou' else '-v4' if key=='xiaohongshu' else '-v3' if key=='juejin' else '')+'.json')
     state = read(path,{})
     fallback = state.get('board') or previous.get(key) or seed.get(key)
     now = time.time()

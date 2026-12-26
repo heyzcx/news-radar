@@ -267,7 +267,7 @@ footer a {
 }
 @media (max-width: 580px) {
   .filters button:first-child {
-    grid-column: span 2;
+    grid-column: auto;
   }
   .filters button {
     gap: 3px;

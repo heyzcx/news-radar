@@ -17,9 +17,15 @@ def direct(get):
     rows = []
     for ref in data['$ROOT_QUERY.visionHotRank({"page":"home"})']["items"]:
         r = data.get(ref.get("id"),ref)
-        video = re.search(r'clientCacheKey=([A-Za-z0-9]+)',r.get("poster") or "")
-        if video and r.get("name"):
-            rows.append(item(NAME,"视频",r["name"],"https://www.kuaishou.com/short-video/"+video[1],None,"",""))
+        if not r.get("name") or str(r.get("rank")) == "0":
+            continue
+        ids = (r.get("photoIds") or {}).get("json", [])
+        match = re.search(r'clientCacheKey=([A-Za-z0-9]+)',r.get("poster") or "")
+        video = ids[0] if ids else match[1] if match else ""
+        heat = re.fullmatch(r"([\d.]+)(万|亿)?",str(r.get("hotValue","")))
+        score = round(float(heat[1])*{None:1,"万":10000,"亿":100000000}[heat[2]]) if heat else None
+        if re.fullmatch("[A-Za-z0-9]+",video):
+            rows.append(item(NAME,"视频",r["name"],"https://www.kuaishou.com/short-video/"+video,score,"",""))
     return rows
 
 
