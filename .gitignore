@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.cache/
+node_modules/
+dist/
+.env*
+!.env.example
+*.log

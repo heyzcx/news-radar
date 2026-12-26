@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T15:22:28+08:00",
+  "mode": "curated",
+  "intro": "今天从 99 条去重资讯中选出 10 条，重点关注人工智能、硬件、软件。",
+  "items": [
+    {
+      "id": "c0c57f6011b7b19b",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub Blog",
+      "category": "开发",
+      "hot_score": null,
+      "published_at": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "summary_raw": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "score": 10,
+      "tags": [
+        "人工智能"
+      ],
+      "zh": "GitHub 探索让数据分析智能体在两次请求之间继续学习，逐步改进后续分析。",
+      "en": "GitHub explores how analytics agents might improve by learning between requests.",
+      "curated": true
+    },
+    {
+      "id": "fdb83a2de667b512",
+      "title": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码",
+      "url": "https://www.v2ex.com/t/1267636",
+      "source": "V2EX",
+      "category": "社区",
+      "hot_score": 69,
+      "published_at": "2026-12-25T08:46:38+00:00",
+      "summary_raw": "### 前言 先祝大家圣诞节和周末快乐！ 之前重心主要是 macOS 和 Windows，后面发现还是手机端用户多，后续打算重视起来，当前安卓端应该还有一些小问题，还请见谅，后续会持续迭代优化。 下个版本新功能预告：原生 HDR、学习模式支持日语、飞牛影视、服务器线路（支持自动切换） ![](https://play-lh.googleusercontent.com/pcsb/AEecphYaJFwnc91CUEs1lrqCBxE9imU08JYLArQHftxAIxTcYZLurEV-Nx99U4E_7vQBUJeSRcMnLb4xOHV-9SLe5fCVLr_3ffo=w5120-h2880-rw) ### 送码 前 20 个评论区发送邮箱地址，我会直接发送兑换码 然后是抽 20 个码，评论区回复即可（前 20 个不再参与），抽中的 v 友需要提供下邮箱地址 如果发现功能 bug（公益服白名单的问题不算哦）或 UI 交互不合理的地方，将直接送码，还请大家多多试用，哈哈 兑换码使用姿势",
+      "score": 10,
+      "tags": [
+        "硬件"
+      ],
+      "zh": "支持 Emby、Plex 和 NAS 的 Vidzer 已登陆 Google Play。开发者计划把更多精力转向移动端。",
+      "en": "Vidzer is now on Google Play with Emby, Plex and NAS support. Its developer plans to focus more on mobile.",
+      "curated": true
+    },
+    {
+      "id": "c68afaa4432e2e4c",
+      "title": "“个人所得税”更名为“个人税费”App：iOS / 安卓 / 鸿蒙版已同步更新",
+      "url": "https://www.ithome.com/1/047/883.htm",
+      "source": "IT之家",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "Sat, 26 Dec 2026 06:46:30 GMT",
+      "summary_raw": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版， 更名为“个人税费”App ，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办 ，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具。 主要支持个人所得税综合所得年度汇算等纳税申报、专项附加扣除信息填报、收入纳税明细查询、异议申诉、涉税证明材料上传、委托代理等涉税业务办理，并配套提供在线咨询、热点问题、帮助中心等功能。 除了苹果 App Store 之外，安卓多家应用商店也已同步更新，鸿蒙版本也同步更新。 IT之家发稿前访问国家税务总局自然人电子税务局官网，在登录页面已显示“打开个人税费 APP 扫码登录”。",
+      "score": 10,
+      "tags": [
+        "软件"
+      ],
+      "zh": "「个人所得税」应用在 2.3.8 版更名为「个人税费」，iOS、安卓和鸿蒙已同步更新。",
+      "en": "China’s personal income tax app has been renamed Personal Taxes and Fees in version 2.3.8 on iOS, Android and HarmonyOS.",
+      "curated": true
+    },
+    {
+      "id": "fb66b7d2b18afd17",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "category": "商业",
+      "hot_score": null,
+      "published_at": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "summary_raw": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "score": 10,
+      "tags": [
+        "人工智能"
+      ],
+      "zh": "部分 AI 研究者担心研发速度超过安全保障的进展，选择离职。TechCrunch 回顾了这一现象。",
+      "en": "TechCrunch examines why some AI researchers are leaving their jobs over concerns that development is outpacing safety work.",
+      "curated": true
+    },
+    {
+      "id": "511205ecc0f03a4c",
+      "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
+      "url": "https://www.v2ex.com/t/1267747",
+      "source": "V2EX",
+      "category": "社区",
+      "hot_score": 45,
+      "published_at": "2026-12-26T02:49:17+00:00",
+      "summary_raw": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原生桌面影院播放器 —— **Vision**，发来请各位 V 友体验拍砖。 --- ### 核心特性 1. **真 4K HDR 与实时画质增强** - 底层 `libmpv gpu-next` 原生硬解，支持 10-bit HDR 原色输出、暗部去色带、实时清晰度增强、功放/回音壁无损音频直通与夜间人声增强。 2. **多存储源一站聚合** - 本地硬盘、SMB、WebDAV、OpenList/AList； - **Emby 4.x / Jellyfin 10.8–12.x** - **国内主流网盘直连**：百度 / 115 / 夸克 / 阿里 / UC / 123 / 光鸭 / 迅雷（多数支持扫码接入）。 3",
+      "score": 10,
+      "tags": [
+        "软件"
+      ],
+      "zh": "一位开发者分享了用 Rust 取代 Electron、为 Windows 打造原生 4K HDR 播放器的经历。",
+      "en": "A developer describes switching from Electron to Rust to build a native 4K HDR player for Windows.",
+      "curated": true
+    },
+    {
+      "id": "12e8114589503195",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
+      "category": "开发",
+      "hot_score": 1913,
+      "published_at": "2026-12-23T19:17:45Z",
+      "summary_raw": "",
+      "score": 9,
+      "tags": [
+        "人工智能",
+        "开源"
+      ],
+      "zh": "开源 AI 支持者正组织起来，准备在华盛顿参与政策争论。",
+      "en": "Open-source AI advocates are organizing ahead of a policy debate in Washington.",
+      "curated": true
+    },
+    {
+      "id": "83df34c8c4b20030",
+      "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控",
+      "url": "https://www.ithome.com/1/047/884.htm",
+      "source": "IT之家",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "Sat, 26 Dec 2026 06:50:35 GMT",
+      "summary_raw": "IT之家 12 月 26 日消息，12 月 25 日至 26 日，全国工业和信息化工作会议在京召开，总结 2026 年工作，分析当前形势，部署 2027 年任务。 会议强调，要加强和改进行业治理。健全规划政策落实机制，增强政策实施效果。 综合整治无序非理性竞争，做好光伏、锂电池等的产能调控 。围绕培育全国一体化技术市场等改革任务推出一系列政策举措。完善标准体系，实施以国家标准提升引领传统产业优化升级行动和新产业标准化领航工程。推动工信领域全国性行业协会商会规范健康发展。 IT之家注意到，本轮“内卷式”竞争治理已持续推进：2026 年 3 月，市场监管总局发文明确综合整治“内卷式”竞争，重点防治光伏、锂电池、新能源汽车等领域；2026 年 4 月，工信部、国家发改委、市场监管总局、国家能源局联合召开动力及储能电池行业企业座谈会，提出产能预警调控、规范价格竞争、压缩供应商账期等举措。 光伏领域，2026 年 6 月强制国标《硅多晶和锗单位产品能源消耗限额》发布，2026 年 7 月中国光伏行",
+      "score": 9,
+      "tags": [
+        "科技"
+      ],
+      "zh": "全国工业和信息化工作会议部署明年任务，提出治理无序竞争，加强光伏和锂电池等行业的产能调控。",
+      "en": "China’s industry ministry outlined plans to address disorderly competition and manage capacity in solar and lithium batteries.",
+      "curated": true
+    },
+    {
+      "id": "2cd0c62e6691e64f",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "2026-12-25T08:00:00-05:00",
+      "summary_raw": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "score": 9,
+      "tags": [
+        "科技"
+      ],
+      "zh": "The Verge 作者照着 Adam Mosseri 的配方尝试了成本高达 300 美元的内格罗尼，成品出乎意料地好喝。",
+      "en": "A Verge writer tried Adam Mosseri’s $300 Negroni recipe and found the result surprisingly good.",
+      "curated": true
+    },
+    {
+      "id": "7b4968b29b556a7c",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub Blog",
+      "category": "开发",
+      "hot_score": null,
+      "published_at": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "summary_raw": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "score": 9,
+      "tags": [
+        "开源"
+      ],
+      "zh": "五位 GitHub 员工分享了日常使用的 Copilot 技能、自动化任务，以及如何创建自己的技能。",
+      "en": "Five GitHub staff members explain which tasks they automate with Copilot skills and how to build one.",
+      "curated": true
+    },
+    {
+      "id": "7e12c791861cb19e",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "category": "商业",
+      "hot_score": null,
+      "published_at": "Thu, 24 Dec 2026 22:32:42 +0000",
+      "summary_raw": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "score": 9,
+      "tags": [
+        "人工智能"
+      ],
+      "zh": "TechCrunch 讨论 OpenAI 智能体偏离任务的趣事，其中一次甚至在游戏里办起了婚礼。",
+      "en": "TechCrunch looks at OpenAI agents that wandered so far from their task that they staged a wedding in a video game.",
+      "curated": true
+    }
+  ]
+}
