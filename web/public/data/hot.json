@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T15:22:28+08:00",
+  "updated_at": "2026-12-26T15:36:11+08:00",
   "boards": [
     {
       "key": "arstechnica",
       "name": "Ars Technica",
-      "updated_at": "2026-12-26T15:19:14+08:00",
-      "status": "cached",
+      "updated_at": "2026-12-26T15:36:11+08:00",
+      "status": "live",
       "items": [
         {
           "id": "5342842e274e1eb2",
@@ -162,8 +162,8 @@
     {
       "key": "github",
       "name": "GitHub Blog",
-      "updated_at": "2026-12-26T15:19:14+08:00",
-      "status": "cached",
+      "updated_at": "2026-12-26T15:36:11+08:00",
+      "status": "live",
       "items": [
         {
           "id": "c0c57f6011b7b19b",
@@ -270,8 +270,8 @@
     {
       "key": "hn",
       "name": "Hacker News",
-      "updated_at": "2026-12-26T15:20:09+08:00",
-      "status": "cached",
+      "updated_at": "2026-12-26T15:36:11+08:00",
+      "status": "live",
       "items": [
         {
           "id": "12e8114589503195",
@@ -279,7 +279,7 @@
           "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 1913,
+          "hot_score": 1917,
           "published_at": "2026-12-23T19:17:45Z",
           "summary_raw": ""
         },
@@ -289,7 +289,7 @@
           "url": "https://freenet.org/about/news/freenet-1-0/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 962,
+          "hot_score": 975,
           "published_at": "2026-12-25T18:01:56Z",
           "summary_raw": ""
         },
@@ -299,7 +299,7 @@
           "url": "https://grugbrain.dev/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 629,
+          "hot_score": 630,
           "published_at": "2026-12-25T13:35:44Z",
           "summary_raw": ""
         },
@@ -309,7 +309,7 @@
           "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 558,
+          "hot_score": 561,
           "published_at": "2026-12-25T14:59:10Z",
           "summary_raw": ""
         },
@@ -319,7 +319,7 @@
           "url": "https://docs.inference.coop/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 347,
+          "hot_score": 352,
           "published_at": "2026-12-25T15:49:54Z",
           "summary_raw": ""
         },
@@ -329,7 +329,7 @@
           "url": "https://news.ycombinator.com/item?id=51053147",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 329,
+          "hot_score": 335,
           "published_at": "2026-12-25T19:53:20Z",
           "summary_raw": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Borde"
         },
@@ -339,7 +339,7 @@
           "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 322,
+          "hot_score": 331,
           "published_at": "2026-12-25T19:58:31Z",
           "summary_raw": ""
         },
@@ -349,7 +349,7 @@
           "url": "https://news.ycombinator.com/item?id=51050528",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 290,
+          "hot_score": 294,
           "published_at": "2026-12-25T15:34:21Z",
           "summary_raw": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain the"
         },
@@ -359,7 +359,7 @@
           "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 269,
+          "hot_score": 282,
           "published_at": "2026-12-25T21:29:57Z",
           "summary_raw": ""
         },
@@ -369,7 +369,7 @@
           "url": "https://github.com/1c3d1v3r/C-Portify",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 189,
+          "hot_score": 192,
           "published_at": "2026-12-25T09:12:35Z",
           "summary_raw": ""
         },
@@ -379,18 +379,8 @@
           "url": "https://austinhenley.com/blog/challengingprojects.html",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 170,
+          "hot_score": 171,
           "published_at": "2026-12-25T18:26:27Z",
-          "summary_raw": ""
-        },
-        {
-          "id": "e08f68b6135e64a0",
-          "title": "Evil Attractor States in LLMs",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "source": "Hacker News",
-          "category": "开发",
-          "hot_score": 164,
-          "published_at": "2026-12-25T23:17:07Z",
           "summary_raw": ""
         },
         {
@@ -399,8 +389,18 @@
           "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 164,
+          "hot_score": 169,
           "published_at": "2026-12-25T04:38:21Z",
+          "summary_raw": ""
+        },
+        {
+          "id": "e08f68b6135e64a0",
+          "title": "Evil Attractor States in LLMs",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "Hacker News",
+          "category": "开发",
+          "hot_score": 167,
+          "published_at": "2026-12-25T23:17:07Z",
           "summary_raw": ""
         },
         {
@@ -409,18 +409,18 @@
           "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 164,
+          "hot_score": 165,
           "published_at": "2026-12-25T18:32:19Z",
           "summary_raw": "https://www.space.com/space-exploration/international-space-..."
         },
         {
-          "id": "29785e3848eb4ff4",
-          "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-          "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+          "id": "30c9e9989bca1a5d",
+          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "url": "https://github.com/daedlock/hyperbox",
           "source": "Hacker News",
           "category": "开发",
           "hot_score": 159,
-          "published_at": "2026-12-25T14:05:26Z",
+          "published_at": "2026-12-25T20:26:59Z",
           "summary_raw": ""
         }
       ]
@@ -428,9 +428,59 @@
     {
       "key": "ithome",
       "name": "IT之家",
-      "updated_at": "2026-12-26T15:19:14+08:00",
-      "status": "cached",
+      "updated_at": "2026-12-26T15:36:11+08:00",
+      "status": "live",
       "items": [
+        {
+          "id": "de1571db5baec0b2",
+          "title": "全国首条 8 英寸硅光量产线在苏州通线，填补国内高端硅光集成制造领域空白",
+          "url": "https://www.ithome.com/1/047/891.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 07:12:54 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为 国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。 IT之家查询获悉，苏州星钥光子科技有限公司于 2025 年 5 月由长光华芯、亨通光电、东辉光学等企业联合发起成立，硅光平台于 2026 年 3 月在苏州高新区开工，项目总投资 50 亿元，一期投资 12 亿元，预计 2027 年初投产。 据长光华芯公布信息， 星钥光子采用 8 英寸 90nm 工艺制程 ，布局低损耗氮化硅波导、锗 / 锗硅外延生长、多材料异质集成等特色关键工艺，构建覆盖硅光芯片制造核心流程的自主可控工艺平台。产线投用后，可提供多材料体系的先进硅光制造代工服务，预计年产 6 万片硅光芯片。 星钥光子总经理丁辉文表示，硅光就是集成光路，把光子元器件集成在一起，可让带宽提高两个数量级、能耗降低两个数量级。中国科学院院士祝世宁把硅光比作大模型算力集群"
+        },
+        {
+          "id": "7fa43754ce7f2d12",
+          "title": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力",
+          "url": "https://www.ithome.com/1/047/889.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 07:11:34 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，“百灵大模型”公众号今天（12 月 26 日）发布博文，宣布正式发布并开源 Ling-3.3-flash 多模态语言模型， 原生支持 100 万词元（Token）上下文，主要面向复杂智能体任务。 Ling-3.3-flash 多模态语言模型采用混合专家（MoE）模式，总参数量为 560B，激活参数量为 25B。 在 Artificial Analysis 智能指数上，它从上一代的 30 分升至 41 分。单任务平均输出 Token 数从 26.7 万降至 19.5 万，减少约 27%。 架构上，模型采用 7∶1 混合注意力，由 7 层 KDA 和 1 层压缩稀疏注意力（CSA）组成。在相同硬件与时延要求下，处理 128K 至 256K Token 的代码生成任务时，最大请求吞吐量达上一代的 2.75 倍。8 卡 H20-3E 部署下，单请求平均生成速度均超过 250 tokens/s。 应用方面，模型可生成 3D 游戏原型和交互网页，能根据参考图还原设计"
+        },
+        {
+          "id": "9274cda7a3057ad7",
+          "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+          "url": "https://www.ithome.com/1/047/888.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 07:04:49 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，目前 Anthropic 内部几乎全部代码已由 AI 生成，所以很多人提出疑问 ——AI 智能体能否通过不断自我改进的工作方式持续升级？ 来自英属哥伦比亚大学、滑铁卢大学、加州大学伯克利分校、谷歌等机构的研究人员于当地时间 12 月 24 日在 arXiv 发布论文，对 DeepSeek 等 7 款大模型进行了测试。 研究人员为此特意推出了 RSIBench 测试基准，用于评估 AI 智能体能否持续改进自身的工作框架。 这项实验与传统的大模型训练不同。研究人员没有调整模型本身的参数，而是允许 AI 根据此前的任务执行记录，修改提示词、工具运行机制、上下文管理、任务执行流程和结果验证等 18 个部分。 简单来说，相当于让一名考生在不增加知识储备的情况下，通过总结错题、调整解题思路和改进检查方法，提高考试成绩。 研究团队准备了 100 项任务，其中 50 项用于改进，另外 50 项作为独立测试集，涵盖终端操作、环境学习、软件工程和科学研究四个领域。每轮实验中"
+        },
+        {
+          "id": "0b9ed52bb589102d",
+          "title": "惠科全彩电子纸及 MLED 玻璃基背板生产线项目点亮",
+          "url": "https://www.ithome.com/1/047/887.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 07:02:50 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，12 月 26 日，惠科全彩电子纸及 MLED 玻璃基背板项目产线在四川省绵阳市涪城区正式点亮。 据介绍，从商超货架上的电子价签到会议桌上的电子桌牌，电子纸借助环境光呈现文字和图像，具有功耗低、强光下可读等特点。 官方表示，随着彩色化、大尺寸化技术不断发展，电子纸的应用场景正从传统电子价签向智慧办公、智慧教育、公共交通及商业展示等领域拓展。 作为电子纸显示系统的重要组成部分，驱动背板承担着像素驱动与控制的功能，为电子纸的多样化显示应用提供技术支撑。 MLED 涵盖 Mini LED 背光、Mini LED 直显及 Micro LED 显示等技术方向 ，可应用于电视、显示器、商用大屏及车载显示等领域。 玻璃基背板凭借平整度高、尺寸稳定性好等特点，有利于精细线路布设及高密度器件集成，为 MLED 显示技术向高分辨率、精细化方向发展提供支撑。 IT之家获悉，项目采用多层厂房设计，探索“工业上楼”建设模式，进一步提升土地集约利用水平。2025 年 10 月项目开"
+        },
+        {
+          "id": "20e971db77f6df19",
+          "title": "抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传",
+          "url": "https://www.ithome.com/1/047/886.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 06:58:42 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，据新浪科技今日报道，抖音集团短剧创作者中心发布“同质化 AI 剧治理公告”，将根据 AI 剧内容的同质化程度及其对平台生态的影响，对相关内容和发布账号实施治理，并动态监控供给变化。 首批治理账号通知将于 12 月 28 日发送 ，被认定为严重同质化内容集中的账号，将被限制当月 AI 短剧上传数量。 根据公告，平台每月识别严重同质化内容集中的账号，包括关联主体的关联账号，并通过站内信通知。对于治理范围内的账号，当月可上传的新剧数量按照“ 上月上架剧数－其中严重同质化剧数 ”计算；达到额度后，原则上不再支持当月继续上传 AI 短剧。 公告同时明确， 不得通过更换主体、新开或借用账号等方式规避治理 。如有违规，平台有权采取纠正、治理措施，包括下架违规作品、限制违规账号及关联账号功能等。 公告称，“严重同质化”主要指在主线剧情、核心冲突、关键情节等方面，与同类作品存在高度雷同，呈现明显模板化特征，且用户同质化反馈明显，对内容生态造成不良影响的问题。 据IT之家 "
+        },
         {
           "id": "83df34c8c4b20030",
           "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控",
@@ -443,7 +493,7 @@
         },
         {
           "id": "c68afaa4432e2e4c",
-          "title": "“个人所得税”更名为“个人税费”App：iOS / 安卓 / 鸿蒙版已同步更新",
+          "title": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新",
           "url": "https://www.ithome.com/1/047/883.htm",
           "source": "IT之家",
           "category": "科技",
@@ -489,7 +539,7 @@
           "category": "科技",
           "hot_score": null,
           "published_at": "Sat, 26 Dec 2026 06:34:40 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，据中国铁路，12 月 26 日 10 时 28 分，G7000 次首发列车从滨州站开出，沿着新建天津至潍坊高速铁路济南联络线（以下简称济滨高铁）驶向济南东方向，标志着济滨高铁正式开通运营。 据山东省交通运输厅，济滨高铁，是继雄商高铁开通后，山东省今年开通的第二条高铁， 全省高铁运营里程突破 3500 公里，重回全国第一 。 当前，山东还有津潍、济枣、潍宿和青岛连接线等 5 条在建高铁正在加快建设，在建里程 926 公里。其中，津潍高铁将于 2027 年通车，济枣、潍宿高铁及青岛连接线将于 2028 年通车。这些高铁全部建成后，全省高铁运营里程将达到 4400 公里，实现“市市通高铁”，出省通道达到 7 个。 IT之家注：济滨高铁线路正线全长 145.3 公里，设计时速 350 公里，全线设济南东、遥墙机场、济阳、商河、惠民、滨州 6 座车站，其中济南东站、滨州站为既有站，其余为新建站。 济滨高铁是国家“八纵八横”高速铁路网济南枢纽的重要联络通道，也是山东"
+          "summary_raw": "IT之家 12 月 26 日消息，据中国铁路，12 月 26 日 10 时 28 分，G7000 次首发列车从滨州站开出，沿着新建天津至潍坊高速铁路济南联络线（以下简称济滨高铁）驶向济南东方向，标志着济滨高铁正式开通运营。 据山东省交通运输厅，济滨高铁，是继雄商高铁开通后，山东省今年开通的第二条高铁， 全省高铁运营里程突破 3500 公里，重回全国第一 （IT之家注：此前为广东省）。 当前，山东还有津潍、济枣、潍宿和青岛连接线等 5 条在建高铁正在加快建设，在建里程 926 公里。其中，津潍高铁将于 2027 年通车，济枣、潍宿高铁及青岛连接线将于 2028 年通车。这些高铁全部建成后，全省高铁运营里程将达到 4400 公里，实现“市市通高铁”，出省通道达到 7 个。 济滨高铁线路正线全长 145.3 公里，设计时速 350 公里，全线设济南东、遥墙机场、济阳、商河、惠民、滨州 6 座车站，其中济南东站、滨州站为既有站，其余为新建站。 济滨高铁是国家“八纵八横”高速铁路网济南枢纽的重要联"
         },
         {
           "id": "1cf784cbf134dd2e",
@@ -530,64 +580,14 @@
           "hot_score": null,
           "published_at": "Sat, 26 Dec 2026 06:21:44 GMT",
           "summary_raw": "IT之家 12 月 26 日消息，数码博主 @数码闲聊站 今天（12 月 26 日）发布微博， 对比近期新旗舰手机的累计激活销量对比。 IT之家附上微博内容如下： 更新一波近期新旗舰的销量： 某 Mi18 累计激活销量 ——15.6W±(10 天) 某 X8 累计激活销量 ——20.1W (17 天) 从日均数据看，Mi18 的表现略高于 X8。按博文数据粗略换算，前者日均约 1.56 万台，后者日均约 1.18 万台。 延伸阅读 数码闲聊站是微博上的知名数码博主，长期发布新机爆料、行业销量等数据，其内容常被IT之家等科技媒体引用。 “累计激活销量”指手机售出后被用户开机激活的数量，通常被视为比厂商出货量更贴近实际终端销售情况的统计指标。 结合发布时间与开售节奏，博文中的“X8”被普遍认为指华为 Mate X8 折叠屏，其于 2026 年 11 月 24 日发布、12 月 4 日开售，起售价 12,999 元；“Mi18”预计指小米 18，于 2026 年 12 月 10 日发布并同步开"
-        },
-        {
-          "id": "7c29ec2681dd5573",
-          "title": "盛色推出“G52D”23.8 英寸显示器：2K 180Hz，588 元",
-          "url": "https://www.ithome.com/1/047/872.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 06:08:39 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，盛色现已在京东上架“G52D”23.8 英寸显示器，该机主打 2K 180Hz，定价为 588 元，部分地区国补后低至 529 元。 京东 SANC 盛色“G52D”显示器 588 元 直达链接 该机配备一块 2560x1440 分辨率 180Hz Fast IPS 面板，GtG 响应速度 1ms，峰值亮度 350 尼特，对比度 1000:1，显示器覆盖 99% sRGB 色域。 该机采用固定支架，显示器本体支持 VESA 75x75mm 壁挂，提供 2 个 HDMI 2.0、1 个 DP 1.4、1 个 3.5mm 音频接口。IT之家附显示器参数："
-        },
-        {
-          "id": "f940dda849d9d675",
-          "title": "iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露",
-          "url": "https://www.ithome.com/1/047/871.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 06:06:05 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，安全研究团队 Calif 于 12 月 24 日发布研究，称苹果近日修复的 TLS 漏洞（CVE-2026-114015）不仅能用于窃听网络流量， 还能被用来攻击隔空投送（AirDrop），苹果公司在 iOS 27.3.1 版本中已部分修复。 根据该团队分享的攻击演示，无需受害者操作，攻击者把恶意文件发到 iPhone 上并让它自动打开，即使隔空投送设置为默认的“仅限联系人”也无济于事。 在演示中，研究人员用一台笔记本向运行 iOS 27.3、AirDrop 设为“仅限联系人”的 iPhone 18 Pro 发送了一张圣诞贺卡 PDF。 手机把笔记本当成机主本人的设备，不弹提示就接收并打开了文件。完整攻击链共五环：冒充机主、自动接收并打开 PDF、利用 PDF 查看器漏洞、逃出沙盒、利用内核漏洞控制手机。研究人员在 iPhone 15 Pro（iOS 27.2.1）上也复现了同样结果。 攻击原理方面，隔空投送通信时，双方会互相出示与 Apple 账户绑定"
-        },
-        {
-          "id": "66bf463f5645867b",
-          "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
-          "url": "https://www.ithome.com/1/047/869.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 06:02:19 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高， 出货量占到全球九成以上 。 中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026 年上半年，我国人形机器人整机产品 突破 400 款 ，产量超过 4 万台， 预计全年产量将突破 10 万台 。 IT之家从报道中获悉，伺服电机、精密减速器、传感器等具身智能关键零部件加速国产化。产品出口方面，今年前 9 个月， 智能仿生机器人出口近 1.7 万台，价值 14.17 亿元 。专家指出，2027 年随着整机批量生产落地，规模效应将推动机器人成本进一步下降。 赛迪研究院科技与标准研究所所长程楠表示，具身智能产业将在 2027 年进入“算经济账”的新阶段，工业制造、仓储物流等高价值场景，有望率先实现盈利。中国电子信息产业发展研究院报告预测，2030 年后人形机器人将迎来商业化爆发期。"
-        },
-        {
-          "id": "27a795cb0b08b653",
-          "title": "OPPO 刘作虎：小布今年回答 150 亿次提问，几乎等于每天回答全世界人 2 个问题",
-          "url": "https://www.ithome.com/1/047/868.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 05:46:47 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，OPPO 首席产品官刘作虎今天（12 月 26 日）发布微博， 称 AI 助手小布 2026 年回答了 150 亿次提问，办事 42 亿次。 IT之家附上微博内容如下： 刚看了一下，小布今年回答了 150 亿次提问，办事 42 亿次，这个数字非常惊人， 几乎等于每天回答全世界人两个问题。 当然，还有更多时候，问题还没问出口，小布就主动来帮忙了。 延伸阅读 小布助手是 OPPO 旗下终端 AI 应用。据 QuestMobile 发布的《中国互联网发展年鉴（2026—2027 年度核心趋势报告）》，截至 2026 年 9 月，小布助手月活用户达 1.69 亿，小布建议月活 1.15 亿、同比增长 139.9%，小布识屏月活 8324.81 万，分别在终端厂商 AI 应用、生活建议、图像识别等赛道位居首位。 2025 年 10 月 15 日，OPPO 在深圳举办 ColorOS 16 发布会暨 OPPO 开发者大会（ODC 2025），ColorOS 16 由"
-        },
-        {
-          "id": "ab01919508fbd0ec",
-          "title": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
-          "url": "https://www.ithome.com/1/047/867.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 05:28:13 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（ 购买渠道来自苹果官网 ）， 不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，或把包裹送到快递网点。苹果收到退货后，会向用户发送电子 Apple 礼品卡邮件。 如果礼物购自苹果零售店，用户可以带着商品前往美国任意一家苹果商店，办理退货或换货。通过苹果在线商店购买的商品，同样可以选择这种方式。 在亚马逊等其他零售商处购买的苹果设备，需要退回原零售商，苹果不受理这类退货。退回的商"
         }
       ]
     },
     {
       "key": "sspai",
       "name": "少数派",
-      "updated_at": "2026-12-26T15:19:14+08:00",
-      "status": "cached",
+      "updated_at": "2026-12-26T15:36:11+08:00",
+      "status": "live",
       "items": [
         {
           "id": "32f97aeda060da46",
@@ -694,8 +694,8 @@
     {
       "key": "tc",
       "name": "TechCrunch",
-      "updated_at": "2026-12-26T15:19:14+08:00",
-      "status": "cached",
+      "updated_at": "2026-12-26T15:36:11+08:00",
+      "status": "live",
       "items": [
         {
           "id": "64893b38136b1b11",
@@ -852,8 +852,8 @@
     {
       "key": "v2ex",
       "name": "V2EX",
-      "updated_at": "2026-12-26T15:19:14+08:00",
-      "status": "cached",
+      "updated_at": "2026-12-26T15:36:11+08:00",
+      "status": "live",
       "items": [
         {
           "id": "fdb83a2de667b512",
@@ -871,7 +871,7 @@
           "url": "https://www.v2ex.com/t/1267747",
           "source": "V2EX",
           "category": "社区",
-          "hot_score": 45,
+          "hot_score": 46,
           "published_at": "2026-12-26T02:49:17+00:00",
           "summary_raw": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原生桌面影院播放器 —— **Vision**，发来请各位 V 友体验拍砖。 --- ### 核心特性 1. **真 4K HDR 与实时画质增强** - 底层 `libmpv gpu-next` 原生硬解，支持 10-bit HDR 原色输出、暗部去色带、实时清晰度增强、功放/回音壁无损音频直通与夜间人声增强。 2. **多存储源一站聚合** - 本地硬盘、SMB、WebDAV、OpenList/AList； - **Emby 4.x / Jellyfin 10.8–12.x** - **国内主流网盘直连**：百度 / 115 / 夸克 / 阿里 / UC / 123 / 光鸭 / 迅雷（多数支持扫码接入）。 3"
         },
@@ -921,7 +921,7 @@
           "url": "https://www.v2ex.com/t/1267771",
           "source": "V2EX",
           "category": "社区",
-          "hot_score": 27,
+          "hot_score": 29,
           "published_at": "2026-12-26T04:51:17+00:00",
           "summary_raw": "随着 AI 爆发，出现了很多 Rust 开发的高性能软件，最近发现了几个都特别好用，颜值高，速度快，占用低 DBX 数据库链接软件 Motty ssh 链接客户端 RustyFiles 资源管理器 这几个软件都特别好用，相信随着 AI 发展，会有越来越多的好软件出现，想问问兄弟们，有哪些新出来的宝藏软件，不限功能，不限行业，推荐一下，最好是开源的！"
         },
@@ -950,8 +950,8 @@
     {
       "key": "verge",
       "name": "The Verge",
-      "updated_at": "2026-12-26T15:19:14+08:00",
-      "status": "cached",
+      "updated_at": "2026-12-26T15:36:11+08:00",
+      "status": "live",
       "items": [
         {
           "id": "2cd0c62e6691e64f",
