@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T15:54:46+08:00",
+  "updated_at": "2026-12-26T15:56:14+08:00",
   "boards": [
     {
       "key": "arstechnica",
       "name": "Ars Technica",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -162,7 +162,7 @@
     {
       "key": "baidu",
       "name": "百度热搜",
-      "updated_at": "2026-12-26T15:54:46+08:00",
+      "updated_at": "2026-12-26T15:56:14+08:00",
       "status": "live",
       "items": [
         {
@@ -171,7 +171,7 @@
           "url": "https://www.baidu.com/s?wd=%E9%87%91%E4%B8%BB%E7%88%B1%E4%BB%8E%E9%9B%AA%E5%9D%A1%E6%BB%91%E4%B8%8B+%E9%87%91%E6%AD%A3%E6%81%A9%E7%AC%91%E5%AE%B9%E7%81%BF%E7%83%82",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7809032,
+          "hot_score": 7809371,
           "published_at": "",
           "summary_raw": "朝鲜三池渊市北胞胎山地区滑雪文娱休养地竣工典礼12月24日举行，朝鲜劳动党总书记、国务委员长金正恩携家人出席。朝中社发布的照片显示，金正恩当天参观了滑雪运动。女儿金主爱身穿长款大衣，从雪坡上飒爽滑下，金正恩笑容灿烂。"
         },
@@ -181,7 +181,7 @@
           "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E4%BA%8B%E4%BB%B6%E8%A6%81%E5%90%8D%E5%8D%95%E8%BF%98%E6%98%AF%E8%A6%81%E5%8F%8D%E6%80%9D",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7714434,
+          "hot_score": 7714620,
           "published_at": "",
           "summary_raw": "近日，演员李乃文在接受访谈时称部分演员“不对词、不走戏”，并说这些人的名字“不能说，也不敢说”，由此引发公众热烈讨论与粉丝围攻；媒体评论称，行业更需要反思，而不是索要名单。"
         },
@@ -191,7 +191,7 @@
           "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E7%BB%88%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%9C%89%E5%95%A5%E6%96%B0%E5%8F%98%E5%8C%96",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7617018,
+          "hot_score": 7616243,
           "published_at": "",
           "summary_raw": "岁末年初，各地陆续推出跨年迎新消费季活动。今年前11个月，社会消费商品和服务零售总额同比增长2.5%，服务零售额增速快于商品零售。国家统计局指出，当前消费市场呈现向商品与服务并重、品质提升及线上线下融合转变的新变化，通讯器材、高能效家电等改善型消费需求持续释放。"
         },
@@ -201,7 +201,7 @@
           "url": "https://www.baidu.com/s?wd=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7519933,
+          "hot_score": 7519974,
           "published_at": "",
           "summary_raw": "近日，一名刚毕业的年轻人在网上发帖求助。大学四年，其舅舅每年固定拿出1万元资助他读书，累计资助金额4万元。待年轻人工作稳定后，舅舅向他提出了一个小小的请求：希望他每月归还500元却遭到拒绝。"
         },
@@ -211,7 +211,7 @@
           "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7427503,
+          "hot_score": 7425541,
           "published_at": "",
           "summary_raw": "12月25日，四川一妹妹当同学面说妈妈丑，致妈妈难过落泪。姐姐得知后心疼安慰妈妈，并哭着教育妹妹：“妈妈每天照顾我们才没时间打扮自己，你就这样报答妈妈吗？”随后妹妹意识到错误主动道歉，在姐姐陪伴下写下道歉信，并从自己小金库里拿出100元。"
         },
@@ -221,7 +221,7 @@
           "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BA%AA%E5%A7%94%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%89%93%E6%8E%89%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7332008,
+          "hot_score": 7332972,
           "published_at": "",
           "summary_raw": "最新一期《中国纪检监察》杂志刊文指出，中央纪委国家监委直接指导县级主战场办案，直办督办1.8万个典型案件。自2024年起开展集中整治以来，全国查处相关问题257万个、处分178.1万人、移送检察机关6.3万人，推动返还群众财物3132.1亿元。"
         },
@@ -231,7 +231,7 @@
           "url": "https://www.baidu.com/s?wd=%E8%B5%B5%E9%9C%B2%E6%80%9D%E7%9A%84RDD%E6%98%AF%E6%80%8E%E6%A0%B7%E4%B8%80%E9%97%A8%E7%94%9F%E6%84%8F",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7237831,
+          "hot_score": 7232663,
           "published_at": "",
           "summary_raw": "12月23日，记者实探济南万象城RDD门店发现，工作日店内仍排长队，多款热门产品售罄。此前，赵露思主理的该品牌自2025年10月上线，三个月GMV破亿。RDD并未局限于单一品类，而是围绕年轻女性的日常消费场景快速铺开产品线，覆盖生活杂货、服饰、潮玩、宠物用品、美妆、餐饮等多个赛道。"
         },
@@ -241,7 +241,7 @@
           "url": "https://www.baidu.com/s?wd=%E8%8A%B13%E4%B8%87%E5%A4%9A%E7%9B%B8%E4%BA%B2%E8%A2%AB%E4%BB%8B%E7%BB%8D%E8%B4%9F%E5%80%BA4%E5%8D%83%E4%B8%87%E7%94%B7%E5%AD%90",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7135536,
+          "hot_score": 7138122,
           "published_at": "",
           "summary_raw": "浙江离异带娃女子年入50万，花3.6万相亲被介绍负债4000万男子，心态崩了！婚介公司回应：你想想看，什么样的资产他能贷出4000万，暗示男方有“实力”。"
         },
@@ -251,7 +251,7 @@
           "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E5%AD%90%E6%80%A1%E8%8A%AD%E8%8E%8E%E5%B0%81%E9%9D%A2%E8%A2%AB%E5%90%90%E6%A7%BD%E5%83%8F%E7%BD%91%E7%BA%A2",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 7040290,
+          "hot_score": 7048072,
           "published_at": "",
           "summary_raw": "近日，《时尚芭莎》开年刊封面释出，章子怡造型遭吐槽。因紫色眼影、亮片眼妆、嘟嘟唇等网红元素堆砌及过度磨皮处理，成片被指掩盖面部真实纹理，失去高级质感，与国际影后气场格格不入，令网友难以接受。"
         },
@@ -261,7 +261,7 @@
           "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 6951647,
+          "hot_score": 6950282,
           "published_at": "",
           "summary_raw": "广东证监局近日连续查处两名财经自媒体大V。微信公众号“贩财局”运营者范某兴、抖音账号“财经刘掌柜”运营者刘某艺，均因无证券投资咨询从业资格却仍提供有偿荐股服务，被出具警示函。两人通过公开平台引流、私域变现的手法被逐一曝光。"
         },
@@ -271,7 +271,7 @@
           "url": "https://www.baidu.com/s?wd=2027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A3",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 6856688,
+          "hot_score": 6855811,
           "published_at": "",
           "summary_raw": "近期专家辟谣“2027羊年无春年不宜婚嫁”的说法，指出无春年只是没有立春日，与吉凶福祸婚丧嫁娶无关。此前，民间一直流传无春年不宜婚嫁的说法。2027年元旦将近，广州、深圳、佛山、珠海等地当天结婚登记全时段号源均已约满。"
         },
@@ -281,7 +281,7 @@
           "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 6759203,
+          "hot_score": 6762434,
           "published_at": "",
           "summary_raw": "据中国评剧院消息，中国评剧院演员，评剧小生名家周连生同志，于2026年12月24日在京逝世，终年80岁。此前，他14岁投身评剧事业专工小生，代表作有《刘伶醉酒》等，曾多次荣获省市级汇演一等奖。退休后他仍坚守教学岗位，为评剧传承倾注心血。"
         },
@@ -291,7 +291,7 @@
           "url": "https://www.baidu.com/s?wd=%E9%BB%84%E6%99%93%E6%98%8E%E8%87%AA%E6%9B%9D%E6%9B%BE%E5%9B%A0%E2%80%9C%E9%97%B9%E5%A4%AA%E5%A5%97%E2%80%9D%E5%B7%AE%E7%82%B9%E8%BD%BB%E7%94%9F",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 6663706,
+          "hot_score": 6663695,
           "published_at": "",
           "summary_raw": "近日，黄晓明自曝，曾因“闹太套”差点轻生，后靠《中国合伙人》走出低谷并实现和解。据悉，黄晓明曾在演唱奥运会歌曲《One World One Dream》时，英文歌词“not at all”因发音问题被网友调侃为“闹太套”，此梗在全网持续发酵数年。"
         },
@@ -301,7 +301,7 @@
           "url": "https://www.baidu.com/s?wd=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 6571606,
+          "hot_score": 6567166,
           "published_at": "",
           "summary_raw": "12月26日，孙莉和黄磊更新了一家人vlog，20岁女儿黄多多出镜，氛围看着很温馨。黄多多在妈妈镜头下尽显灵动少女感，显得更漂亮了。"
         },
@@ -311,7 +311,7 @@
           "url": "https://www.baidu.com/s?wd=%E7%BD%91%E5%8F%8B%E5%8F%913%E4%B8%AA%E5%A1%91%E6%96%99%E5%87%B3%E7%BB%91%E4%B8%80%E8%B5%B7%E5%BD%93%E5%85%AC%E4%BA%A4%E7%AB%99%E5%BA%A7%E6%A4%85",
           "source": "百度热搜",
           "category": "热搜",
-          "hot_score": 6469308,
+          "hot_score": 6470077,
           "published_at": "",
           "summary_raw": "12月26日，网友发视频称，浙江杭州316路公交站牌座椅用三个塑料凳绑在一起拴在站牌杆上，网友质疑其偷工减料。随后，记者联系了杭州公交集团，工作人员表示，他们还不太清楚这事情，会去核实，杭州的部分公交站点会设置座椅，但都是长条状的。"
         }
@@ -320,7 +320,7 @@
     {
       "key": "bilibili",
       "name": "B站",
-      "updated_at": "2026-12-26T15:51:40+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -329,7 +329,7 @@
           "url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E8%BE%B9%E7%95%8C%E4%B9%8B%E6%88%98%E5%85%A8%E9%9D%A2%E7%88%86%E5%8F%91",
           "source": "B站",
           "category": "视频",
-          "hot_score": 7606526,
+          "hot_score": 7662445,
           "published_at": "",
           "summary_raw": ""
         },
@@ -339,17 +339,7 @@
           "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%BC%8F%E5%BF%97%E6%80%AAAI%E7%9F%AD%E7%89%87%E7%BA%A2%E7%BA%BF",
           "source": "B站",
           "category": "视频",
-          "hot_score": 3547650,
-          "published_at": "",
-          "summary_raw": ""
-        },
-        {
-          "id": "5abd13d4292b2dc3",
-          "title": "影视飓风最长的一期",
-          "url": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E8%A7%86%E9%A3%93%E9%A3%8E%E6%9C%80%E9%95%BF%E7%9A%84%E4%B8%80%E6%9C%9F",
-          "source": "B站",
-          "category": "视频",
-          "hot_score": 3326695,
+          "hot_score": 3672793,
           "published_at": "",
           "summary_raw": ""
         },
@@ -359,7 +349,17 @@
           "url": "https://search.bilibili.com/all?keyword=%E6%B3%95%E5%9B%BD%E5%A4%A7%E4%BD%BF%E4%B9%9F%E6%98%AF%E5%94%B1%E4%B8%8A%E5%A4%A7%E4%B8%9C%E5%8C%97%E4%BA%86",
           "source": "B站",
           "category": "视频",
-          "hot_score": 3282793,
+          "hot_score": 3238888,
+          "published_at": "",
+          "summary_raw": ""
+        },
+        {
+          "id": "5abd13d4292b2dc3",
+          "title": "影视飓风最长的一期",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E8%A7%86%E9%A3%93%E9%A3%8E%E6%9C%80%E9%95%BF%E7%9A%84%E4%B8%80%E6%9C%9F",
+          "source": "B站",
+          "category": "视频",
+          "hot_score": 3179089,
           "published_at": "",
           "summary_raw": ""
         },
@@ -369,7 +369,7 @@
           "url": "https://search.bilibili.com/all?keyword=TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
           "source": "B站",
           "category": "视频",
-          "hot_score": 2508172,
+          "hot_score": 2458253,
           "published_at": "",
           "summary_raw": ""
         },
@@ -379,7 +379,7 @@
           "url": "https://search.bilibili.com/all?keyword=%E6%98%AF%E8%B0%81%E8%BF%98%E6%B2%A1%E7%94%9F%E6%88%90B%E7%AB%99%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A",
           "source": "B站",
           "category": "视频",
-          "hot_score": 1568524,
+          "hot_score": 1551324,
           "published_at": "",
           "summary_raw": ""
         },
@@ -389,17 +389,17 @@
           "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E5%A5%BD%E5%83%8F%E6%89%BE%E5%88%B0%E7%9C%9F%E7%9A%84%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8%E4%BA%86",
           "source": "B站",
           "category": "视频",
-          "hot_score": 1375415,
+          "hot_score": 1355444,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "0242841baceaaafa",
-          "title": "徐静雨评库里砍23分表现",
-          "url": "https://search.bilibili.com/all?keyword=%E5%BE%90%E9%9D%99%E9%9B%A8%E8%AF%84%E5%BA%93%E9%87%8C%E7%A0%8D23%E5%88%86%E8%A1%A8%E7%8E%B0",
+          "id": "9283f9e29c8248e2",
+          "title": "哈利波特与死亡火器",
+          "url": "https://search.bilibili.com/all?keyword=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E4%B8%8E%E6%AD%BB%E4%BA%A1%E7%81%AB%E5%99%A8",
           "source": "B站",
           "category": "视频",
-          "hot_score": 952806,
+          "hot_score": 1065849,
           "published_at": "",
           "summary_raw": ""
         },
@@ -409,17 +409,17 @@
           "url": "https://search.bilibili.com/all?keyword=TES%E5%9B%9E%E9%A1%BE%E4%B8%8E369%E7%9A%84%E4%B8%A4%E6%AE%B5%E6%97%85%E7%A8%8B",
           "source": "B站",
           "category": "视频",
-          "hot_score": 928648,
+          "hot_score": 979705,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "a7b595325249d638",
-          "title": "剧版哈利波特后续最新预告",
-          "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%90%8E%E7%BB%AD%E6%9C%80%E6%96%B0%E9%A2%84%E5%91%8A",
+          "id": "0242841baceaaafa",
+          "title": "徐静雨评库里砍23分表现",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BE%90%E9%9D%99%E9%9B%A8%E8%AF%84%E5%BA%93%E9%87%8C%E7%A0%8D23%E5%88%86%E8%A1%A8%E7%8E%B0",
           "source": "B站",
           "category": "视频",
-          "hot_score": 921378,
+          "hot_score": 848842,
           "published_at": "",
           "summary_raw": ""
         },
@@ -429,7 +429,7 @@
           "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E7%8E%8B%E6%98%AD%E5%90%9B%E6%A2%A6%E6%B1%9F%E5%8D%97%E7%9A%AE%E8%82%A4%E7%88%86%E6%96%99",
           "source": "B站",
           "category": "视频",
-          "hot_score": 921366,
+          "hot_score": 848840,
           "published_at": "",
           "summary_raw": ""
         },
@@ -439,17 +439,17 @@
           "url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE",
           "source": "B站",
           "category": "视频",
-          "hot_score": 921342,
+          "hot_score": 848838,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "28a65c56518dd01f",
-          "title": "鸣潮二创已经卷到做电影了",
-          "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86",
+          "id": "5791fb1b940315ff",
+          "title": "假如春晚小品全是网络热梗",
+          "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%98%A5%E6%99%9A%E5%B0%8F%E5%93%81%E5%85%A8%E6%98%AF%E7%BD%91%E7%BB%9C%E7%83%AD%E6%A2%97",
           "source": "B站",
           "category": "视频",
-          "hot_score": 921027,
+          "hot_score": 848837,
           "published_at": "",
           "summary_raw": ""
         },
@@ -459,17 +459,17 @@
           "url": "https://search.bilibili.com/all?keyword=%E6%9F%B4%E8%A5%BF%E5%92%8CKerry%E5%90%88%E4%BD%93%E5%9F%83%E5%8F%8A%E9%97%AF%E5%85%B3",
           "source": "B站",
           "category": "视频",
-          "hot_score": 919332,
+          "hot_score": 848837,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "a919421d2780274d",
-          "title": "UP主调查邵东观音岩污水",
-          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%B0%83%E6%9F%A5%E9%82%B5%E4%B8%9C%E8%A7%82%E9%9F%B3%E5%B2%A9%E6%B1%A1%E6%B0%B4",
+          "id": "48e6cd4c34c52a44",
+          "title": "自制动画替法老疼的人",
+          "url": "https://search.bilibili.com/all?keyword=%E8%87%AA%E5%88%B6%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%B3%95%E8%80%81%E7%96%BC%E7%9A%84%E4%BA%BA",
           "source": "B站",
           "category": "视频",
-          "hot_score": 917025,
+          "hot_score": 848725,
           "published_at": "",
           "summary_raw": ""
         }
@@ -636,7 +636,7 @@
     {
       "key": "github",
       "name": "GitHub Blog",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -744,7 +744,7 @@
     {
       "key": "hn",
       "name": "Hacker News",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -753,7 +753,7 @@
           "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 1919,
+          "hot_score": 1920,
           "published_at": "2026-12-23T19:17:45Z",
           "summary_raw": ""
         },
@@ -763,7 +763,7 @@
           "url": "https://freenet.org/about/news/freenet-1-0/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 988,
+          "hot_score": 993,
           "published_at": "2026-12-25T18:01:56Z",
           "summary_raw": ""
         },
@@ -773,7 +773,7 @@
           "url": "https://grugbrain.dev/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 632,
+          "hot_score": 634,
           "published_at": "2026-12-25T13:35:44Z",
           "summary_raw": ""
         },
@@ -783,7 +783,7 @@
           "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 562,
+          "hot_score": 564,
           "published_at": "2026-12-25T14:59:10Z",
           "summary_raw": ""
         },
@@ -803,7 +803,7 @@
           "url": "https://news.ycombinator.com/item?id=51053147",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 343,
+          "hot_score": 344,
           "published_at": "2026-12-25T19:53:20Z",
           "summary_raw": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Borde"
         },
@@ -813,8 +813,18 @@
           "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 339,
+          "hot_score": 341,
           "published_at": "2026-12-25T19:58:31Z",
+          "summary_raw": ""
+        },
+        {
+          "id": "e7303f4598385f62",
+          "title": "End of an Era",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "source": "Hacker News",
+          "category": "开发",
+          "hot_score": 299,
+          "published_at": "2026-12-25T21:29:57Z",
           "summary_raw": ""
         },
         {
@@ -828,22 +838,12 @@
           "summary_raw": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain the"
         },
         {
-          "id": "e7303f4598385f62",
-          "title": "End of an Era",
-          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-          "source": "Hacker News",
-          "category": "开发",
-          "hot_score": 293,
-          "published_at": "2026-12-25T21:29:57Z",
-          "summary_raw": ""
-        },
-        {
           "id": "e4a986529b68e4f9",
           "title": "C-Portify: USB-B to USB-C conversion kit",
           "url": "https://github.com/1c3d1v3r/C-Portify",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 194,
+          "hot_score": 197,
           "published_at": "2026-12-25T09:12:35Z",
           "summary_raw": ""
         },
@@ -853,7 +853,7 @@
           "url": "https://austinhenley.com/blog/challengingprojects.html",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 175,
+          "hot_score": 178,
           "published_at": "2026-12-25T18:26:27Z",
           "summary_raw": ""
         },
@@ -863,7 +863,7 @@
           "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 171,
+          "hot_score": 173,
           "published_at": "2026-12-25T23:17:07Z",
           "summary_raw": ""
         },
@@ -873,7 +873,7 @@
           "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 171,
+          "hot_score": 173,
           "published_at": "2026-12-25T04:38:21Z",
           "summary_raw": ""
         },
@@ -883,18 +883,18 @@
           "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 166,
+          "hot_score": 167,
           "published_at": "2026-12-25T18:32:19Z",
           "summary_raw": "https://www.space.com/space-exploration/international-space-..."
         },
         {
-          "id": "d9d12853c3c150aa",
-          "title": "Hy4.1 Flash",
-          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "id": "29785e3848eb4ff4",
+          "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+          "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
           "source": "Hacker News",
           "category": "开发",
-          "hot_score": 161,
-          "published_at": "2026-12-25T19:50:33Z",
+          "hot_score": 162,
+          "published_at": "2026-12-25T14:05:26Z",
           "summary_raw": ""
         }
       ]
@@ -902,49 +902,9 @@
     {
       "key": "ithome",
       "name": "IT之家",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
-        {
-          "id": "b3482337765447ca",
-          "title": "我国日均词元调用量超 1200 万亿，近半年时间增长一倍多",
-          "url": "https://www.ithome.com/1/047/901.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 07:50:26 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，据新华社从国家数据局获悉，截至 2026 年 11 月底， 我国日均词元调用量已超过 1200 万亿 。这一数据从 2024 年初的 1000 亿增至今年 6 月的 500 万亿， 近半年时间又增长了一倍多 。 2027 年全国数据工作会议日前在北京举行。国家数据局局长刘烈宏在会上介绍，我国词元服务新业态加快发展，围绕词元生产、流通、消费的产业生态正逐步构建， 以词元为表征的新经济形态加快培育成型，适合词元调用的新型数据产品不断涌现 。 IT之家注意到，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点 2026”活动，12 月 21 日揭晓 2026 年度字词。经语料库大数据推荐、专家评议和网友投票， 2026 国内字为“智”、国内词为“词元（Token）” 。 相关阅读： 《 我国日均词元调用量突破 500 万亿，中国大模型稳居全球第一梯队 》（2026-08-27）"
-        },
-        {
-          "id": "398e2c5e49d11ab1",
-          "title": "2026 年贺岁档全国总票房破 16 亿元，《复仇者联盟 5》电影领衔",
-          "url": "https://www.ithome.com/1/047/899.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 07:38:54 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，@灯塔专业版 今天（12 月 26 日）发布微博， 称截至 12 月 26 日，2026 年贺岁档（11 月 27 日 —12 月 31 日）档期总票房（含预售）突破 16 亿 ，《复仇者联盟 5》《王俊凯“当 · 潮汐漫溢”演唱会》《悲惨世界》暂列档期票房前三。 据IT之家了解，2026 年贺岁档从 11 月 27 日开始，到 12 月 31 日结束，共计 35 天。截至目前，2026 年贺岁档有近 70 部新片定档，题材多元、风格各异，覆盖不同年龄观众的观影喜好，包括《西游记之真假美猴王》《魔法秘境》《复仇者联盟 5》。 从贺岁档战况来看，今年贺岁档平均票价涨到 43.3 元，相比去年涨了 3 元，但总体票房相比去年有大幅回落，甚至不如 2024 年的水平。 延伸阅读 《复仇者联盟 5》全名为《复仇者联盟 5：毁灭之日》（Avengers: Doomsday），由安东尼 · 罗素、乔 · 罗素执导，小罗伯特 · 唐尼、克里斯 · 埃文斯、克里斯 · "
-        },
-        {
-          "id": "fb7d70eea3a3bc62",
-          "title": "周宏灏院士向中南大学捐赠 4469 万元，支持学校人才培养和科学研究事业",
-          "url": "https://www.ithome.com/1/047/898.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 07:38:33 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，12 月 26 日，在中南大学举办的科技创新与产业创新深度融合大会上， 中国工程院院士、中南大学教授周宏灏 （IT之家注读音：hào） 向中南大学教育基金会捐赠 4469 万元 ，设立周宏灏教育发展基金项目，用于支持学校人才培养和科学研究事业。 中南大学官网显示，周宏灏，男，汉族，1939 年 5 月出生，湖南长沙人。1962 年毕业于武汉医学院医疗系，1983 年赴香港大学医学院进修临床药理学，随后进入美国范德比尔特大学临床药理室担任高级研究员，1991 年回国创建我国第一所遗传药理研究所。1995 年 3 月任湖南医科大学副校长，2002 年 2 月任中南大学临床药理研究所所长。2005 年 12 月当选为中国工程院院士。 作为 我国遗传药理学、药物基因组学和个体化医学的开拓者与奠基人 ，他始终朝着“让用药更精准、让治疗更安全”的方向求索，率先提出并推动“量体裁衣”个体化药物治疗，创建我国首个个体化用药咨询中心，研制出首张个体化用药基因芯片，积极推动"
-        },
-        {
-          "id": "37690ba99490df55",
-          "title": "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%",
-          "url": "https://www.ithome.com/1/047/897.htm",
-          "source": "IT之家",
-          "category": "科技",
-          "hot_score": null,
-          "published_at": "Sat, 26 Dec 2026 07:35:54 GMT",
-          "summary_raw": "IT之家 12 月 26 日消息，据新华社今日报道，英国气象局近日发布消息说，研究人员通过采用新的训练方法，使人工智能（AI）天气预报模型在具有预测大尺度大气环流形势能力的同时，能更好呈现狭窄雨带等小尺度天气现象的细节。 该局与英国艾伦 · 图灵研究所联合开发的新版天气预报模型 FastNet v2.0 采用 间距约为 31 公里 的全球网格。 与此前版本模型相比，新版模型增加了总降水量等预报要素。此外，新版模型采用了一种特定数学方法，在按不同尺度区分天气特征的同时，能够保留其位置信息；而此前模型在训练过程中，虽能分析不同尺度天气特征，但在分析过程中会丢失相关的位置信息。以雨带为例，这种数学方法有助于模型在训练时获得对雨带大小、位置、走向等更准确预测的能力。 英国气象局的评估显示，与该局目前用于业务运行的网格间距为 10 公里的全球天气预报模型相比，新版模型对几乎所有参评气象要素的预报误差都有所降低，衡量预报误差的指标“均方根误差” 总体降低约 13% 。不过，新版模型目前仅涵盖现行业务"
-        },
         {
           "id": "efa314d125082b01",
           "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
@@ -1054,13 +1014,53 @@
           "hot_score": null,
           "published_at": "Sat, 26 Dec 2026 06:50:35 GMT",
           "summary_raw": "IT之家 12 月 26 日消息，12 月 25 日至 26 日，全国工业和信息化工作会议在京召开，总结 2026 年工作，分析当前形势，部署 2027 年任务。 会议强调，要加强和改进行业治理。健全规划政策落实机制，增强政策实施效果。 综合整治无序非理性竞争，做好光伏、锂电池等的产能调控 。围绕培育全国一体化技术市场等改革任务推出一系列政策举措。完善标准体系，实施以国家标准提升引领传统产业优化升级行动和新产业标准化领航工程。推动工信领域全国性行业协会商会规范健康发展。 IT之家注意到，本轮“内卷式”竞争治理已持续推进：2026 年 3 月，市场监管总局发文明确综合整治“内卷式”竞争，重点防治光伏、锂电池、新能源汽车等领域；2026 年 4 月，工信部、国家发改委、市场监管总局、国家能源局联合召开动力及储能电池行业企业座谈会，提出产能预警调控、规范价格竞争、压缩供应商账期等举措。 光伏领域，2026 年 6 月强制国标《硅多晶和锗单位产品能源消耗限额》发布，2026 年 7 月中国光伏行"
+        },
+        {
+          "id": "c68afaa4432e2e4c",
+          "title": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新",
+          "url": "https://www.ithome.com/1/047/883.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 06:46:30 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版， 更名为“个人税费”App ，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办 ，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具。 主要支持个人所得税综合所得年度汇算等纳税申报、专项附加扣除信息填报、收入纳税明细查询、异议申诉、涉税证明材料上传、委托代理等涉税业务办理，并配套提供在线咨询、热点问题、帮助中心等功能。 除了苹果 App Store 之外，安卓多家应用商店也已同步更新，鸿蒙版本也同步更新。 IT之家发稿前访问国家税务总局自然人电子税务局官网，在登录页面已显示“打开个人税费 APP 扫码登录”。"
+        },
+        {
+          "id": "c589705ffa943d1b",
+          "title": "随时接电话排障“熬干”打工人：PagerDuty 调查称超半数 On-call 运维人员身心疲惫，或于两年内离职",
+          "url": "https://www.ithome.com/1/047/882.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 06:46:26 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，企业系统供应商 PagerDuty 于 2026 年 9 月开展了一项名为《On-call 人员的“隐性待命”与离职及岗位退出预兆》的调查，相应调查面向千人以上企业中从事系统运维与维护、SRE（站点可靠性工程）、监控或安全运营工作的人员， 这些受访者在调查期间均承担非工作时间的 On-call 值班任务（上司在非工作时间来电话都需要迅速去排解故障），共有 300 人参与 。 相应调查主要分析了这些人士值班待命期间的具体负担、员工表现出的离职预兆，以及一线从业者希望企业采取的改善措施。其中超过半数的受访者存在不同程度的身心疲惫问题， 其中超半数人员称自己可能在未来两年内（截至 2028 年 9 月）离职或退出当前岗位 。 对此，PagerDuty 认为，对于需要全年 365 天、每天 24 小时稳定运行的企业系统而言，如何减轻负责处理非工作时间系统故障的值班人员负担，已成为企业面临的一项难题。 除了实际接到的故障通知和处理记录外，值班期间的待命时间本身也会"
+        },
+        {
+          "id": "e2dfa4b09eaca29d",
+          "title": "内存涨价 + 硬件堆料，消息称小米 REDMI 明年售价或冲上 7K-8K 档位",
+          "url": "https://www.ithome.com/1/047/881.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 06:45:19 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，@数码闲聊站 今天（26 日）下午在微博爆料称，红米明年预计会 冲上 7K-8K 档位 。随后，他在回复网友“是内存涨价太多还是硬件堆料太猛”一问时回复： 两个因素都有 。 就在本月早些时候，小米 REDMI Turbo 5 系列 开启了新一轮价格调整 。 其中 Turbo 5 标准版： 12GB+256GB 版本由首发价 1999 元升至 3299 元， 16GB+256GB 由 2299 元升至 3599 元， 12GB+512GB 由 2299 元升至 3799 元， 16GB+512GB 由 2599 元升至 4099 元。 相比 2026 年 1 月发布时的定价，四个版本累计上涨 1300 元至 1500 元。 REDMI Turbo 5 Max 现价为： 12GB+256GB 版本由首发价 2199 元升至 3599 元， 16GB+256GB 由 2499 元升至 3899 元， 12GB+512GB 由 2499 元升至 4099 元， "
+        },
+        {
+          "id": "055f333cf4dbc709",
+          "title": "利民 GPU BRACKET LCD 4.58 显卡支架国行发售：集成 LCD 副屏，249 元",
+          "url": "https://www.ithome.com/1/047/879.htm",
+          "source": "IT之家",
+          "category": "科技",
+          "hot_score": null,
+          "published_at": "Sat, 26 Dec 2026 06:35:12 GMT",
+          "summary_raw": "IT之家 12 月 26 日消息，Thermalright（利民 / 索摩乐）旗下 PC 配件 GPU BRACKET LCD 4.58 国行现已在京东发售。这一产品整合了显卡支架与 LCD 副屏，适用于侧透机箱环境， 定价 249 元 。 京东 利民 GPU BRACKET LCD 4.58 铝合金显卡支架 249 元 直达链接 GPU BRACKET LCD 4.58 主体为铝合金材质，底部采用磁吸固定；支撑高度可在 20~160mm 区间内调节，并以手拧螺丝固定；采用 4.56\" 320×960 500nits 液晶面板，覆盖 2.5D 弧面玻璃。"
         }
       ]
     },
     {
       "key": "kr",
       "name": "36氪",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -1151,7 +1151,7 @@
           "category": "商业",
           "hot_score": null,
           "published_at": "2026-12-24 13:10:11  +0800",
-          "summary_raw": "12月22日，以“文化遗产中的智绘守望”为主题的哈尼梯田三维数字化建档暨无人机遗产保护成果展在元阳哈尼梯田开展。 当天，大疆高精度测绘无人机 Matrice 4E 在哈尼梯田田埂间起飞，几十分钟内便精准采集到多依树等遗产区的田埂、道路、水沟及村落等地表细节，以毫米级分辨率为哈尼梯田构筑“数字档案”，并将高精度哈尼梯田三维数字化模型无偿赠予元阳县政府。 大疆无人机在哈尼梯田上空采集数据 本次交付的三维模型数据总量达270GB，综合运用大疆 Matrice 4E、Matrice 400 无人机及禅思 L3 激光雷达等设备和技术。通过低��航测、贴近摄影测量与三维重建，复杂地形中的细部信息得以高效采集，并转化为可量测、可比对、可持续更新的数字资料。 一直以来，对象复杂、环境恶劣、规范严格、专业人力稀缺是世界遗产保护中四层叠加的难点。过去，一座古建的高精度测绘往往需要专业团队驻场数月。如今，依托行业无人机、自动航线与处理软件，一名持证飞手在两小时内即可完成过去两个月的扫描量。 且相较于单纯依靠人"
+          "summary_raw": "12月22日，以“文化遗产中的智绘守望”为主题的哈尼梯田三维数字化建档暨无人机遗产保护成果展在元阳哈尼梯田开展。 当天，大疆高精度测绘无人机 Matrice 4E 在哈尼梯田田埂间起飞，几十分钟内便精准采集到多依树等遗产区的田埂、道路、水沟及村落等地表细节，以毫米级分辨率为哈尼梯田构筑“数字档案”，并将高精度哈尼梯田三维数字化模型无偿赠予元阳县政府。 大疆无人机在哈尼梯田上空采集数据 本次交付的三维模型数据总量达270GB，综合运用大疆 Matrice 4E、Matrice 400 无人机及禅思 L3 激光雷达等设备和技术。通过低空航测、贴近摄影测量与三维重建，复杂地形中的细部信息得以高效采集，并转化为可量测、可比对、可持续更新的数字资料。 一直以来，对象复杂、环境恶劣、规范严格、专业人力稀缺是世界遗产保护中四层叠加的难点。过去，一座古建的高精度测绘往往需要专业团队驻场数月。如今，依托行业无人机、自动航线与处理软件，一名持证飞手在两小时内即可完成过去两个月的扫描量。 且相较于单纯依靠人工"
         },
         {
           "id": "e0fca440f1e0a3f6",
@@ -1218,7 +1218,7 @@
     {
       "key": "sspai",
       "name": "少数派",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -1326,7 +1326,7 @@
     {
       "key": "tc",
       "name": "TechCrunch",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -1484,7 +1484,7 @@
     {
       "key": "tencent",
       "name": "腾讯新闻",
-      "updated_at": "2026-12-26T15:54:46+08:00",
+      "updated_at": "2026-12-26T15:56:14+08:00",
       "status": "live",
       "items": [
         {
@@ -1642,7 +1642,7 @@
     {
       "key": "thepaper",
       "name": "澎湃新闻",
-      "updated_at": "2026-12-26T15:54:46+08:00",
+      "updated_at": "2026-12-26T15:56:14+08:00",
       "status": "live",
       "items": [
         {
@@ -1800,156 +1800,156 @@
     {
       "key": "toutiao",
       "name": "今日头条",
-      "updated_at": "2026-12-26T15:54:46+08:00",
+      "updated_at": "2026-12-26T15:56:14+08:00",
       "status": "live",
       "items": [
         {
-          "id": "ff6699e16d468904",
+          "id": "9ddc84616f2bc1fc",
           "title": "中国AI公司拒绝向Anthropic授权",
-          "url": "https://www.toutiao.com/trending/7723045829933727782/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723045829933727782%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7723045829933727782",
+          "url": "https://www.toutiao.com/trending/7723045829933727782/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723045829933727782%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7723045829933727782",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 11807211,
+          "hot_score": 11836012,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "644e240cbe286d68",
+          "id": "cc0676e05554ae8e",
           "title": "荷兰光刻机巨头为何急着自救",
-          "url": "https://www.toutiao.com/trending/7723074331572240922/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723074331572240922%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8D%B7%E5%85%B0%E5%85%89%E5%88%BB%E6%9C%BA%E5%B7%A8%E5%A4%B4%E4%B8%BA%E4%BD%95%E6%80%A5%E7%9D%80%E8%87%AA%E6%95%91%22%7D&rank=&style_id=40132&topic_id=7723074331572240922",
+          "url": "https://www.toutiao.com/trending/7723074331572240922/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723074331572240922%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8D%B7%E5%85%B0%E5%85%89%E5%88%BB%E6%9C%BA%E5%B7%A8%E5%A4%B4%E4%B8%BA%E4%BD%95%E6%80%A5%E7%9D%80%E8%87%AA%E6%95%91%22%7D&rank=&style_id=40132&topic_id=7723074331572240922",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 10683606,
+          "hot_score": 10709667,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "7052897fc0f2fecc",
+          "id": "546a3e846b208757",
           "title": "2026这些突破振奋人心",
-          "url": "https://www.toutiao.com/trending/7723505175540846131/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723505175540846131%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83%22%7D&rank=&style_id=40132&topic_id=7723505175540846131",
+          "url": "https://www.toutiao.com/trending/7723505175540846131/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723505175540846131%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83%22%7D&rank=&style_id=40132&topic_id=7723505175540846131",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 9666927,
+          "hot_score": 9690507,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "495d73eaf4261992",
+          "id": "3ead3c47f8c97e45",
           "title": "中纪委指导县级查办一批小官大贪",
-          "url": "https://www.toutiao.com/trending/7723482641856627210/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723482641856627210%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BA%AA%E5%A7%94%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%9F%A5%E5%8A%9E%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA%22%7D&rank=&style_id=40132&topic_id=7723482641856627210",
+          "url": "https://www.toutiao.com/trending/7723482641856627210/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723482641856627210%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BA%AA%E5%A7%94%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%9F%A5%E5%8A%9E%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA%22%7D&rank=&style_id=40132&topic_id=7723482641856627210",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 8746997,
+          "hot_score": 8768334,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "08facf56ed1c2743",
+          "id": "210604c9f80c24b1",
           "title": "毛主席孙媳诵读“我失杨花君失柳”",
-          "url": "https://www.toutiao.com/trending/7723414256725672458/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723414256725672458%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%AD%99%E5%AA%B3%E8%AF%B5%E8%AF%BB%E2%80%9C%E6%88%91%E5%A4%B1%E6%9D%A8%E8%8A%B1%E5%90%9B%E5%A4%B1%E6%9F%B3%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7723414256725672458",
+          "url": "https://www.toutiao.com/trending/7723414256725672458/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723414256725672458%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%AD%99%E5%AA%B3%E8%AF%B5%E8%AF%BB%E2%80%9C%E6%88%91%E5%A4%B1%E6%9D%A8%E8%8A%B1%E5%90%9B%E5%A4%B1%E6%9F%B3%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7723414256725672458",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 7914610,
+          "hot_score": 7933916,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "13967d57db9d93cd",
+          "id": "af1b807ae873f360",
           "title": "人民日报评上海打车新规",
-          "url": "https://www.toutiao.com/trending/7717133749548224034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717133749548224034%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%22%7D&rank=&style_id=40132&topic_id=7717133749548224034",
+          "url": "https://www.toutiao.com/trending/7717133749548224034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717133749548224034%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%22%7D&rank=&style_id=40132&topic_id=7717133749548224034",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 7161435,
+          "hot_score": 7178904,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "f405eadcb10ecefc",
-          "title": "嫂子连清三天杂草等家人过年",
-          "url": "https://www.toutiao.com/trending/7723141846239494694/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723141846239494694%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AB%82%E5%AD%90%E8%BF%9E%E6%B8%85%E4%B8%89%E5%A4%A9%E6%9D%82%E8%8D%89%E7%AD%89%E5%AE%B6%E4%BA%BA%E8%BF%87%E5%B9%B4%22%7D&rank=&style_id=40132&topic_id=7723141846239494694",
-          "source": "今日头条",
-          "category": "新闻",
-          "hot_score": 6479934,
-          "published_at": "",
-          "summary_raw": ""
-        },
-        {
-          "id": "1d8ab64de73a5d60",
-          "title": "重温毛主席留下的传世名句",
-          "url": "https://www.toutiao.com/trending/7723139517720805419/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723139517720805419%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%8D%E6%B8%A9%E6%AF%9B%E4%B8%BB%E5%B8%AD%E7%95%99%E4%B8%8B%E7%9A%84%E4%BC%A0%E4%B8%96%E5%90%8D%E5%8F%A5%22%7D&rank=&style_id=40132&topic_id=7723139517720805419",
-          "source": "今日头条",
-          "category": "新闻",
-          "hot_score": 5863287,
-          "published_at": "",
-          "summary_raw": ""
-        },
-        {
-          "id": "d5daf8f8b8cdaabd",
+          "id": "beba4eb95c2bbdc9",
           "title": "七旬夫妇4年投保889万元无力续缴",
-          "url": "https://www.toutiao.com/trending/7723440122816892452/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723440122816892452%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%83%E6%97%AC%E5%A4%AB%E5%A6%874%E5%B9%B4%E6%8A%95%E4%BF%9D889%E4%B8%87%E5%85%83%E6%97%A0%E5%8A%9B%E7%BB%AD%E7%BC%B4%22%7D&rank=&style_id=40132&topic_id=7723440122816892452",
+          "url": "https://www.toutiao.com/trending/7723440122816892452/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723440122816892452%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%83%E6%97%AC%E5%A4%AB%E5%A6%874%E5%B9%B4%E6%8A%95%E4%BF%9D889%E4%B8%87%E5%85%83%E6%97%A0%E5%8A%9B%E7%BB%AD%E7%BC%B4%22%7D&rank=&style_id=40132&topic_id=7723440122816892452",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 5305322,
+          "hot_score": 6495741,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "75da2921a2ece56f",
-          "title": "乌军战机保障为何陷入困境",
-          "url": "https://www.toutiao.com/trending/7723497956644490795/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723497956644490795%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B9%8C%E5%86%9B%E6%88%98%E6%9C%BA%E4%BF%9D%E9%9A%9C%E4%B8%BA%E4%BD%95%E9%99%B7%E5%85%A5%E5%9B%B0%E5%A2%83%22%7D&rank=&style_id=40132&topic_id=7723497956644490795",
+          "id": "bfcae0fe9e2872d8",
+          "title": "重温毛主席留下的传世名句",
+          "url": "https://www.toutiao.com/trending/7723139517720805419/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723139517720805419%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%8D%E6%B8%A9%E6%AF%9B%E4%B8%BB%E5%B8%AD%E7%95%99%E4%B8%8B%E7%9A%84%E4%BC%A0%E4%B8%96%E5%90%8D%E5%8F%A5%22%7D&rank=&style_id=40132&topic_id=7723139517720805419",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 4800453,
+          "hot_score": 5877590,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "9794f1cfec99dfb1",
+          "id": "0ffbac8e6c6dbadc",
+          "title": "嫂子连清三天杂草等家人过年",
+          "url": "https://www.toutiao.com/trending/7723141846239494694/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723141846239494694%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AB%82%E5%AD%90%E8%BF%9E%E6%B8%85%E4%B8%89%E5%A4%A9%E6%9D%82%E8%8D%89%E7%AD%89%E5%AE%B6%E4%BA%BA%E8%BF%87%E5%B9%B4%22%7D&rank=&style_id=40132&topic_id=7723141846239494694",
+          "source": "今日头条",
+          "category": "新闻",
+          "hot_score": 5318263,
+          "published_at": "",
+          "summary_raw": ""
+        },
+        {
+          "id": "20ddff9da8638ef8",
+          "title": "伊朗议长：美国已无力实现军事目标",
+          "url": "https://www.toutiao.com/trending/7723464071316996635/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723464071316996635%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E8%AE%AE%E9%95%BF%EF%BC%9A%E7%BE%8E%E5%9B%BD%E5%B7%B2%E6%97%A0%E5%8A%9B%E5%AE%9E%E7%8E%B0%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87%22%7D&rank=&style_id=40132&topic_id=7723464071316996635",
+          "source": "今日头条",
+          "category": "新闻",
+          "hot_score": 4812163,
+          "published_at": "",
+          "summary_raw": ""
+        },
+        {
+          "id": "44d8fbbc32f12ef4",
           "title": "这些降雪天气相关信息都是假的",
-          "url": "https://www.toutiao.com/trending/7723180161902133267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723180161902133267%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7723180161902133267",
+          "url": "https://www.toutiao.com/trending/7723180161902133267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723180161902133267%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7723180161902133267",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 4343630,
+          "hot_score": 4354225,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "08cbf24bd3ff1225",
+          "id": "3026e84cff556e42",
           "title": "22岁乡镇女教师厕所烧炭身亡",
-          "url": "https://www.toutiao.com/trending/7723449834128018963/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723449834128018963%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2222%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%22%7D&rank=&style_id=40132&topic_id=7723449834128018963",
+          "url": "https://www.toutiao.com/trending/7723449834128018963/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723449834128018963%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2222%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%22%7D&rank=&style_id=40132&topic_id=7723449834128018963",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 3930279,
+          "hot_score": 3939866,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "331a6e07482c9f63",
+          "id": "05df0200a6b2901b",
           "title": "黄轩是如何逆袭的",
-          "url": "https://www.toutiao.com/trending/7723243425562985011/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723243425562985011%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E8%BD%A9%E6%98%AF%E5%A6%82%E4%BD%95%E9%80%86%E8%A2%AD%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7723243425562985011",
+          "url": "https://www.toutiao.com/trending/7723243425562985011/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723243425562985011%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E8%BD%A9%E6%98%AF%E5%A6%82%E4%BD%95%E9%80%86%E8%A2%AD%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7723243425562985011",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 3556263,
+          "hot_score": 3564938,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "8a5dd95e776081d2",
-          "title": "EUV光刻绕不开日本吗",
-          "url": "https://www.toutiao.com/trending/7723496317355298330/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723496317355298330%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22EUV%E5%85%89%E5%88%BB%E7%BB%95%E4%B8%8D%E5%BC%80%E6%97%A5%E6%9C%AC%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7723496317355298330",
+          "id": "15c035551bfe1234",
+          "title": "乌军战机保障为何陷入困境",
+          "url": "https://www.toutiao.com/trending/7723497956644490795/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723497956644490795%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B9%8C%E5%86%9B%E6%88%98%E6%9C%BA%E4%BF%9D%E9%9A%9C%E4%B8%BA%E4%BD%95%E9%99%B7%E5%85%A5%E5%9B%B0%E5%A2%83%22%7D&rank=&style_id=40132&topic_id=7723497956644490795",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 3217840,
+          "hot_score": 3225689,
           "published_at": "",
           "summary_raw": ""
         },
         {
-          "id": "343072fea7361e56",
+          "id": "fe263e62512ed1e7",
           "title": "探访武汉东湖宾馆毛主席故居",
-          "url": "https://www.toutiao.com/trending/7723189487009792054/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2216%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723189487009792054%22%2C%22hot_board_impr_id%22%3A%22202612261554545E5E261B113BEFBC9B76%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%8E%A2%E8%AE%BF%E6%AD%A6%E6%B1%89%E4%B8%9C%E6%B9%96%E5%AE%BE%E9%A6%86%E6%AF%9B%E4%B8%BB%E5%B8%AD%E6%95%85%E5%B1%85%22%7D&rank=&style_id=40132&topic_id=7723189487009792054",
+          "url": "https://www.toutiao.com/trending/7723189487009792054/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2216%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723189487009792054%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%8E%A2%E8%AE%BF%E6%AD%A6%E6%B1%89%E4%B8%9C%E6%B9%96%E5%AE%BE%E9%A6%86%E6%AF%9B%E4%B8%BB%E5%B8%AD%E6%95%85%E5%B1%85%22%7D&rank=&style_id=40132&topic_id=7723189487009792054",
           "source": "今日头条",
           "category": "新闻",
-          "hot_score": 2911622,
+          "hot_score": 2918724,
           "published_at": "",
           "summary_raw": ""
         }
@@ -1958,7 +1958,7 @@
     {
       "key": "v2ex",
       "name": "V2EX",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -2056,7 +2056,7 @@
     {
       "key": "verge",
       "name": "The Verge",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {
@@ -2480,7 +2480,7 @@
     {
       "key": "zhihu",
       "name": "知乎",
-      "updated_at": "2026-12-26T15:51:15+08:00",
+      "updated_at": "2026-12-26T15:52:31+08:00",
       "status": "cached",
       "items": [
         {

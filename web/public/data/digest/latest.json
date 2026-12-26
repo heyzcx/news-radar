@@ -1,9 +1,27 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T15:52:31+08:00",
+  "updated_at": "2026-12-26T15:56:14+08:00",
   "mode": "ai",
-  "intro": "今日科技与体育领域备受关注：长鑫科技宣布首次回购公司股份1352.04万股并支付5亿元；同时，NBA赛场上首次上演了詹姆斯父子同台对决的历史性一幕。多项行业动态与热点事件引发广泛讨论。",
+  "intro": "近期科技与商业领域动态频繁，其中华为海思发布了面向轻智能终端的Hi3322V RISC-V芯片，日本修订车辆安全标准并允许部分无人车取消方向盘和踏板以铺路特斯拉Cybercab。这些进展展现了智能硬件与自动驾驶法规的最新突破。",
   "items": [
+    {
+      "id": "efa314d125082b01",
+      "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+      "url": "https://www.ithome.com/1/047/896.htm",
+      "source": "IT之家",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "Sat, 26 Dec 2026 07:32:54 GMT",
+      "summary_raw": "IT之家 12 月 26 日消息，今天（12 月 26 日）在武汉光谷希尔顿酒店举办的“2026 上海海思开发者大会”上，华为旗下上海海思面向轻智能终端， 发布型号为 Hi3322V 的 RISC-V 芯片。 IT之家查询华为海思官网，附上官方规格信息如下： 模块 规格与能力 CPU RISC-V LINX 双核架构：主核 MCPU 266MHz + 连接核 BCPU 64MHz；主核可深度睡眠，连接核维持无线连接 AI 算力 内置 Nano NPU，主频 200MHz，INT8 算力 50 GOPS；支持端侧语音智能处理、多路精准拾音、降噪与智能唤醒 GPU 与显示 海思自研仿 3D GPU（2.5D 图形引擎）；支持矢量绘制 8 倍抗锯齿、多图层合成、高斯模糊、JPEG/H.264 解码；2-Lane MIPI-DSI / QSPI 显示接口 音频 HiFi3 DSP，官网标称 300MHz；Audio ADC / DAC，支持降噪与回声消除、音频编码、四轨混音及低功耗硬件唤醒 无线",
+      "score": 8,
+      "tags": [
+        "华为海思",
+        "RISC-V芯片",
+        "星闪2.0"
+      ],
+      "zh": "华为海思在武汉光谷举办的开发者大会上发布了型号为Hi3322V的RISC-V芯片，集成自研仿3D GPU并支持星闪2.0。",
+      "en": "Huawei HiSilicon released the Hi3322V RISC-V chip for lightweight smart terminals at a developer conference in Wuhan, featuring a self-developed pseudo-3D GPU and NearLink 2.0 support."
+    },
     {
       "id": "946ea8b1ce394865",
       "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
@@ -15,12 +33,30 @@
       "summary_raw": "今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。全集团约90%员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。 京东集团此前曾表示，自2024年10月1日起，京东零售集团和职能体系将用两年时间实现20薪，其他部门也将随后陆续启动加薪计划。记者从知情人士处了解，今年20薪如期落地，在部分业务业绩未",
       "score": 8,
       "tags": [
-        "长鑫科技",
         "京东年终奖",
-        "股份回购"
+        "长鑫科技",
+        "回购股份"
       ],
-      "zh": "长鑫科技宣布首次回购公司股份1352.04万股，支付金额达5亿元。同时，京东公布年终奖方案，绩效A+员工将获得12倍月薪。",
-      "en": "ChangXin Memory Technologies announced its first buyback of 13.52 million shares, paying 500 million yuan. Meanwhile, JD.com released its year-end bonus plan, with A+ performance employees receiving 12 times their monthly salary."
+      "zh": "京东公布了年终奖方案，绩效A+员工将获得12倍月薪；同时长鑫科技首次回购1352.04万股公司股份。",
+      "en": "JD.com announced its year-end bonus plan offering A+ performers 12 times their monthly salary, while ChangXin Memory Technologies repurchased 13.5204 million shares for the first time."
+    },
+    {
+      "id": "09b585dee557535e",
+      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+      "url": "https://www.ithome.com/1/047/895.htm",
+      "source": "IT之家",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "Sat, 26 Dec 2026 07:29:25 GMT",
+      "summary_raw": "IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。 据 CNET Japan 报道，此次适用豁免的对象是未设驾驶席、仅能以不高于 6 km/h 的速度手动驾驶的自动驾驶车辆。符合条件的车型无需配备方向盘、油门和刹车踏板等驾驶操作装置，车道偏离警告等面向驾驶员的提示装置，以及后视镜等与驾驶员视野有关的标准也不再适用。无人驾驶卡车还可豁免碰撞试验、车窗玻璃强度等部分乘员保护要求。 此前，没有人工驾驶操控装置的车辆需逐辆申请特别许可。修订后的标准引入联合国世界车辆法规协调论坛（UN / WP.29）2026 年 6 月通过的相关修订，使此类车辆可以按车型整体获得认证。 本次法规调整还将一项面向 L3 和 L4 级自动驾驶系统的联合国新国际标准纳入日本法规，新车型",
+      "score": 8,
+      "tags": [
+        "自动驾驶",
+        "特斯拉Cybercab",
+        "日本交通法规"
+      ],
+      "zh": "日本国土交通省宣布修订车辆安全标准，允许符合条件的无人驾驶车辆取消方向盘、踏板等装置，为特斯拉Cybercab进入日本铺路。",
+      "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism revised vehicle safety standards to allow qualified driverless cars to omit steering wheels and pedals, paving the way for Tesla's Cybercab."
     },
     {
       "id": "de856db9913becb5",
@@ -34,28 +70,10 @@
       "score": 7,
       "tags": [
         "NBA",
-        "詹姆斯父子对决"
+        "詹姆斯父子"
       ],
-      "zh": "NBA赛场上首次上演了詹姆斯父子的对决。",
-      "en": "The NBA staged a father-son showdown between the Jameses for the first time."
-    },
-    {
-      "id": "efa314d125082b01",
-      "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
-      "url": "https://www.ithome.com/1/047/896.htm",
-      "source": "IT之家",
-      "category": "科技",
-      "hot_score": null,
-      "published_at": "Sat, 26 Dec 2026 07:32:54 GMT",
-      "summary_raw": "IT之家 12 月 26 日消息，今天（12 月 26 日）在武汉光谷希尔顿酒店举办的“2026 上海海思开发者大会”上，华为旗下上海海思面向轻智能终端， 发布型号为 Hi3322V 的 RISC-V 芯片。 IT之家查询华为海思官网，附上官方规格信息如下： 模块 规格与能力 CPU RISC-V LINX 双核架构：主核 MCPU 266MHz + 连接核 BCPU 64MHz；主核可深度睡眠，连接核维持无线连接 AI 算力 内置 Nano NPU，主频 200MHz，INT8 算力 50 GOPS；支持端侧语音智能处理、多路精准拾音、降噪与智能唤醒 GPU 与显示 海思自研仿 3D GPU（2.5D 图形引擎）；支持矢量绘制 8 倍抗锯齿、多图层合成、高斯模糊、JPEG/H.264 解码；2-Lane MIPI-DSI / QSPI 显示接口 音频 HiFi3 DSP，官网标称 300MHz；Audio ADC / DAC，支持降噪与回声消除、音频编码、四轨混音及低功耗硬件唤醒 无线",
-      "score": 7,
-      "tags": [
-        "华为海思",
-        "RISC-V芯片",
-        "Hi3322V"
-      ],
-      "zh": "华为海思在上海海思开发者大会上发布了面向轻智能终端的RISC-V芯片Hi3322V，该芯片采用自研仿3D GPU并支持星闪2.0。",
-      "en": "Huawei HiSilicon released the Hi3322V RISC-V chip for light smart terminals at the developer conference, featuring a self-developed pseudo-3D GPU and NearLink 2.0 support."
+      "zh": "NBA赛场首次上演了勒布朗·詹姆斯与布朗尼·詹姆斯的父子同台对决。",
+      "en": "The NBA staged the first-ever father-son matchup between LeBron James and Bronny James."
     },
     {
       "id": "49748b1d1959c091",
@@ -70,28 +88,46 @@
       "tags": [
         "SpaceX",
         "高强度工作",
-        "员工诉讼"
+        "诉讼"
       ],
-      "zh": "一名24岁SpaceX员工因长期承受高强度工作不幸轻生，其家属已向美国联邦法院起诉SpaceX。",
-      "en": "A 24-year-old SpaceX employee tragically died by suicide after enduring long-term high-intensity work, and their family has filed a lawsuit against SpaceX in a U.S. federal court."
+      "zh": "SpaceX一名24岁集成技术员因长期高强度工作于7月轻生，其家属已向美国联邦法院起诉SpaceX。",
+      "en": "A 24-year-old SpaceX integration technician died by suicide in July following prolonged high-intensity work, and his family has sued SpaceX in a U.S. federal court."
     },
     {
-      "id": "09b585dee557535e",
-      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
-      "url": "https://www.ithome.com/1/047/895.htm",
-      "source": "IT之家",
-      "category": "科技",
+      "id": "9cbac2fbda735055",
+      "title": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发",
+      "url": "https://36kr.com/p/4126212773829120?f=rss",
+      "source": "36氪",
+      "category": "商业",
       "hot_score": null,
-      "published_at": "Sat, 26 Dec 2026 07:29:25 GMT",
-      "summary_raw": "IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。 据 CNET Japan 报道，此次适用豁免的对象是未设驾驶席、仅能以不高于 6 km/h 的速度手动驾驶的自动驾驶车辆。符合条件的车型无需配备方向盘、油门和刹车踏板等驾驶操作装置，车道偏离警告等面向驾驶员的提示装置，以及后视镜等与驾驶员视野有关的标准也不再适用。无人驾驶卡车还可豁免碰撞试验、车窗玻璃强度等部分乘员保护要求。 此前，没有人工驾驶操控装置的车辆需逐辆申请特别许可。修订后的标准引入联合国世界车辆法规协调论坛（UN / WP.29）2026 年 6 月通过的相关修订，使此类车辆可以按车型整体获得认证。 本次法规调整还将一项面向 L3 和 L4 级自动驾驶系统的联合国新国际标准纳入日本法规，新车型",
+      "published_at": "2026-12-25 17:19:36  +0800",
+      "summary_raw": "过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。 36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。PettiChat也正式成为科大讯飞生态合作伙伴。 这是PettiChat今年第二次对外披露融资。2026年4月，36氪曾报道，PettiChat获得由浙大校友基金藕舫天使与华旦天使联合投资的100万美元种子轮融资。当时，这家创业公司推出了一款AI硬件产品——宠物AI翻译器。这款佩戴在宠物项圈上的智能设备，尝试将猫狗的叫声翻译成人类能够理解的语言，也可以将主",
       "score": 7,
       "tags": [
-        "日本车辆安全标准",
-        "无人驾驶",
-        "特斯拉Cybercab"
+        "宠物AI",
+        "PettiChat",
+        "科大讯飞"
       ],
-      "zh": "日本国土交通省宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置。",
-      "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism announced revisions to vehicle safety standards, allowing eligible driverless vehicles to omit steering wheels, pedals, and mirrors."
+      "zh": "宠物AI科技公司PettiChat完成千万元级天使轮融资，由科大讯飞等投资，成为其生态合作伙伴。",
+      "en": "Pet AI tech company PettiChat completed an angel round of financing worth tens of millions of yuan with backing from iFlytek and other investors, becoming its ecosystem partner."
+    },
+    {
+      "id": "44bcc11090edcd22",
+      "title": "回顾：2026这些突破振奋人心",
+      "url": "https://view.inews.qq.com/a/20261226A047B800",
+      "source": "腾讯新闻",
+      "category": "新闻",
+      "hot_score": 2436310,
+      "published_at": "2026-12-26 06:30:00",
+      "summary_raw": "2026年是“十五五”开局之年这一年“世界第一”“历史新高”频现一桩桩突破、一份份荣光汇聚成向前生长的磅礴力量一组海报骄傲回顾我国2026年高光时刻2027年新的征程即将开启让我们向着新的目标，出发！ 监制丨郑弘制片人丨刘峻廷策划丨王丹妮编辑丨巩丽慧视觉丨李承章 2026中央广播电视总台版权所有。未经许可，请勿转载...",
+      "score": 7,
+      "tags": [
+        "2026回顾",
+        "高光时刻",
+        "十五五"
+      ],
+      "zh": "总台发布海报回顾2026年我国在高光时刻取得的突破与历史新高。",
+      "en": "CMG released posters reviewing China's breakthroughs and historic highs achieved during 2026."
     }
   ]
 }
