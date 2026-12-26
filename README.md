@@ -43,3 +43,7 @@ npm run preview
 3. 在 Actions → Update and deploy → Run workflow 首次发布。之后按 UTC 每偶数小时第 5 分钟刷新热榜，每天 UTC 23:30（北京时间次日 07:30）生成日报。GitHub 的定时执行可能延迟。
 
 也可在 Vercel 导入仓库，Root Directory 选 web，构建 npm run build，输出 dist。只用 Vercel 时需另行运行采集并推送数据，随附工作流依赖 Pages 已启用。
+
+### 当前发布状态
+
+[线上站点](https://heyzcx.github.io/news-radar/) 已通过 gh-pages 分支发布。定时更新尚未激活。使用具备 workflow 权限的账户将根目录 update-and-deploy.yml.example 复制到 .github/workflows/update-and-deploy.yml 并提交，再按上文切换至 GitHub Actions。
