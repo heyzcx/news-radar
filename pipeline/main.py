@@ -40,7 +40,7 @@ def get(url):
 
 
 def collect(key):
-    path = CACHE/(key+('-v2' if key in ('xiaohongshu','kuaishou','juejin') else '')+'.json')
+    path = CACHE/(key+('-v3' if key in ('kuaishou','juejin') else '-v2' if key=='xiaohongshu' else '')+'.json')
     state = read(path,{})
     fallback = state.get('board') or previous.get(key) or seed.get(key)
     now = time.time()
@@ -54,6 +54,8 @@ def collect(key):
         if not rows:
             raise ValueError('empty feed')
         board = dict(key=key,name=module.NAME,updated_at=updated,status='live',items=rows)
+        if key in ('juejin','kuaishou'):
+            board['origin'] = 'hub' if isinstance(result,tuple) else 'direct'
         write(path,dict(board=board,next=now+900))
         return board
     except Exception as exc:
@@ -79,3 +81,4 @@ if __name__ == '__main__':
     if '--hot' not in sys.argv or not (DATA/'digest/latest.json').exists():
         from ai_editor import publish
         publish(boards,stamp,DATA,read,write)
+

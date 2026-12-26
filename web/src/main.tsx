@@ -41,6 +41,7 @@ type Digest = {
   items: PickStory[];
 };
 type Board = {
+  origin?: "direct" | "hub";
   name: string;
   key: string;
   status: string;
@@ -83,6 +84,9 @@ const metrics: Record<string, string> = {
   douban: "喜欢",
   tieba: "讨论",
   hupu: "回复",
+  netease: "热门顺序",
+  ifeng: "热点顺序",
+  cls: "阅读",
   baidu: "热度",
   toutiao: "热度",
   xiaohongshu: "热度",
@@ -105,6 +109,9 @@ const colors: Record<string, string> = {
   豆瓣: "#159659",
   虎扑: "#be1b36",
   掘金: "#1e80ff",
+  网易新闻: "#db3036",
+  凤凰新闻: "#cc621b",
+  财联社: "#28569e",
   百度热搜: "#3455ef",
   今日头条: "#e83a34",
   小红书: "#ff2442",
@@ -135,6 +142,9 @@ function Source({ name }: { name: string }) {
             豆瓣: "豆",
             虎扑: "虎",
             掘金: "掘",
+            网易新闻: "易",
+            凤凰新闻: "凤",
+            财联社: "财",
             百度热搜: "百",
             今日头条: "头",
             小红书: "红",
@@ -230,7 +240,7 @@ function Landscape() {
 }
 const groups: Record<string, string[]> = {
   全网热搜: ["baidu", "weibo", "zhihu"],
-  综合新闻: ["toutiao", "tencent", "thepaper"],
+  综合新闻: ["toutiao", "tencent", "thepaper", "netease", "ifeng", "cls"],
   视频生活: ["xiaohongshu", "douyin", "kuaishou", "bilibili"],
   社区讨论: ["tieba", "douban", "hupu", "v2ex"],
   国内科技: ["kr", "ithome", "sspai", "juejin"],
@@ -253,7 +263,7 @@ function Ranking({
   const list = b.items
     .map((r, i) => ({ r, rank: i + 1 }))
     .filter(({ r }) => match(r));
-  const hub = ["juejin", "kuaishou"].includes(b.key);
+  const hub = b.origin !== "direct" && ["juejin", "kuaishou"].includes(b.key);
   const shared = hub || ["weibo", "douyin", "xiaohongshu"].includes(b.key);
   const archive = b.items[0]?.category === "日榜";
   const label =
@@ -265,7 +275,9 @@ function Ranking({
           ? "公开快照"
           : b.status === "cached"
             ? "缓存"
-            : "已抓取";
+            : b.origin === "direct"
+              ? "平台直采"
+              : "已抓取";
   const full = expanded || !!query.trim();
   return (
     <article className="ranking">
@@ -370,7 +382,8 @@ async function recentRedNote(): Promise<Board | undefined> {
     new Set(items.map((r) => r.id)).size !== items.length ||
     (items[0].title === "用万能旅行拍照姿势美美出片" &&
       items[0].hot_score === 9475000 &&
-      items[1].title === "耗时三年拍下古诗词里的中国" && items[1].hot_score === 9348000)
+      items[1].title === "耗时三年拍下古诗词里的中国" &&
+      items[1].hot_score === 9348000)
   )
     return;
   return {
@@ -714,4 +727,3 @@ function App() {
   );
 }
 createRoot(document.getElementById("root")!).render(<App />);
-

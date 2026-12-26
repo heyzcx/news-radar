@@ -32,3 +32,16 @@ def hub(get, key, name, prefix, category):
             for title,url in re.findall(r'^\d+\. \[(.+?)\]\((https://[^ )]+)\)',block,re.M)
             if url.startswith(prefix)]
     return rows, stamp.isoformat()
+
+
+def ranked(get, direct, key, name, prefix, category):
+    import logging
+    try:
+        rows = direct(get)
+        if len(rows) < 5:
+            raise ValueError("incomplete ranking")
+        logging.info("%s direct %d",key,len(rows))
+        return rows
+    except (ValueError, OSError, KeyError, TypeError) as exc:
+        logging.warning("%s direct unavailable: %s",key,exc)
+        return hub(get,key,name,prefix,category)
