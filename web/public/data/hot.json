@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T15:36:11+08:00",
+  "updated_at": "2026-12-26T15:46:11+08:00",
   "boards": [
     {
       "key": "arstechnica",
       "name": "Ars Technica",
       "updated_at": "2026-12-26T15:36:11+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "5342842e274e1eb2",
@@ -163,7 +163,7 @@
       "key": "github",
       "name": "GitHub Blog",
       "updated_at": "2026-12-26T15:36:11+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "c0c57f6011b7b19b",
@@ -271,7 +271,7 @@
       "key": "hn",
       "name": "Hacker News",
       "updated_at": "2026-12-26T15:36:11+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "12e8114589503195",
@@ -429,7 +429,7 @@
       "key": "ithome",
       "name": "IT之家",
       "updated_at": "2026-12-26T15:36:11+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "de1571db5baec0b2",
@@ -587,7 +587,7 @@
       "key": "sspai",
       "name": "少数派",
       "updated_at": "2026-12-26T15:36:11+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "32f97aeda060da46",
@@ -695,7 +695,7 @@
       "key": "tc",
       "name": "TechCrunch",
       "updated_at": "2026-12-26T15:36:11+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "64893b38136b1b11",
@@ -853,7 +853,7 @@
       "key": "v2ex",
       "name": "V2EX",
       "updated_at": "2026-12-26T15:36:11+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "fdb83a2de667b512",
@@ -951,7 +951,7 @@
       "key": "verge",
       "name": "The Verge",
       "updated_at": "2026-12-26T15:36:11+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "2cd0c62e6691e64f",
