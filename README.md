@@ -51,3 +51,9 @@ npm run preview
 ### 国内榜单说明
 
 36氪使用 www.36kr.com/feed，按 RSS 顺序展示。知乎使用公开问题热榜，B 站使用搜索热词榜，热度取 heat_score。微博、抖音通过 [solarhell/hot-search-crawler](https://github.com/solarhell/hot-search-crawler) 的公开榜单同步，展示上游采集时间和原平台链接。优先使用 Pages 快照，失败时读取小时归档。超过 6 小时的上游榜单不作为新数据，改用本地历史快照。五个来源的开关名称分别为 kr、zhihu、bilibili、weibo、douyin。
+
+### 雷达分类与新增来源
+
+雷达按全网热搜、综合新闻、视频生活、国内科技和国际科技分组。每张卡片默认展示前六名，搜索会匹配整张榜单并保留原排名。新增适配器可在 web/src/main.tsx 的 groups 指定分组，未配置的归入其他。
+
+百度热搜（baidu）、今日头条（toutiao）、腾讯新闻（tencent）读取平台热榜，澎湃新闻（thepaper）按平台热门顺序展示点赞数。小红书（xiaohongshu）使用同一公开热榜项目，优先取近期快照，缺失时读取北京时间当日汇总，标明日榜归档与最后观测时间。再失败则保留历史快照。不同平台的指标仅用于站内各自榜单。

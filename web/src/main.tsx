@@ -78,6 +78,11 @@ const time = (s: string) =>
     hour12: false,
   });
 const metrics: Record<string, string> = {
+  baidu: "热度",
+  toutiao: "热度",
+  xiaohongshu: "热度",
+  tencent: "热度",
+  thepaper: "点赞",
   hn: "积分",
   v2ex: "回复",
   zhihu: "热度",
@@ -90,6 +95,11 @@ const compact = new Intl.NumberFormat("zh-CN", {
   maximumFractionDigits: 1,
 });
 const colors: Record<string, string> = {
+  百度热搜: "#3455ef",
+  今日头条: "#e83a34",
+  小红书: "#ff2442",
+  腾讯新闻: "#1676e8",
+  澎湃新闻: "#1d2935",
   知乎: "#1269ed",
   微博: "#e33824",
   抖音: "#14141d",
@@ -110,6 +120,11 @@ function Source({ name }: { name: string }) {
       <i style={{ background: colors[name] || "#168a79" }}>
         {(
           {
+            百度热搜: "百",
+            今日头条: "头",
+            小红书: "红",
+            腾讯新闻: "腾",
+            澎湃新闻: "澎",
             知乎: "知",
             微博: "微",
             抖音: "抖",
@@ -198,7 +213,98 @@ function Landscape() {
     </svg>
   );
 }
+const groups: Record<string, string[]> = {
+  全网热搜: ["baidu", "weibo", "zhihu"],
+  综合新闻: ["toutiao", "tencent", "thepaper"],
+  视频生活: ["xiaohongshu", "douyin", "bilibili"],
+  国内科技: ["kr", "ithome", "sspai", "v2ex"],
+  国际科技: ["hn", "github", "tc", "verge", "arstechnica"],
+};
+const order = Object.values(groups).flat();
+function category(key: string) {
+  return Object.keys(groups).find((g) => groups[g].includes(key)) ?? "其他";
+}
+function Ranking({
+  board: b,
+  match,
+  query,
+}: {
+  board: Board;
+  match: (r: Story) => boolean;
+  query: string;
+}) {
+  const [expanded, toggle] = useState(false);
+  const list = b.items
+    .map((r, i) => ({ r, rank: i + 1 }))
+    .filter(({ r }) => match(r));
+  const shared = ["weibo", "douyin", "xiaohongshu"].includes(b.key);
+  const archive = b.items[0]?.category === "日榜";
+  const label =
+    b.status === "fallback"
+      ? "历史快照"
+      : archive
+        ? "日榜归档"
+        : shared
+          ? "公开快照"
+          : b.status === "cached"
+            ? "缓存"
+            : "已抓取";
+  const full = expanded || !!query.trim();
+  return (
+    <article className="ranking">
+      <div className="flex items-center justify-between">
+        <Source name={b.name} />
+        <span className="groupname">{category(b.key)}</span>
+      </div>
+      <small className="rankmeta">
+        <time>{time(b.updated_at)}</time> ·{" "}
+        {shared ? (
+          <a
+            href="https://github.com/solarhell/hot-search-crawler"
+            target="_blank"
+            rel="noreferrer"
+            title="查看榜单来源"
+          >
+            {label} ↗
+          </a>
+        ) : (
+          label
+        )}{" "}
+        · {metrics[b.key] ?? "订阅顺序"}
+      </small>
+      {list.slice(0, full ? list.length : 6).map(({ r, rank }) => (
+        <a
+          key={r.id}
+          title={r.title}
+          href={r.url}
+          className="row"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <em data-rank={rank}>{rank}</em>
+          <span>{r.title}</span>
+          {r.hot_score != null && (
+            <small title={r.hot_score.toLocaleString()}>
+              {compact.format(r.hot_score)}
+            </small>
+          )}
+        </a>
+      ))}
+      {!query.trim() && list.length > 6 && (
+        <button
+          className="expand"
+          aria-expanded={expanded}
+          onClick={() => toggle(!expanded)}
+        >
+          {expanded ? "收起榜单" : "查看全部 " + list.length + " 条"}
+          <ChevronDown />
+        </button>
+      )}
+    </article>
+  );
+}
 function App() {
+  const [group, choose] = useState("全部");
   const [dark, theme] = saved("dark", false),
     [marks, save] = saved<PickStory[]>("marks", []),
     [hidden, hide] = saved<string[]>("hidden", []);
@@ -242,9 +348,23 @@ function App() {
       .toLowerCase()
       .includes(query.trim().toLowerCase());
   const cards = (only ? marks : digest?.items || []).filter(match);
-  const boards =
-    hot?.boards.filter((b) => !hidden.includes(b.key) && b.items.some(match)) ||
-    [];
+  const available = (hot?.boards ?? [])
+    .filter((b) => !hidden.includes(b.key) && b.items.some(match))
+    .sort(
+      (a, b) =>
+        (order.indexOf(a.key) + 1 || 999) - (order.indexOf(b.key) + 1 || 999),
+    );
+  const tabs = [
+    "全部",
+    ...new Set([
+      ...Object.keys(groups),
+      ...available.map((b) => category(b.key)),
+    ]),
+  ];
+  const boards = available.filter(
+    (b) => group === "全部" || category(b.key) === group,
+  );
+  const count = boards.reduce((n, b) => n + b.items.filter(match).length, 0);
   return (
     <div className={dark ? "dark" : ""}>
       <header>
@@ -414,7 +534,14 @@ function App() {
               <>
                 <div className="bar">
                   <h2>实时热点雷达</h2>
-                  <button onClick={() => S(!settings)}>
+                  <small className="total">
+                    {boards.length} 个平台 · {count} 条
+                  </small>
+                  <button
+                    className="manage"
+                    aria-expanded={settings}
+                    onClick={() => S(!settings)}
+                  >
                     <SlidersHorizontal />
                     管理来源
                   </button>
@@ -439,57 +566,31 @@ function App() {
                     ))}
                   </article>
                 )}
+                <div className="filters" aria-label="热点分类">
+                  {tabs.map((t) => (
+                    <button
+                      key={t}
+                      aria-pressed={t === group}
+                      onClick={() => choose(t)}
+                    >
+                      {t}
+                      <span>
+                        {t === "全部"
+                          ? available.length
+                          : available.filter((b) => category(b.key) === t)
+                              .length}
+                      </span>
+                    </button>
+                  ))}
+                </div>
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 items-start">
                   {boards.map((b) => (
-                    <article key={b.key}>
-                      <div className="flex items-center justify-between">
-                        <Source name={b.name} />
-                        {["weibo", "douyin"].includes(b.key) && (
-                          <a
-                            className="text-xs opacity-75"
-                            href="https://github.com/solarhell/hot-search-crawler"
-                            target="_blank"
-                            rel="noreferrer"
-                          >
-                            榜单来源 ↗
-                          </a>
-                        )}
-                      </div>
-                      <small className="my-3">
-                        {time(b.updated_at)} ·{" "}
-                        {b.status === "live"
-                          ? ["weibo", "douyin"].includes(b.key)
-                            ? "公开快照"
-                            : "已抓取"
-                          : b.status === "cached"
-                            ? "缓存"
-                            : "历史快照"}{" "}
-                        · {metrics[b.key] ?? "按订阅顺序"}
-                      </small>
-                      {b.items.map(
-                        (r, i) =>
-                          match(r) && (
-                            <a
-                              className="row"
-                              key={r.id}
-                              href={r.url}
-                              target="_blank"
-                              rel="noreferrer"
-                            >
-                              <em>{i + 1}</em>
-                              {r.title}
-                              <small
-                                className="shrink-0"
-                                title={r.hot_score?.toLocaleString()}
-                              >
-                                {r.hot_score == null
-                                  ? "—"
-                                  : compact.format(r.hot_score)}
-                              </small>
-                            </a>
-                          ),
-                      )}
-                    </article>
+                    <Ranking
+                      key={b.key}
+                      board={b}
+                      match={match}
+                      query={query}
+                    />
                   ))}
                 </div>
                 {!boards.length && "没有可显示的热榜，请调整搜索或管理来源。"}
