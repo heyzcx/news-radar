@@ -80,6 +80,6 @@ npm run preview
 | 财经要闻 | 财联社 cls、华尔街见闻 wallstreetcn、证券时报 stcn、每日经济新闻 nbd、东方财富 eastmoney |
 | 市场人气 | 同花顺 ths、雪球 xueqiu |
 
-同花顺展示 A 股小时榜，雪球优先读取 [Toupage 公开快照](https://www.toupage.com/trend/xueqiu)，保留上游时间、股票代码、热度和个股链接。若快照超过六小时或有效股票不足五只，尝试 [NoobClaw 日榜](https://noobclaw.com/cn/hot-topics/)，仅标示日期并链接至站内搜索。热度只反映各平台关注度。静态采集按原定时任务执行，每两小时一次。
+界面新闻优先读取财经速览，若不可用则从移动版快报中按财经关键词筛选。同花顺展示 A 股小时榜，雪球优先读取 [Toupage 公开快照](https://www.toupage.com/trend/xueqiu)，保留上游时间、股票代码、热度和个股链接。若快照超过六小时或有效股票不足五只，尝试 [NoobClaw 日榜](https://noobclaw.com/cn/hot-topics/)，仅标示日期并链接至站内搜索。热度只反映各平台关注度。静态采集按原定时任务执行，每两小时一次。
 
 小红书和雪球均拒绝较旧结果覆盖已有榜单。小红书额外拒绝重复项和多条标题与热度吻合的已知冻结榜单，即使排名发生变化。构建完成后在 web 目录运行 `node finance-smoke.mjs` 检查本地财经视图，传入以斜杠结尾的网站地址可检查线上版本。

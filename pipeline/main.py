@@ -40,7 +40,7 @@ def get(url):
 
 
 def collect(key):
-    versions = {'kuaishou':'-v5','xiaohongshu':'-v5','juejin':'-v3','xueqiu':'-v2'}
+    versions = {'kuaishou':'-v5','xiaohongshu':'-v5','juejin':'-v3','xueqiu':'-v2','jiemian':'-v2'}
     path = CACHE/(key+versions.get(key,'')+'.json')
     state = read(path,{})
     fallback = state.get('board') or previous.get(key) or seed.get(key)
