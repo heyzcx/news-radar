@@ -1,114 +1,97 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T15:47:24+08:00",
+  "updated_at": "2026-12-26T15:52:31+08:00",
   "mode": "ai",
-  "intro": "近期科技领域迎来多项重要进展：全国首条8英寸硅光量产线在苏州高新区通线，填补了国内空白；同时，蚂蚁百灵宣布开源Ling-3.3-flash多模态语言模型，幻觉率下降40%并原生支持100万词元上下文。",
+  "intro": "今日科技与体育领域备受关注：长鑫科技宣布首次回购公司股份1352.04万股并支付5亿元；同时，NBA赛场上首次上演了詹姆斯父子同台对决的历史性一幕。多项行业动态与热点事件引发广泛讨论。",
   "items": [
     {
-      "id": "de1571db5baec0b2",
-      "title": "全国首条 8 英寸硅光量产线在苏州通线，填补国内高端硅光集成制造领域空白",
-      "url": "https://www.ithome.com/1/047/891.htm",
-      "source": "IT之家",
-      "category": "科技",
-      "hot_score": null,
-      "published_at": "Sat, 26 Dec 2026 07:12:54 GMT",
-      "summary_raw": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为 国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。 IT之家查询获悉，苏州星钥光子科技有限公司于 2025 年 5 月由长光华芯、亨通光电、东辉光学等企业联合发起成立，硅光平台于 2026 年 3 月在苏州高新区开工，项目总投资 50 亿元，一期投资 12 亿元，预计 2027 年初投产。 据长光华芯公布信息， 星钥光子采用 8 英寸 90nm 工艺制程 ，布局低损耗氮化硅波导、锗 / 锗硅外延生长、多材料异质集成等特色关键工艺，构建覆盖硅光芯片制造核心流程的自主可控工艺平台。产线投用后，可提供多材料体系的先进硅光制造代工服务，预计年产 6 万片硅光芯片。 星钥光子总经理丁辉文表示，硅光就是集成光路，把光子元器件集成在一起，可让带宽提高两个数量级、能耗降低两个数量级。中国科学院院士祝世宁把硅光比作大模型算力集群",
-      "score": 8,
-      "tags": [
-        "硅光量产线",
-        "苏州",
-        "集成电路"
-      ],
-      "zh": "全国首条8英寸硅光量产线在苏州高新区通线，总投资50亿元，预计年产6万片硅光芯片，填补国内高端硅光集成制造领域空白。",
-      "en": "China's first 8-inch silicon photonics mass production line was connected in Suzhou, filling the domestic gap in high-end silicon photonics manufacturing."
-    },
-    {
-      "id": "7fa43754ce7f2d12",
-      "title": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力",
-      "url": "https://www.ithome.com/1/047/889.htm",
-      "source": "IT之家",
-      "category": "科技",
-      "hot_score": null,
-      "published_at": "Sat, 26 Dec 2026 07:11:34 GMT",
-      "summary_raw": "IT之家 12 月 26 日消息，“百灵大模型”公众号今天（12 月 26 日）发布博文，宣布正式发布并开源 Ling-3.3-flash 多模态语言模型， 原生支持 100 万词元（Token）上下文，主要面向复杂智能体任务。 Ling-3.3-flash 多模态语言模型采用混合专家（MoE）模式，总参数量为 560B，激活参数量为 25B。 在 Artificial Analysis 智能指数上，它从上一代的 30 分升至 41 分。单任务平均输出 Token 数从 26.7 万降至 19.5 万，减少约 27%。 架构上，模型采用 7∶1 混合注意力，由 7 层 KDA 和 1 层压缩稀疏注意力（CSA）组成。在相同硬件与时延要求下，处理 128K 至 256K Token 的代码生成任务时，最大请求吞吐量达上一代的 2.75 倍。8 卡 H20-3E 部署下，单请求平均生成速度均超过 250 tokens/s。 应用方面，模型可生成 3D 游戏原型和交互网页，能根据参考图还原设计",
-      "score": 8,
-      "tags": [
-        "大模型",
-        "开源",
-        "蚂蚁百灵"
-      ],
-      "zh": "蚂蚁百灵正式开源Ling-3.3-flash多模态语言模型，采用混合专家模式，总参数量560B，幻觉率下降40%，原生支持100万词元上下文。",
-      "en": "Ant Bailing open-sourced the Ling-3.3-flash multimodal language model, featuring a 40% reduction in hallucination rate and native support for 1M context tokens."
-    },
-    {
-      "id": "fb66b7d2b18afd17",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch",
+      "id": "946ea8b1ce394865",
+      "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
+      "url": "https://36kr.com/p/4128351926904585?f=rss",
+      "source": "36氪",
       "category": "商业",
       "hot_score": null,
-      "published_at": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "summary_raw": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "score": 7,
+      "published_at": "2026-12-26 08:56:57  +0800",
+      "summary_raw": "今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。全集团约90%员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。 京东集团此前曾表示，自2024年10月1日起，京东零售集团和职能体系将用两年时间实现20薪，其他部门也将随后陆续启动加薪计划。记者从知情人士处了解，今年20薪如期落地，在部分业务业绩未",
+      "score": 8,
       "tags": [
-        "AI安全",
-        "人工智能监管"
+        "长鑫科技",
+        "京东年终奖",
+        "股份回购"
       ],
-      "zh": "AI研究人员因担忧发展超越安全而选择“pace-quitting”，推动了对超级智能竞赛中监管的呼声。",
-      "en": "AI researchers are engaging in 'pace-quitting' over safety fears, fueling pushes for regulation in the race toward superintelligence."
+      "zh": "长鑫科技宣布首次回购公司股份1352.04万股，支付金额达5亿元。同时，京东公布年终奖方案，绩效A+员工将获得12倍月薪。",
+      "en": "ChangXin Memory Technologies announced its first buyback of 13.52 million shares, paying 500 million yuan. Meanwhile, JD.com released its year-end bonus plan, with A+ performance employees receiving 12 times their monthly salary."
     },
     {
-      "id": "511205ecc0f03a4c",
-      "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
-      "url": "https://www.v2ex.com/t/1267747",
-      "source": "V2EX",
-      "category": "社区",
-      "hot_score": 46,
-      "published_at": "2026-12-26T02:49:17+00:00",
-      "summary_raw": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原生桌面影院播放器 —— **Vision**，发来请各位 V 友体验拍砖。 --- ### 核心特性 1. **真 4K HDR 与实时画质增强** - 底层 `libmpv gpu-next` 原生硬解，支持 10-bit HDR 原色输出、暗部去色带、实时清晰度增强、功放/回音壁无损音频直通与夜间人声增强。 2. **多存储源一站聚合** - 本地硬盘、SMB、WebDAV、OpenList/AList； - **Emby 4.x / Jellyfin 10.8–12.x** - **国内主流网盘直连**：百度 / 115 / 夸克 / 阿里 / UC / 123 / 光鸭 / 迅雷（多数支持扫码接入）。 3",
-      "score": 7,
-      "tags": [
-        "Windows播放器",
-        "Rust",
-        "HDR"
-      ],
-      "zh": "开发者基于Rust为Windows 10/11打造了原生4K HDR播放器Vision，支持多存储源聚合与真4K HDR实时画质增强。",
-      "en": "A developer built a native 4K HDR video player for Windows using Rust, featuring multi-source aggregation and real-time image enhancement."
-    },
-    {
-      "id": "e52401df81743746",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "source": "The Verge",
-      "category": "科技",
-      "hot_score": null,
-      "published_at": "2026-12-25T07:00:00-05:00",
-      "summary_raw": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
-      "score": 7,
-      "tags": [
-        "大众汽车",
-        "汽车产业",
-        "企业危机"
-      ],
-      "zh": "大众汽车集团陷入危机，面临65亿美元的季度亏损以及无法仅靠金钱解决的生存威胁。",
-      "en": "Volkswagen Group is facing a crisis with a $6.5 billion quarterly loss and an existential threat beyond just financial troubles."
-    },
-    {
-      "id": "da2f7bc08c9ff95b",
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "source": "Hacker News",
-      "category": "开发",
-      "hot_score": 561,
-      "published_at": "2026-12-25T14:59:10Z",
+      "id": "de856db9913becb5",
+      "title": "NBA首次上演詹姆斯父子对决",
+      "url": "https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
+      "source": "抖音",
+      "category": "热搜",
+      "hot_score": 11364466,
+      "published_at": "",
       "summary_raw": "",
       "score": 7,
       "tags": [
-        "NixOS",
-        "网络安全"
+        "NBA",
+        "詹姆斯父子对决"
       ],
-      "zh": "作者在自己的NixOS笔记本电脑上发现了后门。",
-      "en": "The author found a backdoor on their NixOS laptop."
+      "zh": "NBA赛场上首次上演了詹姆斯父子的对决。",
+      "en": "The NBA staged a father-son showdown between the Jameses for the first time."
+    },
+    {
+      "id": "efa314d125082b01",
+      "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+      "url": "https://www.ithome.com/1/047/896.htm",
+      "source": "IT之家",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "Sat, 26 Dec 2026 07:32:54 GMT",
+      "summary_raw": "IT之家 12 月 26 日消息，今天（12 月 26 日）在武汉光谷希尔顿酒店举办的“2026 上海海思开发者大会”上，华为旗下上海海思面向轻智能终端， 发布型号为 Hi3322V 的 RISC-V 芯片。 IT之家查询华为海思官网，附上官方规格信息如下： 模块 规格与能力 CPU RISC-V LINX 双核架构：主核 MCPU 266MHz + 连接核 BCPU 64MHz；主核可深度睡眠，连接核维持无线连接 AI 算力 内置 Nano NPU，主频 200MHz，INT8 算力 50 GOPS；支持端侧语音智能处理、多路精准拾音、降噪与智能唤醒 GPU 与显示 海思自研仿 3D GPU（2.5D 图形引擎）；支持矢量绘制 8 倍抗锯齿、多图层合成、高斯模糊、JPEG/H.264 解码；2-Lane MIPI-DSI / QSPI 显示接口 音频 HiFi3 DSP，官网标称 300MHz；Audio ADC / DAC，支持降噪与回声消除、音频编码、四轨混音及低功耗硬件唤醒 无线",
+      "score": 7,
+      "tags": [
+        "华为海思",
+        "RISC-V芯片",
+        "Hi3322V"
+      ],
+      "zh": "华为海思在上海海思开发者大会上发布了面向轻智能终端的RISC-V芯片Hi3322V，该芯片采用自研仿3D GPU并支持星闪2.0。",
+      "en": "Huawei HiSilicon released the Hi3322V RISC-V chip for light smart terminals at the developer conference, featuring a self-developed pseudo-3D GPU and NearLink 2.0 support."
+    },
+    {
+      "id": "49748b1d1959c091",
+      "title": "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2119833953964253442",
+      "source": "知乎",
+      "category": "问答",
+      "hot_score": 10410000,
+      "published_at": "2026-12-25T08:36:39+00:00",
+      "summary_raw": "12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作，于今年 7 月 28 日自杀身亡，其母亲已于当地时间 12 月 22 日向美国联邦法院起诉 SpaceX。 IT之家援引博文介绍，死者名为伊莱贾 · 戴尔 · 巴克利（Elijah Dale Barclay），来自美国南卡罗来纳州，在马斯克旗下 SpaceX 公司星舰发动机总装部门担任集成技术员。 巴克莱 19 岁起便受慢性背痛困扰，后被诊断为中轴型脊柱关节炎，于 2026 年 7 月 28 日自杀身亡，当天他原本与一名风湿病专科医生有预约，但因工作安排而错过。 诉状称他的疼痛程度可达 8 至 9 级（满分 10 级），并伴有极度疲劳，每天早晨的僵硬感需两到三个小时才能缓解。两种消炎药物均未见效后，他开始接受生物制剂治疗。 巴克莱于 2025 年 11 月 21 日向公司提出“合理便利”申请，称由于长时间站立、久坐、弯腰和搬举，加上长班次和加班，导致症状加重，也让他没有时间恢复或接受物理治疗。",
+      "score": 7,
+      "tags": [
+        "SpaceX",
+        "高强度工作",
+        "员工诉讼"
+      ],
+      "zh": "一名24岁SpaceX员工因长期承受高强度工作不幸轻生，其家属已向美国联邦法院起诉SpaceX。",
+      "en": "A 24-year-old SpaceX employee tragically died by suicide after enduring long-term high-intensity work, and their family has filed a lawsuit against SpaceX in a U.S. federal court."
+    },
+    {
+      "id": "09b585dee557535e",
+      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+      "url": "https://www.ithome.com/1/047/895.htm",
+      "source": "IT之家",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "Sat, 26 Dec 2026 07:29:25 GMT",
+      "summary_raw": "IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。 据 CNET Japan 报道，此次适用豁免的对象是未设驾驶席、仅能以不高于 6 km/h 的速度手动驾驶的自动驾驶车辆。符合条件的车型无需配备方向盘、油门和刹车踏板等驾驶操作装置，车道偏离警告等面向驾驶员的提示装置，以及后视镜等与驾驶员视野有关的标准也不再适用。无人驾驶卡车还可豁免碰撞试验、车窗玻璃强度等部分乘员保护要求。 此前，没有人工驾驶操控装置的车辆需逐辆申请特别许可。修订后的标准引入联合国世界车辆法规协调论坛（UN / WP.29）2026 年 6 月通过的相关修订，使此类车辆可以按车型整体获得认证。 本次法规调整还将一项面向 L3 和 L4 级自动驾驶系统的联合国新国际标准纳入日本法规，新车型",
+      "score": 7,
+      "tags": [
+        "日本车辆安全标准",
+        "无人驾驶",
+        "特斯拉Cybercab"
+      ],
+      "zh": "日本国土交通省宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置。",
+      "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism announced revisions to vehicle safety standards, allowing eligible driverless vehicles to omit steering wheels, pedals, and mirrors."
     }
   ]
 }
