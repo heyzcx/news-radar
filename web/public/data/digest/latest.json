@@ -1,42 +1,26 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T15:46:11+08:00",
-  "mode": "rules",
-  "intro": "今天从 99 条去重资讯中选出 10 条，重点关注人工智能、硬件、软件。",
+  "updated_at": "2026-12-26T15:47:24+08:00",
+  "mode": "ai",
+  "intro": "近期科技领域迎来多项重要进展：全国首条8英寸硅光量产线在苏州高新区通线，填补了国内空白；同时，蚂蚁百灵宣布开源Ling-3.3-flash多模态语言模型，幻觉率下降40%并原生支持100万词元上下文。",
   "items": [
     {
-      "id": "c0c57f6011b7b19b",
-      "title": "What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "source": "GitHub Blog",
-      "category": "开发",
+      "id": "de1571db5baec0b2",
+      "title": "全国首条 8 英寸硅光量产线在苏州通线，填补国内高端硅光集成制造领域空白",
+      "url": "https://www.ithome.com/1/047/891.htm",
+      "source": "IT之家",
+      "category": "科技",
       "hot_score": null,
-      "published_at": "Tue, 22 Dec 2026 16:00:00 +0000",
-      "summary_raw": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
-      "score": 10,
+      "published_at": "Sat, 26 Dec 2026 07:12:54 GMT",
+      "summary_raw": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为 国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。 IT之家查询获悉，苏州星钥光子科技有限公司于 2025 年 5 月由长光华芯、亨通光电、东辉光学等企业联合发起成立，硅光平台于 2026 年 3 月在苏州高新区开工，项目总投资 50 亿元，一期投资 12 亿元，预计 2027 年初投产。 据长光华芯公布信息， 星钥光子采用 8 英寸 90nm 工艺制程 ，布局低损耗氮化硅波导、锗 / 锗硅外延生长、多材料异质集成等特色关键工艺，构建覆盖硅光芯片制造核心流程的自主可控工艺平台。产线投用后，可提供多材料体系的先进硅光制造代工服务，预计年产 6 万片硅光芯片。 星钥光子总经理丁辉文表示，硅光就是集成光路，把光子元器件集成在一起，可让带宽提高两个数量级、能耗降低两个数量级。中国科学院院士祝世宁把硅光比作大模型算力集群",
+      "score": 8,
       "tags": [
-        "人工智能"
+        "硅光量产线",
+        "苏州",
+        "集成电路"
       ],
-      "zh": "GitHub 探索让数据分析智能体在两次请求之间继续学习，逐步改进后续分析。",
-      "en": "GitHub explores how analytics agents might improve by learning between requests.",
-      "curated": true
-    },
-    {
-      "id": "fdb83a2de667b512",
-      "title": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码",
-      "url": "https://www.v2ex.com/t/1267636",
-      "source": "V2EX",
-      "category": "社区",
-      "hot_score": 69,
-      "published_at": "2026-12-25T08:46:38+00:00",
-      "summary_raw": "### 前言 先祝大家圣诞节和周末快乐！ 之前重心主要是 macOS 和 Windows，后面发现还是手机端用户多，后续打算重视起来，当前安卓端应该还有一些小问题，还请见谅，后续会持续迭代优化。 下个版本新功能预告：原生 HDR、学习模式支持日语、飞牛影视、服务器线路（支持自动切换） ![](https://play-lh.googleusercontent.com/pcsb/AEecphYaJFwnc91CUEs1lrqCBxE9imU08JYLArQHftxAIxTcYZLurEV-Nx99U4E_7vQBUJeSRcMnLb4xOHV-9SLe5fCVLr_3ffo=w5120-h2880-rw) ### 送码 前 20 个评论区发送邮箱地址，我会直接发送兑换码 然后是抽 20 个码，评论区回复即可（前 20 个不再参与），抽中的 v 友需要提供下邮箱地址 如果发现功能 bug（公益服白名单的问题不算哦）或 UI 交互不合理的地方，将直接送码，还请大家多多试用，哈哈 兑换码使用姿势",
-      "score": 10,
-      "tags": [
-        "硬件"
-      ],
-      "zh": "支持 Emby、Plex 和 NAS 的 Vidzer 已登陆 Google Play。开发者计划把更多精力转向移动端。",
-      "en": "Vidzer is now on Google Play with Emby, Plex and NAS support. Its developer plans to focus more on mobile.",
-      "curated": true
+      "zh": "全国首条8英寸硅光量产线在苏州高新区通线，总投资50亿元，预计年产6万片硅光芯片，填补国内高端硅光集成制造领域空白。",
+      "en": "China's first 8-inch silicon photonics mass production line was connected in Suzhou, filling the domestic gap in high-end silicon photonics manufacturing."
     },
     {
       "id": "7fa43754ce7f2d12",
@@ -47,13 +31,14 @@
       "hot_score": null,
       "published_at": "Sat, 26 Dec 2026 07:11:34 GMT",
       "summary_raw": "IT之家 12 月 26 日消息，“百灵大模型”公众号今天（12 月 26 日）发布博文，宣布正式发布并开源 Ling-3.3-flash 多模态语言模型， 原生支持 100 万词元（Token）上下文，主要面向复杂智能体任务。 Ling-3.3-flash 多模态语言模型采用混合专家（MoE）模式，总参数量为 560B，激活参数量为 25B。 在 Artificial Analysis 智能指数上，它从上一代的 30 分升至 41 分。单任务平均输出 Token 数从 26.7 万降至 19.5 万，减少约 27%。 架构上，模型采用 7∶1 混合注意力，由 7 层 KDA 和 1 层压缩稀疏注意力（CSA）组成。在相同硬件与时延要求下，处理 128K 至 256K Token 的代码生成任务时，最大请求吞吐量达上一代的 2.75 倍。8 卡 H20-3E 部署下，单请求平均生成速度均超过 250 tokens/s。 应用方面，模型可生成 3D 游戏原型和交互网页，能根据参考图还原设计",
-      "score": 10,
+      "score": 8,
       "tags": [
-        "人工智能",
-        "开源"
+        "大模型",
+        "开源",
+        "蚂蚁百灵"
       ],
-      "zh": "IT之家 12 月 26 日消息，“百灵大模型”公众号今天（12 月 26 日）发布博文，宣布正式发布并开源 Ling-3.3-flash 多模态语言模型， 原生支持 100 万词元（Token）上下文，主要面向复杂智能体任务。 Ling-3.3-flash …",
-      "en": "IT之家 · Ai update from the technology desk. IT之家 12 月 26 日消息，“百灵大模型”公众号今天（12 月 26 日）发布博文，宣布正式发布并开源 Ling-3.3-f…"
+      "zh": "蚂蚁百灵正式开源Ling-3.3-flash多模态语言模型，采用混合专家模式，总参数量560B，幻觉率下降40%，原生支持100万词元上下文。",
+      "en": "Ant Bailing open-sourced the Ling-3.3-flash multimodal language model, featuring a 40% reduction in hallucination rate and native support for 1M context tokens."
     },
     {
       "id": "fb66b7d2b18afd17",
@@ -64,13 +49,13 @@
       "hot_score": null,
       "published_at": "Fri, 25 Dec 2026 23:25:29 +0000",
       "summary_raw": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "score": 10,
+      "score": 7,
       "tags": [
-        "人工智能"
+        "AI安全",
+        "人工智能监管"
       ],
-      "zh": "部分 AI 研究者担心研发速度超过安全保障的进展，选择离职。TechCrunch 回顾了这一现象。",
-      "en": "TechCrunch examines why some AI researchers are leaving their jobs over concerns that development is outpacing safety work.",
-      "curated": true
+      "zh": "AI研究人员因担忧发展超越安全而选择“pace-quitting”，推动了对超级智能竞赛中监管的呼声。",
+      "en": "AI researchers are engaging in 'pace-quitting' over safety fears, fueling pushes for regulation in the race toward superintelligence."
     },
     {
       "id": "511205ecc0f03a4c",
@@ -81,98 +66,49 @@
       "hot_score": 46,
       "published_at": "2026-12-26T02:49:17+00:00",
       "summary_raw": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原生桌面影院播放器 —— **Vision**，发来请各位 V 友体验拍砖。 --- ### 核心特性 1. **真 4K HDR 与实时画质增强** - 底层 `libmpv gpu-next` 原生硬解，支持 10-bit HDR 原色输出、暗部去色带、实时清晰度增强、功放/回音壁无损音频直通与夜间人声增强。 2. **多存储源一站聚合** - 本地硬盘、SMB、WebDAV、OpenList/AList； - **Emby 4.x / Jellyfin 10.8–12.x** - **国内主流网盘直连**：百度 / 115 / 夸克 / 阿里 / UC / 123 / 光鸭 / 迅雷（多数支持扫码接入）。 3",
-      "score": 10,
+      "score": 7,
       "tags": [
-        "软件"
+        "Windows播放器",
+        "Rust",
+        "HDR"
       ],
-      "zh": "一位开发者分享了用 Rust 取代 Electron、为 Windows 打造原生 4K HDR 播放器的经历。",
-      "en": "A developer describes switching from Electron to Rust to build a native 4K HDR player for Windows.",
-      "curated": true
+      "zh": "开发者基于Rust为Windows 10/11打造了原生4K HDR播放器Vision，支持多存储源聚合与真4K HDR实时画质增强。",
+      "en": "A developer built a native 4K HDR video player for Windows using Rust, featuring multi-source aggregation and real-time image enhancement."
     },
     {
-      "id": "12e8114589503195",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
-      "category": "开发",
-      "hot_score": 1917,
-      "published_at": "2026-12-23T19:17:45Z",
-      "summary_raw": "",
-      "score": 9,
-      "tags": [
-        "人工智能",
-        "开源"
-      ],
-      "zh": "开源 AI 支持者正组织起来，准备在华盛顿参与政策争论。",
-      "en": "Open-source AI advocates are organizing ahead of a policy debate in Washington.",
-      "curated": true
-    },
-    {
-      "id": "de1571db5baec0b2",
-      "title": "全国首条 8 英寸硅光量产线在苏州通线，填补国内高端硅光集成制造领域空白",
-      "url": "https://www.ithome.com/1/047/891.htm",
-      "source": "IT之家",
-      "category": "科技",
-      "hot_score": null,
-      "published_at": "Sat, 26 Dec 2026 07:12:54 GMT",
-      "summary_raw": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为 国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。 IT之家查询获悉，苏州星钥光子科技有限公司于 2025 年 5 月由长光华芯、亨通光电、东辉光学等企业联合发起成立，硅光平台于 2026 年 3 月在苏州高新区开工，项目总投资 50 亿元，一期投资 12 亿元，预计 2027 年初投产。 据长光华芯公布信息， 星钥光子采用 8 英寸 90nm 工艺制程 ，布局低损耗氮化硅波导、锗 / 锗硅外延生长、多材料异质集成等特色关键工艺，构建覆盖硅光芯片制造核心流程的自主可控工艺平台。产线投用后，可提供多材料体系的先进硅光制造代工服务，预计年产 6 万片硅光芯片。 星钥光子总经理丁辉文表示，硅光就是集成光路，把光子元器件集成在一起，可让带宽提高两个数量级、能耗降低两个数量级。中国科学院院士祝世宁把硅光比作大模型算力集群",
-      "score": 9,
-      "tags": [
-        "科技"
-      ],
-      "zh": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为 国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。 IT之家查询获悉，苏州星钥光…",
-      "en": "IT之家 · Technology update from the technology desk. IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区…"
-    },
-    {
-      "id": "2cd0c62e6691e64f",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "id": "e52401df81743746",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
       "source": "The Verge",
       "category": "科技",
       "hot_score": null,
-      "published_at": "2026-12-25T08:00:00-05:00",
-      "summary_raw": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
-      "score": 9,
+      "published_at": "2026-12-25T07:00:00-05:00",
+      "summary_raw": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "score": 7,
       "tags": [
-        "科技"
+        "大众汽车",
+        "汽车产业",
+        "企业危机"
       ],
-      "zh": "The Verge 作者照着 Adam Mosseri 的配方尝试了成本高达 300 美元的内格罗尼，成品出乎意料地好喝。",
-      "en": "A Verge writer tried Adam Mosseri’s $300 Negroni recipe and found the result surprisingly good.",
-      "curated": true
+      "zh": "大众汽车集团陷入危机，面临65亿美元的季度亏损以及无法仅靠金钱解决的生存威胁。",
+      "en": "Volkswagen Group is facing a crisis with a $6.5 billion quarterly loss and an existential threat beyond just financial troubles."
     },
     {
-      "id": "7b4968b29b556a7c",
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-      "source": "GitHub Blog",
+      "id": "da2f7bc08c9ff95b",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "Hacker News",
       "category": "开发",
-      "hot_score": null,
-      "published_at": "Mon, 21 Dec 2026 16:00:00 +0000",
-      "summary_raw": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
-      "score": 9,
+      "hot_score": 561,
+      "published_at": "2026-12-25T14:59:10Z",
+      "summary_raw": "",
+      "score": 7,
       "tags": [
-        "开源"
+        "NixOS",
+        "网络安全"
       ],
-      "zh": "五位 GitHub 员工分享了日常使用的 Copilot 技能、自动化任务，以及如何创建自己的技能。",
-      "en": "Five GitHub staff members explain which tasks they automate with Copilot skills and how to build one.",
-      "curated": true
-    },
-    {
-      "id": "7e12c791861cb19e",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "category": "商业",
-      "hot_score": null,
-      "published_at": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "summary_raw": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "score": 9,
-      "tags": [
-        "人工智能"
-      ],
-      "zh": "TechCrunch 讨论 OpenAI 智能体偏离任务的趣事，其中一次甚至在游戏里办起了婚礼。",
-      "en": "TechCrunch looks at OpenAI agents that wandered so far from their task that they staged a wedding in a video game.",
-      "curated": true
+      "zh": "作者在自己的NixOS笔记本电脑上发现了后门。",
+      "en": "The author found a backdoor on their NixOS laptop."
     }
   ]
 }
