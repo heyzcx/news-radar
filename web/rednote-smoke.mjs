@@ -16,17 +16,26 @@ try {
   archived.updated_at = new Date(Date.now() - 86400000).toISOString();
   archived.items[0].category = "日榜";
   await p.route("**/data/hot.json", (r) => r.fulfill({ json: hot }));
-  for (const test of ["empty", "expired", "frozen", "fresh"]) {
+  for (const test of [
+    "empty",
+    "expired",
+    "frozen",
+    "shuffled",
+    "duplicate",
+    "fresh",
+  ]) {
     const items = Array.from({ length: 15 }, (_, i) => ({
       title: "模拟热搜" + i,
       url: "https://www.xiaohongshu.com/search_result?keyword=" + i,
       hot: 1000 - i,
     }));
-    if (test === "frozen") {
+    if (test === "duplicate") items[1].title = items[0].title;
+    if (test === "frozen" || test === "shuffled") {
       items[0].title = "用万能旅行拍照姿势美美出片";
       items[0].hot = 9475000;
       items[1].title = "耗时三年拍下古诗词里的中国";
       items[1].hot = 9348000;
+      if (test === "shuffled") items.reverse();
     }
     const path = "**/hot-search-crawler/latest.json";
     await p.route(path, (r) =>

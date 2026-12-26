@@ -40,7 +40,8 @@ def get(url):
 
 
 def collect(key):
-    path = CACHE/(key+('-v5' if key=='kuaishou' else '-v4' if key=='xiaohongshu' else '-v3' if key=='juejin' else '')+'.json')
+    versions = {'kuaishou':'-v5','xiaohongshu':'-v5','juejin':'-v3','xueqiu':'-v2'}
+    path = CACHE/(key+versions.get(key,'')+'.json')
     state = read(path,{})
     fallback = state.get('board') or previous.get(key) or seed.get(key)
     now = time.time()
@@ -53,6 +54,9 @@ def collect(key):
         rows = [r for r in records if r][:15]
         if not rows:
             raise ValueError('empty feed')
+        if key in ('xiaohongshu','xueqiu') and fallback:
+            if datetime.fromisoformat(updated) < datetime.fromisoformat(fallback['updated_at']):
+                raise ValueError('older than saved ranking')
         board = dict(key=key,name=module.NAME,updated_at=updated,status='live',items=rows)
         if key in ('juejin','kuaishou'):
             board['origin'] = 'hub' if isinstance(result,tuple) else 'direct'

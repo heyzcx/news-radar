@@ -62,7 +62,7 @@ npm run preview
 
 新增百度贴吧热议（tieba）、豆瓣小组讨论精选（douban）、虎扑步行街（hupu），分别显示讨论、喜欢和回复数。快手（kuaishou）与掘金（juejin）同步 [website-hot-hub](https://github.com/cxyfreedom/website-hot-hub) 公开排名，保留采集时间与原站链接。
 
-小红书优先使用两小时内的有效公开快照，拒绝已知冻结榜单。快照缺失时使用 [XTikAPI 公开日榜](https://xtikapi.com/zh/trends/xiaohongshu) 并显示实际日期，超过 30 小时或无法读取则保留历史快照。无需付费密钥。打开雷达且未隐藏小红书时，页面每十分钟检查一次公开榜单，仅用较新的有效排名替换当前结果。lovejym.com 的 /news/data/rednote.json 由 Cloudflare Worker 从 solarhell 的公开 latest.json 中筛选小红书，缓存五分钟；其他域名直接读取公开 JSON。构建后可在 web 运行 node rednote-smoke.mjs 测试空榜、过期、冻结和恢复场景。
+小红书优先使用两小时内的有效公开快照，拒绝已知冻结榜单。快照缺失时使用 [XTikAPI 公开日榜](https://xtikapi.com/zh/trends/xiaohongshu) 并显示实际日期，超过 30 小时或无法读取则保留历史快照。无需付费密钥。打开雷达且未隐藏小红书时，页面每五分钟检查一次公开榜单，仅用较新的有效排名替换当前结果。lovejym.com 的 /news/data/rednote.json 由 Cloudflare Worker 从 solarhell 的公开 latest.json 中筛选小红书，缓存五分钟；其他域名直接读取公开 JSON。构建后可在 web 运行 node rednote-smoke.mjs 测试空榜、过期、冻结和恢复场景。
 
 ### 分钟级刷新和综合新闻
 
@@ -72,4 +72,14 @@ npm run preview
 
 ### 财经与新闻
 
-综合新闻增加新浪新闻首页要闻。财经分类集中呈现财联社、华尔街见闻、金十数据中文快讯、东方财富要闻、雪球热门股。华尔街见闻优先展示日榜及阅读数，官方日榜不可用时改用首页资讯。雪球使用 [NoobClaw](https://noobclaw.com/cn/hot-topics/) 当日或前一日日榜，仅标示日期，链接到雪球站内搜索。榜单只表示关注度。开关键为 sina、wallstreetcn、jin10、eastmoney、xueqiu。
+综合新闻包含新浪新闻首页要闻（sina）。[财经雷达](https://lovejym.com/news/#finance) 可按以下分组筛选，支持按平台、标题、股票代码检索和隐藏来源。
+
+| 分类 | 平台及配置名 |
+| --- | --- |
+| 财经快讯 | 金十数据 jin10、界面新闻 jiemian |
+| 财经要闻 | 财联社 cls、华尔街见闻 wallstreetcn、证券时报 stcn、每日经济新闻 nbd、东方财富 eastmoney |
+| 市场人气 | 同花顺 ths、雪球 xueqiu |
+
+同花顺展示 A 股小时榜，雪球优先读取 [Toupage 公开快照](https://www.toupage.com/trend/xueqiu)，保留上游时间、股票代码、热度和个股链接。若快照超过六小时或有效股票不足五只，尝试 [NoobClaw 日榜](https://noobclaw.com/cn/hot-topics/)，仅标示日期并链接至站内搜索。热度只反映各平台关注度。静态采集按原定时任务执行，每两小时一次。
+
+小红书和雪球均拒绝较旧结果覆盖已有榜单。小红书额外拒绝重复项和多条标题与热度吻合的已知冻结榜单，即使排名发生变化。构建完成后在 web 目录运行 `node finance-smoke.mjs` 检查本地财经视图，传入以斜杠结尾的网站地址可检查线上版本。

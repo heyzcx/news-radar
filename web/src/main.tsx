@@ -25,6 +25,7 @@ type Story = {
   source: string;
   category: string;
   summary_raw: string;
+  published_at?: string;
   hot_score: number | null;
 };
 type PickStory = Story & {
@@ -41,7 +42,7 @@ type Digest = {
   items: PickStory[];
 };
 type Board = {
-  origin?: "direct" | "hub" | "migei" | "onefeed" | "noobclaw";
+  origin?: "direct" | "hub" | "migei" | "onefeed" | "noobclaw" | "toupage";
   name: string;
   key: string;
   status: string;
@@ -90,6 +91,10 @@ const metrics: Record<string, string> = {
   jin10: "中文快讯",
   eastmoney: "财经要闻",
   xueqiu: "热门股",
+  ths: "A股小时热度",
+  stcn: "要闻推荐",
+  nbd: "重磅原创",
+  jiemian: "财经速览",
   cls: "阅读",
   baidu: "热度",
   toutiao: "热度",
@@ -120,6 +125,10 @@ const colors: Record<string, string> = {
   金十数据: "#bd7617",
   东方财富: "#ed5922",
   雪球: "#087cd0",
+  同花顺: "#d73035",
+  界面新闻: "#e56722",
+  证券时报: "#2355a0",
+  每日经济新闻: "#aa2438",
   财联社: "#28569e",
   百度热搜: "#3455ef",
   今日头条: "#e83a34",
@@ -252,10 +261,15 @@ function Landscape() {
     </svg>
   );
 }
+const finance: Record<string, string[]> = {
+  财经快讯: ["jin10", "jiemian"],
+  财经要闻: ["cls", "wallstreetcn", "stcn", "nbd", "eastmoney"],
+  市场人气: ["ths", "xueqiu"],
+};
 const groups: Record<string, string[]> = {
   全网热搜: ["baidu", "weibo", "zhihu"],
   综合新闻: ["toutiao", "tencent", "thepaper", "netease", "ifeng", "sina"],
-  财经: ["cls", "wallstreetcn", "jin10", "eastmoney", "xueqiu"],
+  财经: Object.values(finance).flat(),
   视频生活: ["xiaohongshu", "douyin", "kuaishou", "bilibili"],
   社区讨论: ["tieba", "douban", "hupu", "v2ex"],
   国内科技: ["kr", "ithome", "sspai", "juejin"],
@@ -279,9 +293,14 @@ function Ranking({
     .map((r, i) => ({ r, rank: i + 1 }))
     .filter(({ r }) => match(r));
   const hub = b.origin !== "direct" && ["juejin", "kuaishou"].includes(b.key);
-  const stocks = b.key === "xueqiu";
+  const snapshot = b.origin === "toupage";
+  const stocks = b.key === "xueqiu" && !snapshot;
+  const section = Object.keys(finance).find((k) => finance[k].includes(b.key));
   const shared =
-    stocks || hub || ["weibo", "douyin", "xiaohongshu"].includes(b.key);
+    snapshot ||
+    stocks ||
+    hub ||
+    ["weibo", "douyin", "xiaohongshu"].includes(b.key);
   const archive = stocks || b.items[0]?.category === "日榜";
   const label =
     b.status === "fallback"
@@ -302,26 +321,28 @@ function Ranking({
     <article className="ranking">
       <div className="flex items-center justify-between">
         <Source name={b.name} />
-        <span className="groupname">{category(b.key)}</span>
+        <span className="groupname">{section ?? category(b.key)}</span>
       </div>
       <small className="rankmeta">
         <time>{stocks ? b.updated_at.slice(0, 10) : time(b.updated_at)}</time> ·{" "}
         {shared ? (
           <a
             href={
-              stocks
-                ? "https://noobclaw.com/cn/hot-topics/" +
-                  b.updated_at.slice(0, 10) +
-                  "/"
-                : b.origin === "migei"
-                  ? "https://hot.migei.com/"
-                  : b.origin === "onefeed"
-                    ? "https://onefeedapi.com/zh/tools/hot-search/xiaohongshu/"
-                    : hub
-                      ? "https://github.com/cxyfreedom/website-hot-hub"
-                      : archive
-                        ? "https://xtikapi.com/zh/trends/xiaohongshu"
-                        : "https://github.com/solarhell/hot-search-crawler"
+              snapshot
+                ? "https://www.toupage.com/trend/xueqiu"
+                : stocks
+                  ? "https://noobclaw.com/cn/hot-topics/" +
+                    b.updated_at.slice(0, 10) +
+                    "/"
+                  : b.origin === "migei"
+                    ? "https://hot.migei.com/"
+                    : b.origin === "onefeed"
+                      ? "https://onefeedapi.com/zh/tools/hot-search/xiaohongshu/"
+                      : hub
+                        ? "https://github.com/cxyfreedom/website-hot-hub"
+                        : archive
+                          ? "https://xtikapi.com/zh/trends/xiaohongshu"
+                          : "https://github.com/solarhell/hot-search-crawler"
             }
             target="_blank"
             rel="noreferrer"
@@ -333,13 +354,15 @@ function Ranking({
           label
         )}{" "}
         ·{" "}
-        {b.key === "wallstreetcn"
-          ? b.items[0]?.hot_score != null
-            ? "日榜阅读"
-            : "首页资讯"
-          : b.key === "kuaishou" && b.items.some((r) => r.hot_score != null)
-            ? "热度"
-            : (metrics[b.key] ?? "订阅顺序")}
+        {snapshot
+          ? "热门股热度"
+          : b.key === "wallstreetcn"
+            ? b.items[0]?.hot_score != null
+              ? "日榜阅读"
+              : "首页资讯"
+            : b.key === "kuaishou" && b.items.some((r) => r.hot_score != null)
+              ? "热度"
+              : (metrics[b.key] ?? "订阅顺序")}
       </small>
       {list.slice(0, full ? list.length : 6).map(({ r, rank }) => (
         <a
@@ -352,6 +375,13 @@ function Ranking({
         >
           <em data-rank={rank}>{rank}</em>
           <span>{r.title}</span>
+          {section === "财经快讯" && r.published_at && (
+            <small title={r.published_at}>
+              {b.key === "jin10"
+                ? r.published_at.slice(11, 16)
+                : time(r.published_at).slice(-5)}
+            </small>
+          )}
           {r.hot_score != null && (
             <small title={r.hot_score.toLocaleString()}>
               {compact.format(r.hot_score)}
@@ -372,6 +402,14 @@ function Ranking({
     </article>
   );
 }
+const frozen = new Map([
+  ["用万能旅行拍照姿势美美出片", 9475000],
+  ["耗时三年拍下古诗词里的中国", 9348000],
+  ["我拍到了海鸥雨", 9032000],
+  ["超日常美食教程速来get", 8860000],
+  ["定格这一刻的日照金山", 8711000],
+  ["你可以永远相信赛里木湖的美景", 7831000],
+]);
 async function recentRedNote(): Promise<Board | undefined> {
   const url = ["lovejym.com", "www.lovejym.com"].includes(location.hostname)
     ? "./data/rednote.json"
@@ -414,10 +452,8 @@ async function recentRedNote(): Promise<Board | undefined> {
   if (
     items.length < 5 ||
     new Set(items.map((r) => r.id)).size !== items.length ||
-    (items[0].title === "用万能旅行拍照姿势美美出片" &&
-      items[0].hot_score === 9475000 &&
-      items[1].title === "耗时三年拍下古诗词里的中国" &&
-      items[1].hot_score === 9348000)
+    new Set(items.map((r) => r.title)).size !== items.length ||
+    items.filter((r) => frozen.get(r.title) === r.hot_score).length >= 2
   )
     return;
   return {
@@ -479,7 +515,10 @@ async function currentRank(key: string): Promise<Board | undefined> {
   };
 }
 function App() {
-  const [group, choose] = useState("全部");
+  const [group, choose] = useState(
+    location.hash === "#finance" ? "财经" : "全部",
+  );
+  const [segment, setSegment] = useState("全部财经");
   const [dark, theme] = saved("dark", false),
     [marks, save] = saved<PickStory[]>("marks", []),
     [hidden, hide] = saved<string[]>("hidden", []);
@@ -487,7 +526,7 @@ function App() {
     [digest, D] = useState<Digest>(),
     [dates, I] = useState<string[]>([]),
     [date, change] = useState("latest");
-  const [radar, R] = useState(false),
+  const [radar, R] = useState(location.hash === "#finance"),
     [query, Q] = useState(""),
     [lang, L] = saved("language", "中文"),
     [only, O] = useState(false),
@@ -509,6 +548,11 @@ function App() {
       active = false;
     };
   }, [date]);
+  useEffect(() => {
+    if (radar && group === "财经") history.replaceState(null, "", "#finance");
+    else if (location.hash === "#finance")
+      history.replaceState(null, "", location.pathname + location.search);
+  }, [radar, group]);
   const enabled = radar
     ? ["xiaohongshu", "kuaishou", "juejin"]
         .filter(
@@ -577,9 +621,11 @@ function App() {
       ...available.map((b) => category(b.key)),
     ]),
   ];
-  const boards = available.filter(
-    (b) => group === "全部" || category(b.key) === group,
-  );
+  const financial = available.filter((b) => groups.财经.includes(b.key));
+  const boards =
+    group === "财经" && finance[segment]
+      ? financial.filter((b) => finance[segment].includes(b.key))
+      : available.filter((b) => group === "全部" || category(b.key) === group);
   const count = boards.reduce((n, b) => n + b.items.filter(match).length, 0);
   return (
     <div className={dark ? "dark" : ""}>
@@ -787,7 +833,10 @@ function App() {
                     <button
                       key={t}
                       aria-pressed={t === group}
-                      onClick={() => choose(t)}
+                      onClick={() => {
+                        choose(t);
+                        setSegment("全部财经");
+                      }}
                     >
                       {t}
                       <span>
@@ -799,6 +848,30 @@ function App() {
                     </button>
                   ))}
                 </div>
+                {group === "财经" && (
+                  <div className="finance-bar">
+                    <div role="group" aria-label="财经细分">
+                      {["全部财经", ...Object.keys(finance)].map((k) => (
+                        <button
+                          key={k}
+                          aria-pressed={segment === k}
+                          onClick={() => setSegment(k)}
+                        >
+                          {k}
+                          <span>
+                            {
+                              financial.filter(
+                                (b) =>
+                                  !finance[k] || finance[k].includes(b.key),
+                              ).length
+                            }
+                          </span>
+                        </button>
+                      ))}
+                    </div>
+                    <small>可搜索股票代码 · 热度按各平台口径统计</small>
+                  </div>
+                )}
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 items-start">
                   {boards.map((b) => (
                     <Ranking

@@ -449,3 +449,59 @@ footer a {
     font-size: 17px;
   }
 }
+
+.finance-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: -3px 0 18px;
+}
+.finance-bar [role="group"] {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 4px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+.finance-bar button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--sub);
+  border-radius: 8px;
+  padding: 7px 15px;
+}
+.finance-bar span {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.85;
+}
+.finance-bar button[aria-pressed="true"],
+.finance-bar button:hover {
+  background: var(--pale);
+  color: var(--green);
+}
+@media (max-width: 560px) {
+  .finance-bar [role="group"] {
+    width: 100%;
+  }
+  .finance-bar button {
+    font-size: 12px;
+    padding: 7px 0;
+    gap: 3px;
+  }
+  .finance-bar small {
+    font-size: 11px;
+  }
+}
+@media (max-width: 350px) {
+  .finance-bar span {
+    display: none;
+  }
+}
