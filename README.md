@@ -57,3 +57,9 @@ npm run preview
 雷达按全网热搜、综合新闻、视频生活、国内科技和国际科技分组。每张卡片默认展示前六名，搜索会匹配整张榜单并保留原排名。新增适配器可在 web/src/main.tsx 的 groups 指定分组，未配置的归入其他。
 
 百度热搜（baidu）、今日头条（toutiao）、腾讯新闻（tencent）读取平台热榜，澎湃新闻（thepaper）按平台热门顺序展示点赞数。小红书（xiaohongshu）使用同一公开热榜项目，优先取近期快照，缺失时读取北京时间当日汇总，标明日榜归档与最后观测时间。再失败则保留历史快照。不同平台的指标仅用于站内各自榜单。
+
+### 社区榜单与小红书时效
+
+新增百度贴吧热议（tieba）、豆瓣小组讨论精选（douban）、虎扑步行街（hupu），分别显示讨论、喜欢和回复数。快手（kuaishou）与掘金（juejin）同步 [website-hot-hub](https://github.com/cxyfreedom/website-hot-hub) 公开排名，保留采集时间与原站链接。
+
+小红书优先使用两小时内的有效公开快照，拒绝已知冻结榜单。快照缺失时使用 [XTikAPI 公开日榜](https://xtikapi.com/zh/trends/xiaohongshu) 并显示实际日期，超过 30 小时或无法读取则保留历史快照。无需付费密钥。打开雷达且未隐藏小红书时，页面每十分钟检查一次公开榜单，仅用较新的有效排名替换当前结果。lovejym.com 的 /news/data/rednote.json 由 Cloudflare Worker 从 solarhell 的公开 latest.json 中筛选小红书，缓存五分钟；其他域名直接读取公开 JSON。构建后可在 web 运行 node rednote-smoke.mjs 测试空榜、过期、冻结和恢复场景。

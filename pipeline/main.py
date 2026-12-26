@@ -40,7 +40,7 @@ def get(url):
 
 
 def collect(key):
-    path = CACHE/(key+'.json')
+    path = CACHE/(key+('-v2' if key=='xiaohongshu' else '')+'.json')
     state = read(path,{})
     fallback = state.get('board') or previous.get(key) or seed.get(key)
     now = time.time()
@@ -79,3 +79,4 @@ if __name__ == '__main__':
     if '--hot' not in sys.argv or not (DATA/'digest/latest.json').exists():
         from ai_editor import publish
         publish(boards,stamp,DATA,read,write)
+

@@ -1,0 +1,27 @@
+import re
+from datetime import datetime, timezone, timedelta
+from functools import lru_cache
+from threading import Lock
+from sources import item
+
+_lock = Lock()
+
+
+@lru_cache(maxsize=1)
+def feed(get):
+    url = "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/main/README.md"
+    return get(url).content.decode("utf-8")
+
+
+def hub(get, key, name, prefix, category):
+    with _lock:
+        block = feed(get).split(f"<!-- BEGIN {key.upper()} -->",1)[1].split("<!-- END",1)[0]
+    date = re.search(r'最后更新时间 ([\d-]+ [\d:]+ [+-]\d+)',block)
+    stamp = datetime.strptime(date[1],"%Y-%m-%d %H:%M:%S %z")
+    if not timedelta(minutes=-5) <= datetime.now(timezone.utc)-stamp < timedelta(hours=24):
+        raise ValueError("outdated public ranking")
+    rows = [item(name,category,title,url,None,"","")
+            for title,url in re.findall(r'^\d+\. \[(.+?)\]\((https://[^ )]+)\)',block,re.M)
+            if url.startswith(prefix)]
+    return rows, stamp.isoformat()
+

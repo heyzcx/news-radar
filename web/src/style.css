@@ -265,6 +265,17 @@ footer a {
   background: var(--card);
   border: 1px solid var(--line);
 }
+@media (max-width: 580px) {
+  .filters button:first-child {
+    grid-column: span 2;
+  }
+  .filters button {
+    gap: 3px;
+  }
+  .filters button span {
+    display: none;
+  }
+}
 .filters button span {
   font-size: 11px;
   opacity: 0.75;
@@ -357,7 +368,7 @@ footer a {
 @media (max-width: 580px) {
   .filters {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
   }
   .filters button,
   .manage {

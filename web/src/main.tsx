@@ -78,6 +78,11 @@ const time = (s: string) =>
     hour12: false,
   });
 const metrics: Record<string, string> = {
+  kuaishou: "热榜顺序",
+  juejin: "热榜顺序",
+  douban: "喜欢",
+  tieba: "讨论",
+  hupu: "回复",
   baidu: "热度",
   toutiao: "热度",
   xiaohongshu: "热度",
@@ -95,6 +100,11 @@ const compact = new Intl.NumberFormat("zh-CN", {
   maximumFractionDigits: 1,
 });
 const colors: Record<string, string> = {
+  快手: "#ef5c15",
+  百度贴吧: "#3561ef",
+  豆瓣: "#159659",
+  虎扑: "#be1b36",
+  掘金: "#1e80ff",
   百度热搜: "#3455ef",
   今日头条: "#e83a34",
   小红书: "#ff2442",
@@ -120,6 +130,11 @@ function Source({ name }: { name: string }) {
       <i style={{ background: colors[name] || "#168a79" }}>
         {(
           {
+            快手: "快",
+            百度贴吧: "贴",
+            豆瓣: "豆",
+            虎扑: "虎",
+            掘金: "掘",
             百度热搜: "百",
             今日头条: "头",
             小红书: "红",
@@ -216,8 +231,9 @@ function Landscape() {
 const groups: Record<string, string[]> = {
   全网热搜: ["baidu", "weibo", "zhihu"],
   综合新闻: ["toutiao", "tencent", "thepaper"],
-  视频生活: ["xiaohongshu", "douyin", "bilibili"],
-  国内科技: ["kr", "ithome", "sspai", "v2ex"],
+  视频生活: ["xiaohongshu", "douyin", "kuaishou", "bilibili"],
+  社区讨论: ["tieba", "douban", "hupu", "v2ex"],
+  国内科技: ["kr", "ithome", "sspai", "juejin"],
   国际科技: ["hn", "github", "tc", "verge", "arstechnica"],
 };
 const order = Object.values(groups).flat();
@@ -237,7 +253,8 @@ function Ranking({
   const list = b.items
     .map((r, i) => ({ r, rank: i + 1 }))
     .filter(({ r }) => match(r));
-  const shared = ["weibo", "douyin", "xiaohongshu"].includes(b.key);
+  const hub = ["juejin", "kuaishou"].includes(b.key);
+  const shared = hub || ["weibo", "douyin", "xiaohongshu"].includes(b.key);
   const archive = b.items[0]?.category === "日榜";
   const label =
     b.status === "fallback"
@@ -260,7 +277,13 @@ function Ranking({
         <time>{time(b.updated_at)}</time> ·{" "}
         {shared ? (
           <a
-            href="https://github.com/solarhell/hot-search-crawler"
+            href={
+              hub
+                ? "https://github.com/cxyfreedom/website-hot-hub"
+                : archive
+                  ? "https://xtikapi.com/zh/trends/xiaohongshu"
+                  : "https://github.com/solarhell/hot-search-crawler"
+            }
             target="_blank"
             rel="noreferrer"
             title="查看榜单来源"
@@ -303,6 +326,61 @@ function Ranking({
     </article>
   );
 }
+async function recentRedNote(): Promise<Board | undefined> {
+  const url = ["lovejym.com", "www.lovejym.com"].includes(location.hostname)
+    ? "./data/rednote.json"
+    : "https://solarhell.github.io/hot-search-crawler/latest.json";
+  const response = await fetch(url, {
+    signal: AbortSignal.timeout(8000),
+    credentials: "omit",
+    referrerPolicy: "no-referrer",
+  });
+  if (!response.ok) return;
+  type Snapshot = {
+    platform: string;
+    ok: boolean;
+    fetched_at: string;
+    items: { title: string; url: string; hot: number }[];
+  };
+  const data: { boards: Snapshot[] } = await response.json();
+  const board = data.boards.find((b) => b.platform === "xiaohongshu" && b.ok);
+  if (!board) return;
+  const age = Date.now() - Date.parse(board.fetched_at);
+  if (!Number.isFinite(age) || age < -300000 || age >= 7200000) return;
+  const items = board.items
+    .filter(
+      (r) =>
+        typeof r.title === "string" &&
+        r.title.trim() &&
+        r.url.startsWith("https://www.xiaohongshu.com/search_result?") &&
+        Number.isFinite(r.hot),
+    )
+    .slice(0, 15)
+    .map((r) => ({
+      id: r.url,
+      url: r.url,
+      title: r.title,
+      source: "小红书",
+      category: "热搜",
+      summary_raw: "",
+      hot_score: r.hot,
+    }));
+  if (
+    items.length < 5 ||
+    new Set(items.map((r) => r.id)).size !== items.length ||
+    (items[0].title === "用万能旅行拍照姿势美美出片" &&
+      items[0].hot_score === 9475000 &&
+      items[1].title === "耗时三年拍下古诗词里的中国" && items[1].hot_score === 9348000)
+  )
+    return;
+  return {
+    name: "小红书",
+    key: "xiaohongshu",
+    updated_at: board.fetched_at,
+    status: "live",
+    items,
+  };
+}
 function App() {
   const [group, choose] = useState("全部");
   const [dark, theme] = saved("dark", false),
@@ -334,6 +412,39 @@ function App() {
       active = false;
     };
   }, [date]);
+  const enabled =
+    radar &&
+    !hidden.includes("xiaohongshu") &&
+    !!hot?.boards.some((b) => b.key === "xiaohongshu");
+  useEffect(() => {
+    if (!enabled) return;
+    let active = true;
+    const sync = async () => {
+      if (document.hidden) return;
+      const next = await recentRedNote().catch(() => undefined);
+      if (next && active)
+        H(
+          (prev) =>
+            prev && {
+              ...prev,
+              boards: prev.boards.map((b) =>
+                b.key === next.key &&
+                Date.parse(next.updated_at) > Date.parse(b.updated_at)
+                  ? next
+                  : b,
+              ),
+            },
+        );
+    };
+    void sync();
+    const timer = setInterval(sync, 600000);
+    document.addEventListener("visibilitychange", sync);
+    return () => {
+      active = false;
+      clearInterval(timer);
+      document.removeEventListener("visibilitychange", sync);
+    };
+  }, [enabled]);
   const match = (r: Story) =>
     [
       r.title,
@@ -603,3 +714,4 @@ function App() {
   );
 }
 createRoot(document.getElementById("root")!).render(<App />);
+
