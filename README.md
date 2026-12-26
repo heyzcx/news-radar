@@ -46,4 +46,4 @@ npm run preview
 
 ### 当前发布状态
 
-[线上站点](https://heyzcx.github.io/news-radar/) 已通过 gh-pages 分支发布。定时更新尚未激活。使用具备 workflow 权限的账户将根目录 update-and-deploy.yml.example 复制到 .github/workflows/update-and-deploy.yml 并提交，再按上文切换至 GitHub Actions。
+[线上站点](https://heyzcx.github.io/news-radar/) 由 [Update and deploy](https://github.com/heyzcx/news-radar/actions/workflows/update-and-deploy.yml) 自动发布。北京时间每个偶数小时的第 5 分钟刷新热榜，每天 07:30 生成日报。
