@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T15:56:14+08:00",
+  "updated_at": "2026-12-26T16:04:32+08:00",
   "mode": "ai",
-  "intro": "近期科技与商业领域动态频繁，其中华为海思发布了面向轻智能终端的Hi3322V RISC-V芯片，日本修订车辆安全标准并允许部分无人车取消方向盘和踏板以铺路特斯拉Cybercab。这些进展展现了智能硬件与自动驾驶法规的最新突破。",
+  "intro": "近日，科技与商业领域动态频频，华为海思在开发者大会上发布了面向轻智能终端的 Hi3322V 芯片，集成自研仿 3D GPU 并支持星闪 2.0；同时，京东公布了年终奖方案，绩效 A+ 员工将获得高达 12 倍月薪的奖励，引发广泛关注。",
   "items": [
     {
       "id": "efa314d125082b01",
@@ -19,8 +19,8 @@
         "RISC-V芯片",
         "星闪2.0"
       ],
-      "zh": "华为海思在武汉光谷举办的开发者大会上发布了型号为Hi3322V的RISC-V芯片，集成自研仿3D GPU并支持星闪2.0。",
-      "en": "Huawei HiSilicon released the Hi3322V RISC-V chip for lightweight smart terminals at a developer conference in Wuhan, featuring a self-developed pseudo-3D GPU and NearLink 2.0 support."
+      "zh": "华为海思在2026上海海思开发者大会上发布了型号为Hi3322V的RISC-V芯片，该芯片采用双核架构，内置Nano NPU及海思自研仿3D GPU，并支持星闪2.0无线技术。",
+      "en": "Huawei HiSilicon released the Hi3322V RISC-V chip at the 2026 developer conference, featuring a dual-core architecture, a built-in Nano NPU, a self-developed pseudo-3D GPU, and support for NearLink 2.0."
     },
     {
       "id": "946ea8b1ce394865",
@@ -33,30 +33,12 @@
       "summary_raw": "今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。全集团约90%员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。 京东集团此前曾表示，自2024年10月1日起，京东零售集团和职能体系将用两年时间实现20薪，其他部门也将随后陆续启动加薪计划。记者从知情人士处了解，今年20薪如期落地，在部分业务业绩未",
       "score": 8,
       "tags": [
-        "京东年终奖",
-        "长鑫科技",
-        "回购股份"
+        "京东",
+        "年终奖",
+        "薪酬调整"
       ],
-      "zh": "京东公布了年终奖方案，绩效A+员工将获得12倍月薪；同时长鑫科技首次回购1352.04万股公司股份。",
-      "en": "JD.com announced its year-end bonus plan offering A+ performers 12 times their monthly salary, while ChangXin Memory Technologies repurchased 13.5204 million shares for the first time."
-    },
-    {
-      "id": "09b585dee557535e",
-      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
-      "url": "https://www.ithome.com/1/047/895.htm",
-      "source": "IT之家",
-      "category": "科技",
-      "hot_score": null,
-      "published_at": "Sat, 26 Dec 2026 07:29:25 GMT",
-      "summary_raw": "IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。 据 CNET Japan 报道，此次适用豁免的对象是未设驾驶席、仅能以不高于 6 km/h 的速度手动驾驶的自动驾驶车辆。符合条件的车型无需配备方向盘、油门和刹车踏板等驾驶操作装置，车道偏离警告等面向驾驶员的提示装置，以及后视镜等与驾驶员视野有关的标准也不再适用。无人驾驶卡车还可豁免碰撞试验、车窗玻璃强度等部分乘员保护要求。 此前，没有人工驾驶操控装置的车辆需逐辆申请特别许可。修订后的标准引入联合国世界车辆法规协调论坛（UN / WP.29）2026 年 6 月通过的相关修订，使此类车辆可以按车型整体获得认证。 本次法规调整还将一项面向 L3 和 L4 级自动驾驶系统的联合国新国际标准纳入日本法规，新车型",
-      "score": 8,
-      "tags": [
-        "自动驾驶",
-        "特斯拉Cybercab",
-        "日本交通法规"
-      ],
-      "zh": "日本国土交通省宣布修订车辆安全标准，允许符合条件的无人驾驶车辆取消方向盘、踏板等装置，为特斯拉Cybercab进入日本铺路。",
-      "en": "Japan's Ministry of Land, Infrastructure, Transport and Tourism revised vehicle safety standards to allow qualified driverless cars to omit steering wheels and pedals, paving the way for Tesla's Cybercab."
+      "zh": "京东内部公布了年终奖发放方案，升级为20薪的部门中，绩效A+员工将获得12倍月薪的年终奖，采销员工全年平均可达26薪且上不封顶。",
+      "en": "JD.com announced its year-end bonus plan internally, stating that employees with an A+ performance rating in departments upgraded to a 20-salary structure will receive a bonus equal to 12 months' salary."
     },
     {
       "id": "de856db9913becb5",
@@ -72,8 +54,60 @@
         "NBA",
         "詹姆斯父子"
       ],
-      "zh": "NBA赛场首次上演了勒布朗·詹姆斯与布朗尼·詹姆斯的父子同台对决。",
-      "en": "The NBA staged the first-ever father-son matchup between LeBron James and Bronny James."
+      "zh": "NBA历史上首次上演了詹姆斯父子同场竞技的对决。",
+      "en": "The NBA staged a father-son duel featuring LeBron James and his son for the first time in history."
+    },
+    {
+      "id": "49c437e48dcdd994",
+      "title": "中共中央政治局召开民主生活会",
+      "url": "https://www.kuaishou.com/short-video/3xdkrhiehm7wx84",
+      "source": "快手",
+      "category": "视频",
+      "hot_score": null,
+      "published_at": "",
+      "summary_raw": "",
+      "score": 7,
+      "tags": [
+        "中共中央政治局",
+        "民主生活会"
+      ],
+      "zh": "中共中央政治局召开了民主生活会。",
+      "en": "The Political Bureau of the CPC Central Committee held a democratic life meeting."
+    },
+    {
+      "id": "96a64cce7ce7322f",
+      "title": "为世界经济谋增长，中国方案如何作答",
+      "url": "https://view.inews.qq.com/a/20261225A0IQIW00",
+      "source": "腾讯新闻",
+      "category": "新闻",
+      "hot_score": 452414,
+      "published_at": "2026-12-25 22:57:35",
+      "summary_raw": "新华社北京12月25日电 题：为世界经济谋增长，中国方案如何作答——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之一 新华社记者刘开雄、董雪 单边主义和保护主义持续蔓延，地缘冲突外溢效应不断显现，主权债务高企和金融脆弱性相互交织……世界经济面临诸多挑战之际，国际社会迫切期待听到中国声音，看到中国...",
+      "score": 7,
+      "tags": [
+        "世界经济",
+        "中国方案",
+        "二十国集团"
+      ],
+      "zh": "在新华社发布的述评中，探讨了在世界经济面临诸多挑战的背景下，中国方案如何为世界经济谋求增长。",
+      "en": "An article published by Xinhua News Agency discussed how China's proposals can contribute to global economic growth amidst numerous challenges facing the world economy."
+    },
+    {
+      "id": "9ddc84616f2bc1fc",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "url": "https://www.toutiao.com/trending/7723045829933727782/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723045829933727782%22%2C%22hot_board_impr_id%22%3A%2220261226155615DBB2A62F911AD2EB67D8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7723045829933727782",
+      "source": "今日头条",
+      "category": "新闻",
+      "hot_score": 11836012,
+      "published_at": "",
+      "summary_raw": "",
+      "score": 7,
+      "tags": [
+        "中国AI",
+        "Anthropic"
+      ],
+      "zh": "有消息称中国AI公司拒绝向Anthropic授权。",
+      "en": "Reports indicate that Chinese AI companies have refused to grant authorization to Anthropic."
     },
     {
       "id": "49748b1d1959c091",
@@ -87,47 +121,11 @@
       "score": 7,
       "tags": [
         "SpaceX",
-        "高强度工作",
+        "劳动权益",
         "诉讼"
       ],
-      "zh": "SpaceX一名24岁集成技术员因长期高强度工作于7月轻生，其家属已向美国联邦法院起诉SpaceX。",
-      "en": "A 24-year-old SpaceX integration technician died by suicide in July following prolonged high-intensity work, and his family has sued SpaceX in a U.S. federal court."
-    },
-    {
-      "id": "9cbac2fbda735055",
-      "title": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发",
-      "url": "https://36kr.com/p/4126212773829120?f=rss",
-      "source": "36氪",
-      "category": "商业",
-      "hot_score": null,
-      "published_at": "2026-12-25 17:19:36  +0800",
-      "summary_raw": "过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。 36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。PettiChat也正式成为科大讯飞生态合作伙伴。 这是PettiChat今年第二次对外披露融资。2026年4月，36氪曾报道，PettiChat获得由浙大校友基金藕舫天使与华旦天使联合投资的100万美元种子轮融资。当时，这家创业公司推出了一款AI硬件产品——宠物AI翻译器。这款佩戴在宠物项圈上的智能设备，尝试将猫狗的叫声翻译成人类能够理解的语言，也可以将主",
-      "score": 7,
-      "tags": [
-        "宠物AI",
-        "PettiChat",
-        "科大讯飞"
-      ],
-      "zh": "宠物AI科技公司PettiChat完成千万元级天使轮融资，由科大讯飞等投资，成为其生态合作伙伴。",
-      "en": "Pet AI tech company PettiChat completed an angel round of financing worth tens of millions of yuan with backing from iFlytek and other investors, becoming its ecosystem partner."
-    },
-    {
-      "id": "44bcc11090edcd22",
-      "title": "回顾：2026这些突破振奋人心",
-      "url": "https://view.inews.qq.com/a/20261226A047B800",
-      "source": "腾讯新闻",
-      "category": "新闻",
-      "hot_score": 2436310,
-      "published_at": "2026-12-26 06:30:00",
-      "summary_raw": "2026年是“十五五”开局之年这一年“世界第一”“历史新高”频现一桩桩突破、一份份荣光汇聚成向前生长的磅礴力量一组海报骄傲回顾我国2026年高光时刻2027年新的征程即将开启让我们向着新的目标，出发！ 监制丨郑弘制片人丨刘峻廷策划丨王丹妮编辑丨巩丽慧视觉丨李承章 2026中央广播电视总台版权所有。未经许可，请勿转载...",
-      "score": 7,
-      "tags": [
-        "2026回顾",
-        "高光时刻",
-        "十五五"
-      ],
-      "zh": "总台发布海报回顾2026年我国在高光时刻取得的突破与历史新高。",
-      "en": "CMG released posters reviewing China's breakthroughs and historic highs achieved during 2026."
+      "zh": "一名24岁SpaceX员工因长期每周工作80小时且无时间接受治疗，于今年7月因病痛自杀身亡，其家属已于12月向美国联邦法院起诉SpaceX。",
+      "en": "A 24-year-old SpaceX employee, who suffered from chronic pain and worked 80 hours a week without time for medical treatment, died by suicide in July, prompting his family to sue SpaceX in December."
     }
   ]
 }
