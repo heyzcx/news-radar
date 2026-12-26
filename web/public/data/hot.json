@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:04:32+08:00",
+  "updated_at": "2026-12-26T16:06:15+08:00",
   "boards": [
     {
       "key": "arstechnica",
@@ -479,7 +479,7 @@
       "key": "douban",
       "name": "豆瓣",
       "updated_at": "2026-12-26T16:04:32+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "2aa0b357cab5bfc9",
@@ -1061,7 +1061,7 @@
       "key": "hupu",
       "name": "虎扑",
       "updated_at": "2026-12-26T16:04:32+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "fad2001d1a111c91",
@@ -1377,7 +1377,7 @@
       "key": "juejin",
       "name": "掘金",
       "updated_at": "2026-12-26T14:00:25+08:00",
-      "status": "fallback",
+      "status": "live",
       "items": [
         {
           "id": "55b047f4d0af3043",
@@ -1693,7 +1693,7 @@
       "key": "kuaishou",
       "name": "快手",
       "updated_at": "2026-12-26T14:04:58+08:00",
-      "status": "fallback",
+      "status": "live",
       "items": [
         {
           "id": "49c437e48dcdd994",
@@ -2433,7 +2433,7 @@
       "key": "tieba",
       "name": "百度贴吧",
       "updated_at": "2026-12-26T16:04:32+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "5320b73f23949b19",
@@ -3113,7 +3113,7 @@
       "key": "xiaohongshu",
       "name": "小红书",
       "updated_at": "2026-12-26T02:00:00+08:00",
-      "status": "live",
+      "status": "cached",
       "items": [
         {
           "id": "514af612155fe197",
