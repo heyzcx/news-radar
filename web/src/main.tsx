@@ -41,7 +41,7 @@ type Digest = {
   items: PickStory[];
 };
 type Board = {
-  origin?: "direct" | "hub";
+  origin?: "direct" | "hub" | "migei" | "onefeed";
   name: string;
   key: string;
   status: string;
@@ -272,7 +272,9 @@ function Ranking({
       : archive
         ? "日榜归档"
         : shared
-          ? "公开快照"
+          ? b.origin === "migei"
+            ? "聚合热榜"
+            : "公开快照"
           : b.status === "cached"
             ? "缓存"
             : b.origin === "direct"
@@ -290,11 +292,15 @@ function Ranking({
         {shared ? (
           <a
             href={
-              hub
-                ? "https://github.com/cxyfreedom/website-hot-hub"
-                : archive
-                  ? "https://xtikapi.com/zh/trends/xiaohongshu"
-                  : "https://github.com/solarhell/hot-search-crawler"
+              b.origin === "migei"
+                ? "https://hot.migei.com/"
+                : b.origin === "onefeed"
+                  ? "https://onefeedapi.com/zh/tools/hot-search/xiaohongshu/"
+                  : hub
+                    ? "https://github.com/cxyfreedom/website-hot-hub"
+                    : archive
+                      ? "https://xtikapi.com/zh/trends/xiaohongshu"
+                      : "https://github.com/solarhell/hot-search-crawler"
             }
             target="_blank"
             rel="noreferrer"
@@ -394,6 +400,56 @@ async function recentRedNote(): Promise<Board | undefined> {
     items,
   };
 }
+async function currentRank(key: string): Promise<Board | undefined> {
+  if (key === "xiaohongshu") return recentRedNote();
+  if (!["lovejym.com", "www.lovejym.com"].includes(location.hostname)) return;
+  const response = await fetch("./data/" + key + ".json", {
+    signal: AbortSignal.timeout(8000),
+    credentials: "omit",
+  });
+  if (!response.ok) return;
+  const data: {
+    items: { title: string; url: string }[];
+    updated_at: string;
+    origin?: string;
+  } = await response.json();
+  const age = Date.now() - Date.parse(data.updated_at);
+  if (!Number.isFinite(age) || age < -300000 || age > 1800000) return;
+  const ks = key === "kuaishou",
+    mirror = ks && data.origin === "migei";
+  const prefix = ks
+    ? mirror
+      ? "https://www.kuaishou.com/search/video?keyword="
+      : "https://www.kuaishou.com/short-video/"
+    : "https://juejin.cn/post/";
+  const name = ks ? "快手" : "掘金";
+  const items = data.items
+    .filter(
+      (r) =>
+        r.url.startsWith(prefix) &&
+        typeof r.title === "string" &&
+        r.title.trim(),
+    )
+    .slice(0, 15)
+    .map((r) => ({
+      ...r,
+      source: name,
+      id: r.url,
+      category: ks ? "视频" : "开发",
+      hot_score: null,
+      summary_raw: "",
+    }));
+  if (items.length < 5 || new Set(items.map((r) => r.id)).size !== items.length)
+    return;
+  return {
+    key,
+    name,
+    updated_at: data.updated_at,
+    origin: mirror ? "migei" : "direct",
+    items,
+    status: "live",
+  };
+}
 function App() {
   const [group, choose] = useState("全部");
   const [dark, theme] = saved("dark", false),
@@ -425,39 +481,47 @@ function App() {
       active = false;
     };
   }, [date]);
-  const enabled =
-    radar &&
-    !hidden.includes("xiaohongshu") &&
-    !!hot?.boards.some((b) => b.key === "xiaohongshu");
+  const enabled = radar
+    ? ["xiaohongshu", "kuaishou", "juejin"]
+        .filter(
+          (k) => !hidden.includes(k) && hot?.boards.some((b) => b.key === k),
+        )
+        .join(",")
+    : "";
   useEffect(() => {
     if (!enabled) return;
     let active = true;
-    const sync = async () => {
+    const sync = () => {
       if (document.hidden) return;
-      const next = await recentRedNote().catch(() => undefined);
-      if (next && active)
-        H(
-          (prev) =>
-            prev && {
-              ...prev,
-              boards: prev.boards.map((b) =>
-                b.key === next.key &&
-                Date.parse(next.updated_at) > Date.parse(b.updated_at)
-                  ? next
-                  : b,
-              ),
-            },
-        );
+      for (const key of enabled.split(",")) {
+        currentRank(key)
+          .then((next) => {
+            if (!active || !next) return;
+            H(
+              (prev) =>
+                prev && {
+                  ...prev,
+                  boards: prev.boards.map((b) =>
+                    b.key === key &&
+                    Date.parse(next.updated_at) > Date.parse(b.updated_at)
+                      ? next
+                      : b,
+                  ),
+                },
+            );
+          })
+          .catch(() => undefined);
+      }
     };
-    void sync();
-    const timer = setInterval(sync, 600000);
+    sync();
+    const timer = setInterval(sync, 300000);
     document.addEventListener("visibilitychange", sync);
     return () => {
       active = false;
       clearInterval(timer);
       document.removeEventListener("visibilitychange", sync);
     };
-  }, [enabled]);
+  }, [enabled, date]);
   const match = (r: Story) =>
     [
       r.title,

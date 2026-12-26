@@ -40,7 +40,7 @@ def get(url):
 
 
 def collect(key):
-    path = CACHE/(key+('-v3' if key in ('kuaishou','juejin') else '-v2' if key=='xiaohongshu' else '')+'.json')
+    path = CACHE/(key+('-v4' if key in ('kuaishou','xiaohongshu') else '-v3' if key=='juejin' else '')+'.json')
     state = read(path,{})
     fallback = state.get('board') or previous.get(key) or seed.get(key)
     now = time.time()
@@ -49,13 +49,15 @@ def collect(key):
         if state.get('next',0) > now and state.get('board'):
             return dict(fallback,status='fallback' if state.get('errors') else 'cached')
         result = module.fetch(get)
-        records, updated = result if isinstance(result, tuple) else (result, stamp)
+        records, updated = result[:2] if isinstance(result, tuple) else (result, stamp)
         rows = [r for r in records if r][:15]
         if not rows:
             raise ValueError('empty feed')
         board = dict(key=key,name=module.NAME,updated_at=updated,status='live',items=rows)
         if key in ('juejin','kuaishou'):
             board['origin'] = 'hub' if isinstance(result,tuple) else 'direct'
+        if isinstance(result,tuple) and len(result)==3:
+            board['origin']=result[2]
         write(path,dict(board=board,next=now+900))
         return board
     except Exception as exc:

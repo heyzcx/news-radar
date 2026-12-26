@@ -33,6 +33,21 @@ def archive(get, now):
     return rows, stamp.isoformat()
 
 
+def onefeed(get,now):
+    url = "https://onefeedapi.com/zh/tools/hot-search/xiaohongshu/"
+    page = get(url).content.decode("utf-8")
+    date = re.search(r"采集于 (\d{4}年\d{1,2}月\d{1,2}日 \d\d:\d\d)",page)
+    if not date:
+        raise ValueError("missing collection date")
+    stamp = datetime.strptime(date[1],"%Y年%m月%d日 %H:%M").replace(tzinfo=now.tzinfo)
+    if not timedelta(minutes=-5)<=now-stamp<timedelta(hours=30):
+        raise ValueError("stale daily ranking")
+    links = re.findall(r'<a href="(https://www\.xiaohongshu\.com/search_result\?keyword=[^"]+)"[^>]*>([^<]+)</a></td><td>([\d,]+)</td>',page)
+    if len(links)<5:
+        raise ValueError("missing daily ranking")
+    return [item(NAME,"日榜",title,url,int(score.replace(",","")),"","") for url,title,score in links],stamp.isoformat(),"onefeed"
+
+
 def fetch(get):
     now = datetime.now(timezone(timedelta(hours=8)))
     try:
@@ -41,5 +56,13 @@ def fetch(get):
             return rows, stamp
     except ValueError:
         pass
-    return archive(get,now)
+    candidates = []
+    for source in (onefeed,archive):
+        try:
+            candidates.append(source(get,now))
+        except (ValueError,OSError,TypeError,KeyError):
+            continue
+    if not candidates:
+        raise ValueError("no usable RedNote ranking")
+    return max(candidates,key=lambda r:r[1])
 

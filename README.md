@@ -63,3 +63,9 @@ npm run preview
 新增百度贴吧热议（tieba）、豆瓣小组讨论精选（douban）、虎扑步行街（hupu），分别显示讨论、喜欢和回复数。快手（kuaishou）与掘金（juejin）同步 [website-hot-hub](https://github.com/cxyfreedom/website-hot-hub) 公开排名，保留采集时间与原站链接。
 
 小红书优先使用两小时内的有效公开快照，拒绝已知冻结榜单。快照缺失时使用 [XTikAPI 公开日榜](https://xtikapi.com/zh/trends/xiaohongshu) 并显示实际日期，超过 30 小时或无法读取则保留历史快照。无需付费密钥。打开雷达且未隐藏小红书时，页面每十分钟检查一次公开榜单，仅用较新的有效排名替换当前结果。lovejym.com 的 /news/data/rednote.json 由 Cloudflare Worker 从 solarhell 的公开 latest.json 中筛选小红书，缓存五分钟；其他域名直接读取公开 JSON。构建后可在 web 运行 node rednote-smoke.mjs 测试空榜、过期、冻结和恢复场景。
+
+### 分钟级刷新和综合新闻
+
+综合新闻增加网易新闻热门（netease）、凤凰新闻热点（ifeng）和财联社热门文章（cls，显示阅读数）。静态采集优先请求掘金文章热榜与快手首页，快手直采不可用时尝试 [米给热榜](https://hot.migei.com/) 半小时内的排名，再使用公开存档。小红书在没有近期有效榜单时，对比 XTikAPI 与 [OneFeedAPI](https://onefeedapi.com/zh/tools/hot-search/xiaohongshu/) 的公开日榜，保留较新的采集结果。日榜按实际采集时间标注。
+
+主站在雷达可见时每五分钟分别检查 data/kuaishou.json、data/juejin.json 与 data/rednote.json。接口由 lovejym-home Worker 提供，独立于 GitHub Pages 的静态构建。隐藏来源不会发请求，空响应不会覆盖旧榜。每张卡片的采集时间反映该榜实际数据，页面顶部时间是整包静态数据的构建基准。五分钟是检查间隔，来源可能较慢或限流。
