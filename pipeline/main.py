@@ -46,12 +46,14 @@ def collect(key):
     now = time.time()
     try:
         module = importlib.import_module('sources.'+key)
-        if state.get('next',0) > now and fallback:
+        if state.get('next',0) > now and state.get('board'):
             return dict(fallback,status='fallback' if state.get('errors') else 'cached')
-        rows = [r for r in module.fetch(get) if r][:15]
+        result = module.fetch(get)
+        records, updated = result if isinstance(result, tuple) else (result, stamp)
+        rows = [r for r in records if r][:15]
         if not rows:
             raise ValueError('empty feed')
-        board = dict(key=key,name=module.NAME,updated_at=stamp,status='live',items=rows)
+        board = dict(key=key,name=module.NAME,updated_at=updated,status='live',items=rows)
         write(path,dict(board=board,next=now+900))
         return board
     except Exception as exc:
@@ -77,5 +79,3 @@ if __name__ == '__main__':
     if '--hot' not in sys.argv or not (DATA/'digest/latest.json').exists():
         from ai_editor import publish
         publish(boards,stamp,DATA,read,write)
-
-

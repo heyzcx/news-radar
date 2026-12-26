@@ -47,3 +47,7 @@ npm run preview
 ### 当前发布状态
 
 [线上站点](https://heyzcx.github.io/news-radar/) 由 [Update and deploy](https://github.com/heyzcx/news-radar/actions/workflows/update-and-deploy.yml) 自动发布。北京时间每个偶数小时的第 5 分钟刷新热榜，每天 07:30 生成日报。
+
+### 国内榜单说明
+
+36氪使用 www.36kr.com/feed，按 RSS 顺序展示。知乎使用公开问题热榜，B 站使用搜索热词榜，热度取 heat_score。微博、抖音通过 [solarhell/hot-search-crawler](https://github.com/solarhell/hot-search-crawler) 的公开榜单同步，展示上游采集时间和原平台链接。优先使用 Pages 快照，失败时读取小时归档。超过 6 小时的上游榜单不作为新数据，改用本地历史快照。五个来源的开关名称分别为 kr、zhihu、bilibili、weibo、douyin。

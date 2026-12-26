@@ -77,7 +77,24 @@ const time = (s: string) =>
     minute: "2-digit",
     hour12: false,
   });
+const metrics: Record<string, string> = {
+  hn: "积分",
+  v2ex: "回复",
+  zhihu: "热度",
+  weibo: "热度",
+  douyin: "热度",
+  bilibili: "热搜热度",
+};
+const compact = new Intl.NumberFormat("zh-CN", {
+  notation: "compact",
+  maximumFractionDigits: 1,
+});
 const colors: Record<string, string> = {
+  知乎: "#1269ed",
+  微博: "#e33824",
+  抖音: "#14141d",
+  B站: "#e85688",
+  "36氪": "#1478ee",
   "Hacker News": "#ef702a",
   少数派: "#d74a41",
   TechCrunch: "#11a353",
@@ -93,6 +110,11 @@ function Source({ name }: { name: string }) {
       <i style={{ background: colors[name] || "#168a79" }}>
         {(
           {
+            知乎: "知",
+            微博: "微",
+            抖音: "抖",
+            B站: "B",
+            "36氪": "氪",
             "Hacker News": "Y",
             "GitHub Blog": "GH",
             TechCrunch: "TC",
@@ -420,20 +442,29 @@ function App() {
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 items-start">
                   {boards.map((b) => (
                     <article key={b.key}>
-                      <Source name={b.name} />
+                      <div className="flex items-center justify-between">
+                        <Source name={b.name} />
+                        {["weibo", "douyin"].includes(b.key) && (
+                          <a
+                            className="text-xs opacity-75"
+                            href="https://github.com/solarhell/hot-search-crawler"
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            榜单来源 ↗
+                          </a>
+                        )}
+                      </div>
                       <small className="my-3">
                         {time(b.updated_at)} ·{" "}
                         {b.status === "live"
-                          ? "已抓取"
+                          ? ["weibo", "douyin"].includes(b.key)
+                            ? "公开快照"
+                            : "已抓取"
                           : b.status === "cached"
                             ? "缓存"
                             : "历史快照"}{" "}
-                        ·{" "}
-                        {b.key === "hn"
-                          ? "积分"
-                          : b.key === "v2ex"
-                            ? "回复"
-                            : "按订阅顺序"}
+                        · {metrics[b.key] ?? "按订阅顺序"}
                       </small>
                       {b.items.map(
                         (r, i) =>
@@ -447,7 +478,14 @@ function App() {
                             >
                               <em>{i + 1}</em>
                               {r.title}
-                              <small>{r.hot_score ?? "—"}</small>
+                              <small
+                                className="shrink-0"
+                                title={r.hot_score?.toLocaleString()}
+                              >
+                                {r.hot_score == null
+                                  ? "—"
+                                  : compact.format(r.hot_score)}
+                              </small>
                             </a>
                           ),
                       )}
