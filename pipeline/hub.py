@@ -1,3 +1,4 @@
+import base64
 import re
 from datetime import datetime, timezone, timedelta
 from functools import lru_cache
@@ -10,7 +11,14 @@ _lock = Lock()
 @lru_cache(maxsize=1)
 def feed(get):
     url = "https://raw.githubusercontent.com/cxyfreedom/website-hot-hub/main/README.md"
-    return get(url).content.decode("utf-8")
+    try:
+        return get(url).content.decode("utf-8")
+    except OSError:
+        try:
+            doc = get("https://api.github.com/repos/cxyfreedom/website-hot-hub/readme").json()
+            return base64.b64decode(doc["content"]).decode("utf-8")
+        except (OSError, ValueError, KeyError):
+            return get("https://cdn.jsdelivr.net/gh/cxyfreedom/website-hot-hub@main/README.md").content.decode("utf-8")
 
 
 def hub(get, key, name, prefix, category):
@@ -24,4 +32,3 @@ def hub(get, key, name, prefix, category):
             for title,url in re.findall(r'^\d+\. \[(.+?)\]\((https://[^ )]+)\)',block,re.M)
             if url.startswith(prefix)]
     return rows, stamp.isoformat()
-

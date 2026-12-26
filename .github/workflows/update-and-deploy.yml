@@ -4,6 +4,11 @@ on:
     - cron: '5 */2 * * *'
     - cron: '30 23 * * *'
   workflow_dispatch:
+    inputs:
+      hot_only:
+        description: Refresh rankings only
+        type: boolean
+        default: false
 concurrency:
   group: news-pages
   cancel-in-progress: false
@@ -41,7 +46,7 @@ jobs:
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           DISABLED_SOURCES: ${{ vars.DISABLED_SOURCES }}
           SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: python -X utf8 pipeline/main.py ${{ github.event.schedule == '5 */2 * * *' && '--hot' || '' }}
+        run: python -X utf8 pipeline/main.py ${{ (github.event.schedule == '5 */2 * * *' || inputs.hot_only) && '--hot' || '' }}
       - run: python -X utf8 pipeline/check.py
       - run: npm ci && npm run build
         working-directory: web
@@ -66,3 +71,4 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: publish
+
