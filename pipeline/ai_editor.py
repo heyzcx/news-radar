@@ -62,11 +62,17 @@ def rule(r, rank):
 def generate(prompt):
     gem = os.getenv('GEMINI_API_KEY')
     if gem:
-        model = os.getenv('GEMINI_MODEL') or 'gemini-2.5-flash'
+        model = os.getenv('GEMINI_MODEL') or 'gemini-flash-lite-latest'
         res = requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent',
             headers={'x-goog-api-key':gem},timeout=(8,60),
             json={'contents':[{'parts':[{'text':prompt}]}],
-                  'generationConfig':{'responseMimeType':'application/json','thinkingConfig':{'thinkingBudget':0}}})
+                  'generationConfig':{'responseMimeType':'application/json'}})
+        if not res.ok:
+            try:
+                err = res.json()['error']
+                print('Model error',res.status_code, re.sub(r'[A-Za-z0-9_-]{25,}','***',err['message'].replace(gem or os.getenv('OPENAI_API_KEY',''),'***')[:350]))
+            except (KeyError,ValueError):
+                pass
         res.raise_for_status()
         raw = res.json()['candidates'][0]['content']['parts'][0]['text']
     else:
@@ -75,6 +81,12 @@ def generate(prompt):
             headers={'Authorization':'Bearer '+os.environ['OPENAI_API_KEY']},
             json={'model':os.getenv('OPENAI_MODEL') or 'gpt-4o-mini',
                   'messages':[{'role':'user','content':prompt}]})
+        if not res.ok:
+            try:
+                err = res.json()['error']
+                print('Model error',res.status_code, re.sub(r'[A-Za-z0-9_-]{25,}','***',err['message'].replace(gem or os.getenv('OPENAI_API_KEY',''),'***')[:350]))
+            except (KeyError,ValueError):
+                pass
         res.raise_for_status()
         raw = res.json()['choices'][0]['message']['content']
     return json.loads(raw.strip().removeprefix('```json').removesuffix('```'))

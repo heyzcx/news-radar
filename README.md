@@ -26,7 +26,7 @@ npm run preview
 
 ## 编辑与数据
 
-复制根目录 .env.example 为 .env，使用不加引号的 KEY=value。环境变量优先。设置 GEMINI_API_KEY 即可启用 Gemini，默认 gemini-2.5-flash，可用 GEMINI_MODEL 修改。也可留空 Gemini，设置 OPENAI_API_KEY、OPENAI_BASE_URL（含 /v1）、OPENAI_MODEL。只向配置的模型发送候选条目 ID、标题与摘录。密钥只供 Python 使用，不要放入 web。SITE_URL 是 RSS 频道首页，未填时使用首篇原文链接。
+复制根目录 .env.example 为 .env，使用不加引号的 KEY=value。环境变量优先。设置 GEMINI_API_KEY 即可启用 Gemini，默认 gemini-flash-lite-latest，可用 GEMINI_MODEL 修改。也可留空 Gemini，设置 OPENAI_API_KEY、OPENAI_BASE_URL（含 /v1）、OPENAI_MODEL。只向配置的模型发送候选条目 ID、标题与摘录。密钥只供 Python 使用，不要放入 web。SITE_URL 是 RSS 频道首页，未填时使用首篇原文链接。
 
 按各源排名轮流取材，清理追踪参数，标题相似度超过 0.83 去重。模型对前 30 条候选评分，再为入选稿件撰写导语和双语摘要。通常最低 7 分，每类上限 3 条，每源上限 2 条，最多 10 条。无有效模型结果时使用排名、信息量与主题规则，若全部低于阈值则保留一条。首期已在 pipeline/briefs.json 按文章 ID 附上中英摘要。其他无密钥稿件仅提供双语主题提示与原文摘录，不做全文翻译。
 
