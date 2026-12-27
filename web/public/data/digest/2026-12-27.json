@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T10:46:22+08:00",
+  "mode": "ai",
+  "intro": "证监会等部门谋划出台更多增量政策加力发挥“国家队”稳市作用，同时上海网约车新规满一周引发近7000名司机扎堆赶考从业资格证。",
+  "items": [
+    {
+      "id": "bd28761d4a0171a6",
+      "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
+      "url": "https://www.cls.cn/detail/2573383",
+      "source": "财联社",
+      "category": "财经",
+      "hot_score": 1045644,
+      "published_at": "2026-12-25T23:00:00+00:00",
+      "summary_raw": "①证监会与央行、国资委等交流：谋划出台更多增量政策②商务部：美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱③央行：完善资本市场稳市机制，提供充足流动性保障④长鑫科技首次回购1352万股耗资约5亿元⑤*ST启环被终止上市。",
+      "score": 8,
+      "tags": [
+        "稳市政策",
+        "长鑫科技回购",
+        "资本市场"
+      ],
+      "zh": "证监会与多部门交流谋划出台更多增量政策加力发挥国家队稳市作用，长鑫科技首次回购1352万股耗资约5亿元。",
+      "en": "The CSRC and multiple departments plan to introduce more incremental policies to strengthen the stabilizing role of the 'national team', and ChangXin Memory Technologies repurchased 13.52 million shares for about 500 million yuan."
+    },
+    {
+      "id": "4bcc92762ba803b1",
+      "title": "上海近7000人赶考网约车证",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E8%BF%917000%E4%BA%BA%E8%B5%B6%E8%80%83%E7%BD%91%E7%BA%A6%E8%BD%A6%E8%AF%81",
+      "source": "百度热搜",
+      "category": "热搜",
+      "hot_score": 7809262,
+      "published_at": "",
+      "summary_raw": "上海网约车新规满一周，近7000名司机扎堆赶考从业资格证。此前，不少司机因不合规被清退封号，新规落地后可“一考两证”。但考出“人证”仅是第一步，由于“车证”暂停新增，合规车月租最低达7500元，司机面临较大压力。",
+      "score": 7,
+      "tags": [
+        "网约车新规",
+        "资格证考试",
+        "行业压力"
+      ],
+      "zh": "上海网约车新规满一周，近7000名司机扎堆赶考从业资格证，但因车证暂停新增司机仍面临较大月租压力。",
+      "en": "One week after Shanghai's new ride-hailing regulations, nearly 7,000 drivers rushed to take the qualification exam, but drivers still face high monthly rental pressures due to the suspension of new vehicle permits."
+    }
+  ]
+}
