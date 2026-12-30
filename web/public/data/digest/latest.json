@@ -1,148 +1,114 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T12:50:40+08:00",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T11:42:06+08:00",
   "mode": "ai",
-  "intro": "近日国际与国内动态频传，其中俄罗斯总统普京就俄巡航导弹进入芬兰领空被击落一事向芬兰总统致歉并承诺彻查；同时，卡塔尔天然气运输公司确认其液化天然气运输船“BU SAMRA”号在霍尔木兹海峡遭多个不明物体击中。各方局势持续引发全球关注。",
+  "intro": "国家主席习近平将于31日晚发表二〇二七年新年贺词；同时，美股、原油与黄金深夜全线走弱，京东方A下属墨西哥工厂亦发生火灾，预计直接财产损失不超6500万美元。",
   "items": [
     {
-      "id": "345bb4f2935f0099",
-      "title": "【早报】深夜，美股、原油、黄金全线下跌；特朗普：不认为有必要对古巴采取更多行动；2家A股公司提示退市风险",
-      "url": "https://www.cls.cn/detail/2575028",
-      "source": "财联社",
-      "category": "财经",
-      "hot_score": 408210,
-      "published_at": "2026-12-28T23:00:00+00:00",
-      "summary_raw": "①外交部发言人就美国对古巴发动打击答记者问②国务院关税税则委员会发布2027年关税调整方案③美股三大指数集体收跌④光模块涨价了？业内反馈⑤中公教育、ST华谊公告，股票收盘价低于1元，存在被终止上市风险。",
-      "score": 8,
+      "id": "afbc4ee84eeb52af",
+      "title": "国家主席习近平将发表二〇二七年新年贺词",
+      "url": "https://view.inews.qq.com/a/20261230A071XI00",
+      "source": "腾讯新闻",
+      "category": "新闻",
+      "hot_score": 1002445,
+      "published_at": "2026-12-30 10:00:06",
+      "summary_raw": "新华社北京12月30日电 国家主席习近平将于31日晚7时通过中央广播电视总台和互联网，发表二〇二七年新年贺词。中央广播电视总台所属中央电视台综合频道、新闻频道、中文国际频道、4K频道，中国国际电视台各外语频道，中央人民广播电台，中国国际广播电台，以及人民网、新华网、央视新闻客户端等中央主要新闻媒体所属网站、新...",
+      "score": 9,
       "tags": [
-        "市场行情",
-        "退市风险",
-        "关税调整"
+        "习近平",
+        "新年贺词",
+        "2027"
       ],
-      "zh": "美股、原油、黄金深夜全线下跌，2家A股公司提示退市风险，国务院发布2027年关税调整方案。",
-      "en": "U.S. stocks, crude oil, and gold fell simultaneously at night; two A-share companies warned of delisting risks; the State Council released the 2027 tariff adjustment plan."
+      "zh": "国家主席习近平将于31日晚7时通过总台和互联网发表二〇二七年新年贺词，中央主要新闻媒体所属网站及客户端将进行转播。",
+      "en": "Chinese President Xi Jinping will deliver the 2027 New Year address at 7 PM on the 31st."
     },
     {
-      "id": "0765b252da7d95dd",
-      "title": "卡塔尔天然气运输公司：确认公司液化天然气运输船“BU SAMRA”号于2026年12月28日（周一）过境霍尔木兹海峡时遭多个不明物体击中",
-      "url": "https://flash.jin10.com/detail/20261229125026682800",
+      "id": "553d29e1112776f9",
+      "title": "【早报】深夜全线走弱，美股、原油、黄金齐跌；2027年“国补”政策来了；事关央企稳市，国资委重磅发声",
+      "url": "https://www.cls.cn/detail/2576325",
+      "source": "财联社",
+      "category": "财经",
+      "hot_score": 362966,
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "summary_raw": "①事关央企稳市，国资委重磅发声②2027年“国补”政策来了③美股收跌，热门科技股普遍下跌④六部门：四类贷款贴息政策延至2027年底⑤京东方A：下属墨西哥工厂发生火灾，预计直接财产损失不超6500万美元。",
+      "score": 8,
+      "tags": [
+        "金融市场",
+        "国补政策",
+        "企业动态"
+      ],
+      "zh": "美股、原油与黄金深夜齐跌，2027年“国补”政策出台，国资委就央企稳市发声，六部门将四类贷款贴息延至2027年底，京东方A墨西哥工厂发生火灾。",
+      "en": "US stocks, crude oil, and gold fell simultaneously, the 2027 'national subsidy' policy arrived, and BOE's Mexico plant caught fire."
+    },
+    {
+      "id": "cd5250f2f89bb771",
+      "title": "2027年“两新”政策发布",
+      "url": "https://finance.eastmoney.com/a/202612293967125847.html",
+      "source": "东方财富",
+      "category": "财经",
+      "hot_score": null,
+      "published_at": "",
+      "summary_raw": "",
+      "score": 8,
+      "tags": [
+        "两新政策",
+        "2027"
+      ],
+      "zh": "2027年“两新”政策正式发布。",
+      "en": "The 2027 'two new' policies were released."
+    },
+    {
+      "id": "9fa934b1b9aac70f",
+      "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
+      "url": "https://flash.jin10.com/detail/20261230114010195800",
       "source": "金十数据",
       "category": "财经",
       "hot_score": null,
-      "published_at": "2026-12-29 12:50:26",
-      "summary_raw": "卡塔尔天然气运输公司：确认公司液化天然气运输船“BU SAMRA”号于2026年12月28日（周一）过境霍尔木兹海峡时遭多个不明物体击中。",
+      "published_at": "2026-12-30 11:40:10",
+      "summary_raw": "【政策延长优化 六大行明确个人消费贷财政贴息细则】金十数据12月30日讯，工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。六大行表示，为最大程度便利客户，此前已签署过相关贴息服务协议的客户，适用最新贴息政策，无需重新签订协议。同时，办理个人消费贷款和信用卡分期贴息不额外收取服务费用。建设银行介绍，贴息比例为年化1个百分点，且最高不超过贷款合同利率的50%。此外，中国银行说明，贴息范围包括个人消费贷款及信用卡分期，其中信用卡分期含专项分期、账单分期、商户分期、现金分期等各类分期产品。借款人可享受的个人消费贷款和信用卡分期业务累计贴息上限为每年5000元，2027年1月1日起将统一更新已申请贴息客户额度至5000元。",
       "score": 8,
       "tags": [
-        "天然气运输",
-        "霍尔木兹海峡",
-        "突发事件"
+        "六大行",
+        "消费贷贴息",
+        "金融政策"
       ],
-      "zh": "卡塔尔天然气运输公司确认，其液化天然气运输船“BU SAMRA”号于2026年12月28日过境霍尔木兹海峡时遭多个不明物体击中。",
-      "en": "Qatar Gas Transport Company confirmed that its LNG carrier 'BU SAMRA' was struck by multiple unidentified objects while transiting the Strait of Hormuz on Monday, December 28, 2026."
+      "zh": "六大行明确个人消费贷及信用卡分期财政贴息政策延长至2027年底，建行贴息比例为年化1个百分点，个人累计贴息上限每年5000元。",
+      "en": "Six major banks clarified the extension of financial discount policies for personal consumer loans through the end of 2027."
     },
     {
-      "id": "c7a9cb80ad4d33ac",
-      "title": "特朗普威胁古巴“并未结束”",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28385480&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E5%A8%81%E8%83%81%E5%8F%A4%E5%B7%B4%E2%80%9C%E5%B9%B6%E6%9C%AA%E7%BB%93%E6%9D%9F%E2%80%9D",
-      "source": "百度贴吧",
-      "category": "社区",
-      "hot_score": 2864790,
-      "published_at": "2026-12-29T02:34:40+00:00",
-      "summary_raw": "美军袭击古巴，特朗普称对古巴军事行动的目标已达成，但威胁“并不是结束”。",
-      "score": 8,
-      "tags": [
-        "美古关系",
-        "军事行动"
-      ],
-      "zh": "美军袭击古巴后，特朗普称对古巴军事行动的目标已达成，但威胁“并不是结束”。",
-      "en": "Following the US military attack on Cuba, Trump stated that the objectives of the military operation against Cuba have been achieved, but threatened that 'it is not over.'"
-    },
-    {
-      "id": "d5e6f71c449300d9",
-      "title": "普京向芬兰总统致歉",
-      "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%90%91%E8%8A%AC%E5%85%B0%E6%80%BB%E7%BB%9F%E8%87%B4%E6%AD%89",
-      "source": "百度热搜",
-      "category": "热搜",
-      "hot_score": 7809534,
-      "published_at": "",
-      "summary_raw": "当地时间12月28日，俄罗斯总统普京与芬兰总统斯图布通电话，就12月23日俄巡航导弹进入芬兰领空被芬兰空军击落致歉，称因技术故障偏离航线、并非有意，承诺彻查并防止再发。",
-      "score": 7,
-      "tags": [
-        "普京",
-        "芬兰",
-        "军事外交"
-      ],
-      "zh": "俄罗斯总统普京与芬兰总统斯图布通电话，就12月23日俄巡航导弹进入芬兰领空被击落致歉，称系技术故障并承诺彻查。",
-      "en": "Russian President Putin had a phone call with Finnish President Stubb, apologizing for a Russian cruise missile entering Finnish airspace and being shot down on December 23, citing a technical malfunction and promising a thorough investigation."
-    },
-    {
-      "id": "52fd0ddfce7d7f37",
-      "title": "实时更新丨王毅：反对美国任意对古巴使用武力",
-      "url": "https://news.ifeng.com/loc/timeline/event/8zE00zrtypy",
-      "source": "凤凰新闻",
-      "category": "新闻",
-      "hot_score": null,
-      "published_at": "2026-12-29 10:37:47",
-      "summary_raw": "",
-      "score": 7,
-      "tags": [
-        "王毅",
-        "外交表态"
-      ],
-      "zh": "王毅表示反对美国任意对古巴使用武力。",
-      "en": "Wang Yi stated opposition to the US arbitrarily using force against Cuba."
-    },
-    {
-      "id": "63d16bf55c87a065",
-      "title": "方源资本收购精品咖啡品牌「M Stand」，估值约25亿元｜独家",
-      "url": "https://36kr.com/p/4132645008107012?f=rss",
-      "source": "36氪",
-      "category": "商业",
-      "hot_score": null,
-      "published_at": "2026-12-29 10:10:02  +0800",
-      "summary_raw": "作者｜任彩茹 钟艺璇 编辑｜乔芊 36氪从多个独立信源处获悉，精品咖啡品牌「M Stand」被方源资本收购，估值约25亿元，易凯资本担任独家财务顾问。收购后，方源资本将会持有M Stand 60%的股权。据36氪了解，2026年，M Stand的营收约20亿元，净利润接近2亿元。以此计算，这笔交易的市盈率近15倍。 这是继博裕资本收购星巴克中国控股权、大钲资本收购蓝瓶咖啡之后，又一家颇具规模的咖啡品牌被收购的案例。 一位接近交易的人士告诉36氪，这笔交易吸引了多家私募股权投资机构参与竞购。据36氪了解，M Stand一度收到多份投资意向书（TS），大钲也曾考虑，方源资本、中信资本和IDG进入最后竞争，最终由方源资本达成收购。 方源资本成立于2007年，总部位于中国香港，消费是其重点投资领域之一。过去，方源资本曾参与安踏对亚玛芬体育的收购。2021年底，方源资本接手殷拓持有的餐饮集团CFB股权。彼时，CFB旗下已有超过1100家门店，是全球最大的DQ冰淇淋加盟商，也是美国以外最大的棒约翰比",
-      "score": 7,
-      "tags": [
-        "M Stand",
-        "方源资本",
-        "品牌收购"
-      ],
-      "zh": "精品咖啡品牌「M Stand」被方源资本收购，估值约25亿元，方源资本将持有60%股权。",
-      "en": "Boutique coffee brand 'M Stand' was acquired by FountainVest Partners at a valuation of about 2.5 billion yuan, with FountainVest holding a 60% stake."
-    },
-    {
-      "id": "b0295c2f73966dd8",
-      "title": "步履所至 牵挂绵长",
-      "url": "https://view.inews.qq.com/a/20261228A0HAAC00",
-      "source": "腾讯新闻",
-      "category": "新闻",
-      "hot_score": 593295,
-      "published_at": "2026-12-28 21:08:47",
-      "summary_raw": "开局之年，步履不停。从千年古都到未来之城，从塞北草原到南海之滨，习近平总书记看产业、谋创新，到田间、问农事，进社区、察民情，在繁忙日程中擘画高质量发展“大棋局”，引领中国式现代化谱写新篇章。岁末之际，让我们跟随习近平总书记的国内考察足迹，回望2026年中国发展的坚实步履与壮美答卷，共祝2027年万事可期！策划：钱彤 石锋监制：吴丹统筹：黄庆华 朱基钗记者：黄玥 张研制作：陈舒 胡碧霞新华社新媒体中心 国内部联合制作新华社第一工作室出品",
-      "score": 7,
-      "tags": [
-        "国内考察",
-        "高质量发展"
-      ],
-      "zh": "新华社回顾习近平总书记2026年的国内考察足迹，展现高质量发展与中国式现代化壮美答卷。",
-      "en": "Xinhua News Agency reviewed General Secretary Xi Jinping's domestic inspection footprint in 2026, showcasing high-quality development and the magnificent answer to Chinese modernization."
-    },
-    {
-      "id": "cdb3c52b4a3a547a",
-      "title": "外交部发言人就美国对古巴发动打击答记者问",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34803616",
+      "id": "29d848765ea90dd8",
+      "title": "国务院国资委就健全中央企业常态化稳市机制答问",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34810247",
       "source": "澎湃新闻",
       "category": "新闻",
-      "hot_score": 1137,
-      "published_at": "2026-12-28T11:03:49.120000+00:00",
+      "hot_score": 516,
+      "published_at": "2026-12-29T10:30:54.569000+00:00",
       "summary_raw": "",
       "score": 7,
       "tags": [
-        "外交部",
-        "古巴局势"
+        "国资委",
+        "央企稳市"
       ],
-      "zh": "外交部发言人就美国对古巴发动打击答记者问。",
-      "en": "A Foreign Ministry spokesperson answered questions regarding the US launching strikes against Cuba."
+      "zh": "国务院国资委就健全中央企业常态化稳市机制进行答问。",
+      "en": "The State-owned Assets Supervision and Administration Commission answered questions on the regular market stabilization mechanism for central enterprises."
+    },
+    {
+      "id": "86f0d9a90acb306d",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "2026-12-29T18:24:45-05:00",
+      "summary_raw": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+      "score": 7,
+      "tags": [
+        "古巴",
+        "能源运输",
+        "美国外交"
+      ],
+      "zh": "特朗普政府对古巴军事设施的打击使主要油气运输路线的安全性受到威胁，由于美国是全球最大LNG出口国，相关航运引发关注。",
+      "en": "The Trump administration's strikes on Cuba put key energy shipping routes at risk."
     }
   ]
 }

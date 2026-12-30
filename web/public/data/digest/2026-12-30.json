@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T11:42:06+08:00",
+  "mode": "ai",
+  "intro": "国家主席习近平将于31日晚发表二〇二七年新年贺词；同时，美股、原油与黄金深夜全线走弱，京东方A下属墨西哥工厂亦发生火灾，预计直接财产损失不超6500万美元。",
+  "items": [
+    {
+      "id": "afbc4ee84eeb52af",
+      "title": "国家主席习近平将发表二〇二七年新年贺词",
+      "url": "https://view.inews.qq.com/a/20261230A071XI00",
+      "source": "腾讯新闻",
+      "category": "新闻",
+      "hot_score": 1002445,
+      "published_at": "2026-12-30 10:00:06",
+      "summary_raw": "新华社北京12月30日电 国家主席习近平将于31日晚7时通过中央广播电视总台和互联网，发表二〇二七年新年贺词。中央广播电视总台所属中央电视台综合频道、新闻频道、中文国际频道、4K频道，中国国际电视台各外语频道，中央人民广播电台，中国国际广播电台，以及人民网、新华网、央视新闻客户端等中央主要新闻媒体所属网站、新...",
+      "score": 9,
+      "tags": [
+        "习近平",
+        "新年贺词",
+        "2027"
+      ],
+      "zh": "国家主席习近平将于31日晚7时通过总台和互联网发表二〇二七年新年贺词，中央主要新闻媒体所属网站及客户端将进行转播。",
+      "en": "Chinese President Xi Jinping will deliver the 2027 New Year address at 7 PM on the 31st."
+    },
+    {
+      "id": "553d29e1112776f9",
+      "title": "【早报】深夜全线走弱，美股、原油、黄金齐跌；2027年“国补”政策来了；事关央企稳市，国资委重磅发声",
+      "url": "https://www.cls.cn/detail/2576325",
+      "source": "财联社",
+      "category": "财经",
+      "hot_score": 362966,
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "summary_raw": "①事关央企稳市，国资委重磅发声②2027年“国补”政策来了③美股收跌，热门科技股普遍下跌④六部门：四类贷款贴息政策延至2027年底⑤京东方A：下属墨西哥工厂发生火灾，预计直接财产损失不超6500万美元。",
+      "score": 8,
+      "tags": [
+        "金融市场",
+        "国补政策",
+        "企业动态"
+      ],
+      "zh": "美股、原油与黄金深夜齐跌，2027年“国补”政策出台，国资委就央企稳市发声，六部门将四类贷款贴息延至2027年底，京东方A墨西哥工厂发生火灾。",
+      "en": "US stocks, crude oil, and gold fell simultaneously, the 2027 'national subsidy' policy arrived, and BOE's Mexico plant caught fire."
+    },
+    {
+      "id": "cd5250f2f89bb771",
+      "title": "2027年“两新”政策发布",
+      "url": "https://finance.eastmoney.com/a/202612293967125847.html",
+      "source": "东方财富",
+      "category": "财经",
+      "hot_score": null,
+      "published_at": "",
+      "summary_raw": "",
+      "score": 8,
+      "tags": [
+        "两新政策",
+        "2027"
+      ],
+      "zh": "2027年“两新”政策正式发布。",
+      "en": "The 2027 'two new' policies were released."
+    },
+    {
+      "id": "9fa934b1b9aac70f",
+      "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
+      "url": "https://flash.jin10.com/detail/20261230114010195800",
+      "source": "金十数据",
+      "category": "财经",
+      "hot_score": null,
+      "published_at": "2026-12-30 11:40:10",
+      "summary_raw": "【政策延长优化 六大行明确个人消费贷财政贴息细则】金十数据12月30日讯，工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。六大行表示，为最大程度便利客户，此前已签署过相关贴息服务协议的客户，适用最新贴息政策，无需重新签订协议。同时，办理个人消费贷款和信用卡分期贴息不额外收取服务费用。建设银行介绍，贴息比例为年化1个百分点，且最高不超过贷款合同利率的50%。此外，中国银行说明，贴息范围包括个人消费贷款及信用卡分期，其中信用卡分期含专项分期、账单分期、商户分期、现金分期等各类分期产品。借款人可享受的个人消费贷款和信用卡分期业务累计贴息上限为每年5000元，2027年1月1日起将统一更新已申请贴息客户额度至5000元。",
+      "score": 8,
+      "tags": [
+        "六大行",
+        "消费贷贴息",
+        "金融政策"
+      ],
+      "zh": "六大行明确个人消费贷及信用卡分期财政贴息政策延长至2027年底，建行贴息比例为年化1个百分点，个人累计贴息上限每年5000元。",
+      "en": "Six major banks clarified the extension of financial discount policies for personal consumer loans through the end of 2027."
+    },
+    {
+      "id": "29d848765ea90dd8",
+      "title": "国务院国资委就健全中央企业常态化稳市机制答问",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34810247",
+      "source": "澎湃新闻",
+      "category": "新闻",
+      "hot_score": 516,
+      "published_at": "2026-12-29T10:30:54.569000+00:00",
+      "summary_raw": "",
+      "score": 7,
+      "tags": [
+        "国资委",
+        "央企稳市"
+      ],
+      "zh": "国务院国资委就健全中央企业常态化稳市机制进行答问。",
+      "en": "The State-owned Assets Supervision and Administration Commission answered questions on the regular market stabilization mechanism for central enterprises."
+    },
+    {
+      "id": "86f0d9a90acb306d",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "2026-12-29T18:24:45-05:00",
+      "summary_raw": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+      "score": 7,
+      "tags": [
+        "古巴",
+        "能源运输",
+        "美国外交"
+      ],
+      "zh": "特朗普政府对古巴军事设施的打击使主要油气运输路线的安全性受到威胁，由于美国是全球最大LNG出口国，相关航运引发关注。",
+      "en": "The Trump administration's strikes on Cuba put key energy shipping routes at risk."
+    }
+  ]
+}
