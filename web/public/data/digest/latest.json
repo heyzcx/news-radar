@@ -1,114 +1,97 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T11:42:06+08:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T11:49:15+08:00",
   "mode": "ai",
-  "intro": "国家主席习近平将于31日晚发表二〇二七年新年贺词；同时，美股、原油与黄金深夜全线走弱，京东方A下属墨西哥工厂亦发生火灾，预计直接财产损失不超6500万美元。",
+  "intro": "近期市场与产业动态频现，其中美国白宫宣布自2027年起对进口精炼铜征收15%关税，美团无人机发布2026年度报告显示累计完成约130万单商业订单。此外，多项宏观经济与企业公告也备受关注。",
   "items": [
     {
-      "id": "afbc4ee84eeb52af",
-      "title": "国家主席习近平将发表二〇二七年新年贺词",
-      "url": "https://view.inews.qq.com/a/20261230A071XI00",
-      "source": "腾讯新闻",
-      "category": "新闻",
-      "hot_score": 1002445,
-      "published_at": "2026-12-30 10:00:06",
-      "summary_raw": "新华社北京12月30日电 国家主席习近平将于31日晚7时通过中央广播电视总台和互联网，发表二〇二七年新年贺词。中央广播电视总台所属中央电视台综合频道、新闻频道、中文国际频道、4K频道，中国国际电视台各外语频道，中央人民广播电台，中国国际广播电台，以及人民网、新华网、央视新闻客户端等中央主要新闻媒体所属网站、新...",
-      "score": 9,
-      "tags": [
-        "习近平",
-        "新年贺词",
-        "2027"
-      ],
-      "zh": "国家主席习近平将于31日晚7时通过总台和互联网发表二〇二七年新年贺词，中央主要新闻媒体所属网站及客户端将进行转播。",
-      "en": "Chinese President Xi Jinping will deliver the 2027 New Year address at 7 PM on the 31st."
-    },
-    {
-      "id": "553d29e1112776f9",
-      "title": "【早报】深夜全线走弱，美股、原油、黄金齐跌；2027年“国补”政策来了；事关央企稳市，国资委重磅发声",
-      "url": "https://www.cls.cn/detail/2576325",
+      "id": "e1c39c8711bf3c37",
+      "title": "【早报】连跌3天，美股、原油、黄金全线下行；美联储会议纪要：所有与会者均支持加息；“国家队”发声：坚定看好中国资本市场",
+      "url": "https://www.cls.cn/detail/2577841",
       "source": "财联社",
       "category": "财经",
-      "hot_score": 362966,
-      "published_at": "2026-12-29T23:00:00+00:00",
-      "summary_raw": "①事关央企稳市，国资委重磅发声②2027年“国补”政策来了③美股收跌，热门科技股普遍下跌④六部门：四类贷款贴息政策延至2027年底⑤京东方A：下属墨西哥工厂发生火灾，预计直接财产损失不超6500万美元。",
+      "hot_score": 265932,
+      "published_at": "2026-12-30T23:00:00+00:00",
+      "summary_raw": "①中国国新、中国诚通：坚定看好中国资本市场②市场监管总局发布外卖平台补贴行为规范十条③美股收跌，欧洲股市连涨九日④国家中小企业发展基金二期成立，规模超过400亿元⑤农业银行、工商银行、中国人保公告：财政部持股比例上升。",
       "score": 8,
       "tags": [
-        "金融市场",
-        "国补政策",
-        "企业动态"
+        "美股",
+        "美联储",
+        "资本市场"
       ],
-      "zh": "美股、原油与黄金深夜齐跌，2027年“国补”政策出台，国资委就央企稳市发声，六部门将四类贷款贴息延至2027年底，京东方A墨西哥工厂发生火灾。",
-      "en": "US stocks, crude oil, and gold fell simultaneously, the 2027 'national subsidy' policy arrived, and BOE's Mexico plant caught fire."
+      "zh": "美股、原油、黄金全线下行，美联储会议纪要显示所有与会者均支持加息，同时中国国新与中国诚通发声坚定看好中国资本市场，财政部对多家大型金融机构持股比例上升。",
+      "en": "US stocks, crude oil, and gold fell across the board. Fed minutes showed all participants supported rate hikes, while China Guoxin and China Chengtong expressed firm optimism in China's capital market."
     },
     {
-      "id": "cd5250f2f89bb771",
-      "title": "2027年“两新”政策发布",
-      "url": "https://finance.eastmoney.com/a/202612293967125847.html",
-      "source": "东方财富",
+      "id": "8b1140d547d99cf4",
+      "title": "美国明年起将对进口精炼铜征收15%关税，2028年税率升至30%",
+      "url": "https://www.jiemian.com/article/15509601.html",
+      "source": "界面新闻",
       "category": "财经",
       "hot_score": null,
-      "published_at": "",
-      "summary_raw": "",
+      "published_at": "2026-12-31T03:39:47+00:00",
+      "summary_raw": "美国白宫当地时间12月30日宣布，特朗普政府将从2027年1月1日起对进口精炼铜征收15%的关税，该税率定于2028年1月1日上调至30%。声明称，美国商务部将在未来几周提议进一步扩大铜衍生产品的关税覆盖范围。",
       "score": 8,
       "tags": [
-        "两新政策",
-        "2027"
+        "关税",
+        "精炼铜",
+        "美国经济"
       ],
-      "zh": "2027年“两新”政策正式发布。",
-      "en": "The 2027 'two new' policies were released."
+      "zh": "美国白宫宣布，特朗普政府将从2027年1月1日起对进口精炼铜征收15%的关税，该税率定于2028年1月1日上调至30%，商务部还将提议扩大铜衍生产品关税覆盖范围。",
+      "en": "The White House announced that the Trump administration will impose a 15% tariff on imported refined copper starting January 1, 2027, rising to 30% on January 1, 2028."
     },
     {
-      "id": "9fa934b1b9aac70f",
-      "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
-      "url": "https://flash.jin10.com/detail/20261230114010195800",
+      "id": "7d071aeaef5d7e3c",
+      "title": "美团无人机2026年累计完成约130万单商业订单",
+      "url": "https://flash.jin10.com/detail/20261231114033316800",
       "source": "金十数据",
       "category": "财经",
       "hot_score": null,
-      "published_at": "2026-12-30 11:40:10",
-      "summary_raw": "【政策延长优化 六大行明确个人消费贷财政贴息细则】金十数据12月30日讯，工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。六大行表示，为最大程度便利客户，此前已签署过相关贴息服务协议的客户，适用最新贴息政策，无需重新签订协议。同时，办理个人消费贷款和信用卡分期贴息不额外收取服务费用。建设银行介绍，贴息比例为年化1个百分点，且最高不超过贷款合同利率的50%。此外，中国银行说明，贴息范围包括个人消费贷款及信用卡分期，其中信用卡分期含专项分期、账单分期、商户分期、现金分期等各类分期产品。借款人可享受的个人消费贷款和信用卡分期业务累计贴息上限为每年5000元，2027年1月1日起将统一更新已申请贴息客户额度至5000元。",
-      "score": 8,
+      "published_at": "2026-12-31 11:40:33",
+      "summary_raw": "【美团无人机2026年累计完成约130万单商业订单】金十数据12月31日讯，美团无人机今日发布2026年度报告，数据披露，美团无人机2026年累计用户50万，累计完成约130万单商业订单，携手2100家品牌商家送出超30万种物品，完成超250万架次飞行。据最新披露，美团无人机已覆盖中国、哈萨克斯坦、阿联酋三个国家，落地深圳、上海、香港、迪拜等城市。",
+      "score": 7,
       "tags": [
-        "六大行",
-        "消费贷贴息",
-        "金融政策"
+        "美团无人机",
+        "商业订单",
+        "低空经济"
       ],
-      "zh": "六大行明确个人消费贷及信用卡分期财政贴息政策延长至2027年底，建行贴息比例为年化1个百分点，个人累计贴息上限每年5000元。",
-      "en": "Six major banks clarified the extension of financial discount policies for personal consumer loans through the end of 2027."
+      "zh": "美团无人机发布2026年度报告，数据显示其累计用户达50万，累计完成约130万单商业订单，业务已覆盖中国、哈萨克斯坦、阿联酋三个国家。",
+      "en": "Meituan Drone released its 2026 annual report, revealing approximately 1.3 million commercial orders completed and business expanding to China, Kazakhstan, and the UAE."
     },
     {
-      "id": "29d848765ea90dd8",
-      "title": "国务院国资委就健全中央企业常态化稳市机制答问",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34810247",
+      "id": "4463d1245f46c3bb",
+      "title": "200元/盒的国产流感新药，比想象中降价更快",
+      "url": "https://36kr.com/p/4134576327943681?f=rss",
+      "source": "36氪",
+      "category": "商业",
+      "hot_score": null,
+      "published_at": "2026-12-31 11:43:32  +0800",
+      "summary_raw": "文丨 刘凌果 胡香赟 编辑丨 海若镜 国产流感新药，集体降价了。 这个流感季，不少流感患者和提前备药的用户都注意到，济川药业的玛硒洛沙韦片（“济可舒”）、众生药业的昂拉地韦片（“安睿威”）、青峰医药的玛舒拉沙韦片（“伊速达”）3款去年才上市的国产流感特效药，迎来价格“大跳水”。原本300元以上的初始定价，如今在电商上最低130元就能到手。 而它们对标的罗氏进口“流感神药”玛巴洛沙韦（下称“速福达”），即便进医保后，往年也要卖到200多元一片，还曾频频断货，今年在部分电商渠道的售价也已降至160多元。 这批新型流感特效药，多数以全病程只吃一次，且起效速度快为最大卖点，不需要连续服用一周、缓慢康复。对于饱受高烧折磨的患者而言，这颇具吸引力。 定价策略上，创新药以高价上市，再通过医保目录谈判准入，伴随市场扩容主动降价，本是合理操作，奥司他韦也经历过类似路径。但新品仅上市一年就打起“价格战”，即便部分从业者也感到惊讶，“我本以为会在3、5年后”。 不过，降价尚未给国产流感特效药的销售额带来大幅增",
+      "score": 7,
+      "tags": [
+        "流感特效药",
+        "降价",
+        "医药市场"
+      ],
+      "zh": "多款去年上市的国产流感特效药迎来价格大跳水，电商最低130元即可到手，进口流感药物速福达在部分电商渠道售价也降至160多元。",
+      "en": "Several domestic influenza antiviral drugs launched last year have seen steep price drops, with e-commerce prices falling as low as 130 yuan, while imported drugs like Xofluza also dropped."
+    },
+    {
+      "id": "fc724d4645cbf95e",
+      "title": "大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34815844",
       "source": "澎湃新闻",
       "category": "新闻",
-      "hot_score": 516,
-      "published_at": "2026-12-29T10:30:54.569000+00:00",
+      "hot_score": 761,
+      "published_at": "2026-12-30T09:10:16.886000+00:00",
       "summary_raw": "",
       "score": 7,
       "tags": [
-        "国资委",
-        "央企稳市"
+        "案件通报",
+        "立案审查"
       ],
-      "zh": "国务院国资委就健全中央企业常态化稳市机制进行答问。",
-      "en": "The State-owned Assets Supervision and Administration Commission answered questions on the regular market stabilization mechanism for central enterprises."
-    },
-    {
-      "id": "86f0d9a90acb306d",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "source": "The Verge",
-      "category": "科技",
-      "hot_score": null,
-      "published_at": "2026-12-29T18:24:45-05:00",
-      "summary_raw": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
-      "score": 7,
-      "tags": [
-        "古巴",
-        "能源运输",
-        "美国外交"
-      ],
-      "zh": "特朗普政府对古巴军事设施的打击使主要油气运输路线的安全性受到威胁，由于美国是全球最大LNG出口国，相关航运引发关注。",
-      "en": "The Trump administration's strikes on Cuba put key energy shipping routes at risk."
+      "zh": "大理通报女孩在精神病专科医院住院期间被猥亵案，嫌疑人已被提起公诉，涉事院长及民警等被立案审查。",
+      "en": "Dali authorities reported on a case where a girl was molested while hospitalized in a psychiatric hospital; the suspect was prosecuted and relevant officials were investigated."
     }
   ]
 }
