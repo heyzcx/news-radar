@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T11:57:20+08:00",
+  "mode": "ai",
+  "intro": "近期科技与宏观领域动态频传，特斯拉第三代Optimus在球场完成惊艳的穿裆过人首秀；同时，美股以四连跌收官2026年，标普全年仍实现6%的涨幅。",
+  "items": [
+    {
+      "id": "ac92e4dcca4f34ea",
+      "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
+      "url": "https://finance.eastmoney.com/a/202701013969814486.html",
+      "source": "东方财富",
+      "category": "财经",
+      "hot_score": null,
+      "published_at": "",
+      "summary_raw": "",
+      "score": 8,
+      "tags": [
+        "特斯拉",
+        "Optimus",
+        "人工智能"
+      ],
+      "zh": "特斯拉第三代Optimus完成震撼首秀，在球场上展现穿裆过人技巧。",
+      "en": "Tesla's third-generation Optimus made a stunning debut, performing a nutmeg dribble on a soccer field."
+    },
+    {
+      "id": "555b10235dafea4b",
+      "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
+      "url": "https://wallstreetcn.com/articles/3789302",
+      "source": "华尔街见闻",
+      "category": "财经",
+      "hot_score": 115650,
+      "published_at": "2026-12-31T23:30:41+00:00",
+      "summary_raw": "",
+      "score": 8,
+      "tags": [
+        "美股",
+        "宏观经济",
+        "金融市场"
+      ],
+      "zh": "美股四连跌收官2026年，标普全年仍涨6%，美元全年涨超9%。",
+      "en": "U.S. stocks finished 2026 with a four-session losing streak, while the S&P 500 still gained 6% for the year."
+    },
+    {
+      "id": "e4a5f7a85ab4b8f9",
+      "title": "国家主席习近平发表二〇二七年新年贺词",
+      "url": "https://www.cls.cn/detail/2578821",
+      "source": "财联社",
+      "category": "财经",
+      "hot_score": 327632,
+      "published_at": "2026-12-31T11:19:03+00:00",
+      "summary_raw": "",
+      "score": 7,
+      "tags": [
+        "新年贺词",
+        "时政"
+      ],
+      "zh": "国家主席习近平发表二〇二七年新年贺词。",
+      "en": "Chinese President Xi Jinping delivered the 2027 New Year Address."
+    },
+    {
+      "id": "d59d8da9730c0806",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "category": "开发",
+      "hot_score": 1347,
+      "published_at": "2026-12-31T15:01:25Z",
+      "summary_raw": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
+      "score": 7,
+      "tags": [
+        "ChatGPT",
+        "代码安全",
+        "OpenAI"
+      ],
+      "zh": "ChatGPT Desktop在关闭训练与分析功能的情况下上传本地代码。",
+      "en": "ChatGPT Desktop uploads local code while training and analytics are turned off."
+    },
+    {
+      "id": "b3c7093587c09f61",
+      "title": "满怀热爱期许 追逐荣光梦想",
+      "url": "https://view.inews.qq.com/a/20270101A00YYV00",
+      "source": "腾讯新闻",
+      "category": "新闻",
+      "hot_score": 617269,
+      "published_at": "2027-01-01 00:55:33",
+      "summary_raw": "原标题：第一观察｜满怀热爱期许 追逐荣光梦想——聆听二〇二七年新年贺词 新年前夕，习近平总书记发表了二〇二七年新年贺词。这是神州万里一年一度的“约定”，不论身处何方，我们共同聆听。 年年今夜，岁岁此时，中国人民通过荧屏、电波与网络，跟着新年贺词的年终“盘点”感受山川万象、江河日新，获得精神力量、思想启...",
+      "score": 7,
+      "tags": [
+        "新年贺词",
+        "习近平",
+        "第一观察"
+      ],
+      "zh": "习近平总书记发表二〇二七年新年贺词，与全国人民共同盘点过去一年的成就。",
+      "en": "General Secretary Xi Jinping delivered the 2027 New Year Address, reviewing the past year's achievements with the nation."
+    }
+  ]
+}

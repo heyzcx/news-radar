@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T11:49:15+08:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T11:57:20+08:00",
   "mode": "ai",
-  "intro": "近期市场与产业动态频现，其中美国白宫宣布自2027年起对进口精炼铜征收15%关税，美团无人机发布2026年度报告显示累计完成约130万单商业订单。此外，多项宏观经济与企业公告也备受关注。",
+  "intro": "近期科技与宏观领域动态频传，特斯拉第三代Optimus在球场完成惊艳的穿裆过人首秀；同时，美股以四连跌收官2026年，标普全年仍实现6%的涨幅。",
   "items": [
     {
-      "id": "e1c39c8711bf3c37",
-      "title": "【早报】连跌3天，美股、原油、黄金全线下行；美联储会议纪要：所有与会者均支持加息；“国家队”发声：坚定看好中国资本市场",
-      "url": "https://www.cls.cn/detail/2577841",
-      "source": "财联社",
+      "id": "ac92e4dcca4f34ea",
+      "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
+      "url": "https://finance.eastmoney.com/a/202701013969814486.html",
+      "source": "东方财富",
       "category": "财经",
-      "hot_score": 265932,
-      "published_at": "2026-12-30T23:00:00+00:00",
-      "summary_raw": "①中国国新、中国诚通：坚定看好中国资本市场②市场监管总局发布外卖平台补贴行为规范十条③美股收跌，欧洲股市连涨九日④国家中小企业发展基金二期成立，规模超过400亿元⑤农业银行、工商银行、中国人保公告：财政部持股比例上升。",
+      "hot_score": null,
+      "published_at": "",
+      "summary_raw": "",
+      "score": 8,
+      "tags": [
+        "特斯拉",
+        "Optimus",
+        "人工智能"
+      ],
+      "zh": "特斯拉第三代Optimus完成震撼首秀，在球场上展现穿裆过人技巧。",
+      "en": "Tesla's third-generation Optimus made a stunning debut, performing a nutmeg dribble on a soccer field."
+    },
+    {
+      "id": "555b10235dafea4b",
+      "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
+      "url": "https://wallstreetcn.com/articles/3789302",
+      "source": "华尔街见闻",
+      "category": "财经",
+      "hot_score": 115650,
+      "published_at": "2026-12-31T23:30:41+00:00",
+      "summary_raw": "",
       "score": 8,
       "tags": [
         "美股",
-        "美联储",
-        "资本市场"
+        "宏观经济",
+        "金融市场"
       ],
-      "zh": "美股、原油、黄金全线下行，美联储会议纪要显示所有与会者均支持加息，同时中国国新与中国诚通发声坚定看好中国资本市场，财政部对多家大型金融机构持股比例上升。",
-      "en": "US stocks, crude oil, and gold fell across the board. Fed minutes showed all participants supported rate hikes, while China Guoxin and China Chengtong expressed firm optimism in China's capital market."
+      "zh": "美股四连跌收官2026年，标普全年仍涨6%，美元全年涨超9%。",
+      "en": "U.S. stocks finished 2026 with a four-session losing streak, while the S&P 500 still gained 6% for the year."
     },
     {
-      "id": "8b1140d547d99cf4",
-      "title": "美国明年起将对进口精炼铜征收15%关税，2028年税率升至30%",
-      "url": "https://www.jiemian.com/article/15509601.html",
-      "source": "界面新闻",
+      "id": "e4a5f7a85ab4b8f9",
+      "title": "国家主席习近平发表二〇二七年新年贺词",
+      "url": "https://www.cls.cn/detail/2578821",
+      "source": "财联社",
       "category": "财经",
-      "hot_score": null,
-      "published_at": "2026-12-31T03:39:47+00:00",
-      "summary_raw": "美国白宫当地时间12月30日宣布，特朗普政府将从2027年1月1日起对进口精炼铜征收15%的关税，该税率定于2028年1月1日上调至30%。声明称，美国商务部将在未来几周提议进一步扩大铜衍生产品的关税覆盖范围。",
-      "score": 8,
-      "tags": [
-        "关税",
-        "精炼铜",
-        "美国经济"
-      ],
-      "zh": "美国白宫宣布，特朗普政府将从2027年1月1日起对进口精炼铜征收15%的关税，该税率定于2028年1月1日上调至30%，商务部还将提议扩大铜衍生产品关税覆盖范围。",
-      "en": "The White House announced that the Trump administration will impose a 15% tariff on imported refined copper starting January 1, 2027, rising to 30% on January 1, 2028."
-    },
-    {
-      "id": "7d071aeaef5d7e3c",
-      "title": "美团无人机2026年累计完成约130万单商业订单",
-      "url": "https://flash.jin10.com/detail/20261231114033316800",
-      "source": "金十数据",
-      "category": "财经",
-      "hot_score": null,
-      "published_at": "2026-12-31 11:40:33",
-      "summary_raw": "【美团无人机2026年累计完成约130万单商业订单】金十数据12月31日讯，美团无人机今日发布2026年度报告，数据披露，美团无人机2026年累计用户50万，累计完成约130万单商业订单，携手2100家品牌商家送出超30万种物品，完成超250万架次飞行。据最新披露，美团无人机已覆盖中国、哈萨克斯坦、阿联酋三个国家，落地深圳、上海、香港、迪拜等城市。",
-      "score": 7,
-      "tags": [
-        "美团无人机",
-        "商业订单",
-        "低空经济"
-      ],
-      "zh": "美团无人机发布2026年度报告，数据显示其累计用户达50万，累计完成约130万单商业订单，业务已覆盖中国、哈萨克斯坦、阿联酋三个国家。",
-      "en": "Meituan Drone released its 2026 annual report, revealing approximately 1.3 million commercial orders completed and business expanding to China, Kazakhstan, and the UAE."
-    },
-    {
-      "id": "4463d1245f46c3bb",
-      "title": "200元/盒的国产流感新药，比想象中降价更快",
-      "url": "https://36kr.com/p/4134576327943681?f=rss",
-      "source": "36氪",
-      "category": "商业",
-      "hot_score": null,
-      "published_at": "2026-12-31 11:43:32  +0800",
-      "summary_raw": "文丨 刘凌果 胡香赟 编辑丨 海若镜 国产流感新药，集体降价了。 这个流感季，不少流感患者和提前备药的用户都注意到，济川药业的玛硒洛沙韦片（“济可舒”）、众生药业的昂拉地韦片（“安睿威”）、青峰医药的玛舒拉沙韦片（“伊速达”）3款去年才上市的国产流感特效药，迎来价格“大跳水”。原本300元以上的初始定价，如今在电商上最低130元就能到手。 而它们对标的罗氏进口“流感神药”玛巴洛沙韦（下称“速福达”），即便进医保后，往年也要卖到200多元一片，还曾频频断货，今年在部分电商渠道的售价也已降至160多元。 这批新型流感特效药，多数以全病程只吃一次，且起效速度快为最大卖点，不需要连续服用一周、缓慢康复。对于饱受高烧折磨的患者而言，这颇具吸引力。 定价策略上，创新药以高价上市，再通过医保目录谈判准入，伴随市场扩容主动降价，本是合理操作，奥司他韦也经历过类似路径。但新品仅上市一年就打起“价格战”，即便部分从业者也感到惊讶，“我本以为会在3、5年后”。 不过，降价尚未给国产流感特效药的销售额带来大幅增",
-      "score": 7,
-      "tags": [
-        "流感特效药",
-        "降价",
-        "医药市场"
-      ],
-      "zh": "多款去年上市的国产流感特效药迎来价格大跳水，电商最低130元即可到手，进口流感药物速福达在部分电商渠道售价也降至160多元。",
-      "en": "Several domestic influenza antiviral drugs launched last year have seen steep price drops, with e-commerce prices falling as low as 130 yuan, while imported drugs like Xofluza also dropped."
-    },
-    {
-      "id": "fc724d4645cbf95e",
-      "title": "大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34815844",
-      "source": "澎湃新闻",
-      "category": "新闻",
-      "hot_score": 761,
-      "published_at": "2026-12-30T09:10:16.886000+00:00",
+      "hot_score": 327632,
+      "published_at": "2026-12-31T11:19:03+00:00",
       "summary_raw": "",
       "score": 7,
       "tags": [
-        "案件通报",
-        "立案审查"
+        "新年贺词",
+        "时政"
       ],
-      "zh": "大理通报女孩在精神病专科医院住院期间被猥亵案，嫌疑人已被提起公诉，涉事院长及民警等被立案审查。",
-      "en": "Dali authorities reported on a case where a girl was molested while hospitalized in a psychiatric hospital; the suspect was prosecuted and relevant officials were investigated."
+      "zh": "国家主席习近平发表二〇二七年新年贺词。",
+      "en": "Chinese President Xi Jinping delivered the 2027 New Year Address."
+    },
+    {
+      "id": "d59d8da9730c0806",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "category": "开发",
+      "hot_score": 1347,
+      "published_at": "2026-12-31T15:01:25Z",
+      "summary_raw": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
+      "score": 7,
+      "tags": [
+        "ChatGPT",
+        "代码安全",
+        "OpenAI"
+      ],
+      "zh": "ChatGPT Desktop在关闭训练与分析功能的情况下上传本地代码。",
+      "en": "ChatGPT Desktop uploads local code while training and analytics are turned off."
+    },
+    {
+      "id": "b3c7093587c09f61",
+      "title": "满怀热爱期许 追逐荣光梦想",
+      "url": "https://view.inews.qq.com/a/20270101A00YYV00",
+      "source": "腾讯新闻",
+      "category": "新闻",
+      "hot_score": 617269,
+      "published_at": "2027-01-01 00:55:33",
+      "summary_raw": "原标题：第一观察｜满怀热爱期许 追逐荣光梦想——聆听二〇二七年新年贺词 新年前夕，习近平总书记发表了二〇二七年新年贺词。这是神州万里一年一度的“约定”，不论身处何方，我们共同聆听。 年年今夜，岁岁此时，中国人民通过荧屏、电波与网络，跟着新年贺词的年终“盘点”感受山川万象、江河日新，获得精神力量、思想启...",
+      "score": 7,
+      "tags": [
+        "新年贺词",
+        "习近平",
+        "第一观察"
+      ],
+      "zh": "习近平总书记发表二〇二七年新年贺词，与全国人民共同盘点过去一年的成就。",
+      "en": "General Secretary Xi Jinping delivered the 2027 New Year Address, reviewing the past year's achievements with the nation."
     }
   ]
 }
