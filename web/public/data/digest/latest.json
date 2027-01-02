@@ -1,97 +1,170 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T11:57:20+08:00",
-  "mode": "ai",
-  "intro": "近期科技与宏观领域动态频传，特斯拉第三代Optimus在球场完成惊艳的穿裆过人首秀；同时，美股以四连跌收官2026年，标普全年仍实现6%的涨幅。",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T11:39:17+08:00",
+  "mode": "rules",
+  "intro": "今天从 467 条去重资讯中选出 10 条，重点关注人工智能、科技、财经。",
   "items": [
     {
-      "id": "ac92e4dcca4f34ea",
-      "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
-      "url": "https://finance.eastmoney.com/a/202701013969814486.html",
-      "source": "东方财富",
-      "category": "财经",
+      "id": "15d0de84236a8e3f",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub Blog",
+      "category": "开发",
       "hot_score": null,
-      "published_at": "",
-      "summary_raw": "",
-      "score": 8,
+      "published_at": "Wed, 30 Dec 2026 16:00:00 +0000",
+      "summary_raw": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "score": 10,
       "tags": [
-        "特斯拉",
-        "Optimus",
+        "人工智能",
+        "开源"
+      ],
+      "zh": "GitHub Blog · 人工智能动态｜Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the ho…",
+      "en": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog ."
+    },
+    {
+      "id": "866a936d2cbc0478",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "2027-01-01T16:08:31-05:00",
+      "summary_raw": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "score": 10,
+      "tags": [
         "人工智能"
       ],
-      "zh": "特斯拉第三代Optimus完成震撼首秀，在球场上展现穿裆过人技巧。",
-      "en": "Tesla's third-generation Optimus made a stunning debut, performing a nutmeg dribble on a soccer field."
+      "zh": "The Verge · 人工智能动态｜Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of th…",
+      "en": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually a…"
     },
     {
-      "id": "555b10235dafea4b",
-      "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
-      "url": "https://wallstreetcn.com/articles/3789302",
-      "source": "华尔街见闻",
-      "category": "财经",
-      "hot_score": 115650,
-      "published_at": "2026-12-31T23:30:41+00:00",
-      "summary_raw": "",
-      "score": 8,
+      "id": "b0c49d2403a8341e",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
+      "category": "开发",
+      "hot_score": null,
+      "published_at": "Tue, 29 Dec 2026 16:00:00 +0000",
+      "summary_raw": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "score": 10,
       "tags": [
-        "美股",
-        "宏观经济",
-        "金融市场"
+        "人工智能"
       ],
-      "zh": "美股四连跌收官2026年，标普全年仍涨6%，美元全年涨超9%。",
-      "en": "U.S. stocks finished 2026 with a four-session losing streak, while the S&P 500 still gained 6% for the year."
+      "zh": "GitHub Blog · 人工智能动态｜The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity …",
+      "en": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and i…"
     },
     {
-      "id": "e4a5f7a85ab4b8f9",
-      "title": "国家主席习近平发表二〇二七年新年贺词",
-      "url": "https://www.cls.cn/detail/2578821",
+      "id": "d69c4eb4108d94bd",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "Fri, 01 Jan 2027 19:01:50 +0000",
+      "summary_raw": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "score": 9,
+      "tags": [
+        "科技"
+      ],
+      "zh": "Ars Technica · 科技动态｜Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "en": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
+    },
+    {
+      "id": "bbd7bb6dbfe833a3",
+      "title": "美伊局势升级！特朗普下令对伊发动新一轮空袭 伊朗强硬回击",
+      "url": "https://www.cls.cn/detail/2579338",
       "source": "财联社",
       "category": "财经",
-      "hot_score": 327632,
-      "published_at": "2026-12-31T11:19:03+00:00",
+      "hot_score": 276039,
+      "published_at": "2027-01-02T00:14:20+00:00",
+      "summary_raw": "①新年伊始，美伊局势骤然升级。美以对伊朗境内多个目标发动袭击，伊朗称已向敌方发射导弹； ②有报道称，美国和以色列此次对伊朗发动的联合军事行动预计将持续数天； ③与此同时，据报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。",
+      "score": 9,
+      "tags": [
+        "财经"
+      ],
+      "zh": "①新年伊始，美伊局势骤然升级。美以对伊朗境内多个目标发动袭击，伊朗称已向敌方发射导弹； ②有报道称，美国和以色列此次对伊朗发动的联合军事行动预计将持续数天； ③与此同时，据报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。",
+      "en": "财联社 · News update from the news desk. ①新年伊始，美伊局势骤然升级。美以对伊朗境内多个目标发动袭击，伊朗称已向敌方发射导弹； ②有报道称，美国和以色列此次对伊朗发动的联…"
+    },
+    {
+      "id": "1fed30412862d47c",
+      "title": "文石 Leaf5+ 电纸书新增“暮山紫”配色发售：Carta 1300 黑白墨水屏面板，1899 元",
+      "url": "https://www.ithome.com/1/050/887.htm",
+      "source": "IT之家",
+      "category": "科技",
+      "hot_score": null,
+      "published_at": "Sat, 02 Jan 2027 03:18:39 GMT",
+      "summary_raw": "IT之家 1 月 2 日消息，文石 Leaf5+ 墨水屏电纸书新增的“暮山紫”配色目前已在京东发售，零售价 1899 元。 京东 BOOX 文石 Leaf5+ 电子书暮山紫配色 1899 元 直达链接 Leaf5+ 整体厚度 4mm，重量 192g，正面配备一块 7 英寸 300 PPI Carta 1300 黑白墨水屏面板（支持手写笔），外覆蚀刻钢化玻璃，配有实体翻页按钮。同时其采用了全新云光屏导光板，号称均匀性达 90%。色温范围覆盖 3000K-5500K。 其他方面，该机搭载“高通八核处理器”，匹配 4GB LPDDR4X RAM 和 64GB 存储空间，搭载 2000mAh 电池。 IT之家附产品参数：",
+      "score": 9,
+      "tags": [
+        "科技"
+      ],
+      "zh": "IT之家 1 月 2 日消息，文石 Leaf5+ 墨水屏电纸书新增的“暮山紫”配色目前已在京东发售，零售价 1899 元。 京东 BOOX 文石 Leaf5+ 电子书暮山紫配色 1899 元 直达链接 Leaf5+ 整体厚度 4mm，重量 192g，正面配备一…",
+      "en": "IT之家 · Technology update from the technology desk. IT之家 1 月 2 日消息，文石 Leaf5+ 墨水屏电纸书新增的“暮山紫”配色目前已在京东发售，零售价 1899 元。 京东 …"
+    },
+    {
+      "id": "e434c4227dcd44f2",
+      "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
+      "url": "https://36kr.com/p/4137839154292482?f=rss",
+      "source": "36氪",
+      "category": "商业",
+      "hot_score": null,
+      "published_at": "2027-01-02 09:00:00  +0800",
+      "summary_raw": "图源/企业 本文约 2400 字，建议阅读 6 分钟 作者丨欧雪 编辑丨袁斯来 机器人除了跳舞,在C端有了个出人预料的用途。又有了新企业。 投资人和从业者，都习惯了在B端给机器人找场景，工厂、仓库、门店、机场。卖设备，算降本账，替掉多少人工，几年回本。这条路逻辑清晰，账也算得过来。 但真正面向C端消费者、由机器人直接提供服务的公司，却相当稀少。 你很难预想，看似小众的按摩机器人是其中少数已经开始往C端走的品类。 据日商环球讯息（GII）数据，2025年全球按摩机械臂市场规模约10.5亿美元，中国占了不小的一块。 赛道里的玩家不少，但路径分化明显：秀域把机器人放进自己的近千家直营店，逻辑是降本，人力成本从50%压到33%；易启未来走B2B2C，把设备卖给养老机构、理疗馆、美容院，由机构面向用户收费。 非常解压选了另一条路。自己研发AI按摩机器人，自己开店，自己运营，自己面对每一个扫码进来的用户。 这家公司于2025年12月成立，2026年6月完成第一轮融资，E Garden、Xirus进场",
+      "score": 9,
+      "tags": [
+        "产业"
+      ],
+      "zh": "图源/企业 本文约 2400 字，建议阅读 6 分钟 作者丨欧雪 编辑丨袁斯来 机器人除了跳舞,在C端有了个出人预料的用途。又有了新企业。 投资人和从业者，都习惯了在B端给机器人找场景，工厂、仓库、门店、机场。卖设备，算降本账，替掉多少人工，几年回本。这条路逻…",
+      "en": "36氪 · Industry update from the business desk. 图源/企业 本文约 2400 字，建议阅读 6 分钟 作者丨欧雪 编辑丨袁斯来 机器人除了跳舞,在C端有了个出人预料的用途。又有了…"
+    },
+    {
+      "id": "9af058e3060e25bf",
+      "title": "利空突袭，AI硬件股暗盘市场全线跳水！英特尔、SK海力士、西部数据、美光科技、迈威尔",
+      "url": "https://www.nbd.com.cn/articles/2027-01-02/4693623.html",
+      "source": "每日经济新闻",
+      "category": "财经",
+      "hot_score": null,
+      "published_at": "2027-01-02T11:33:19+08:00",
       "summary_raw": "",
-      "score": 7,
+      "score": 9,
       "tags": [
-        "新年贺词",
-        "时政"
+        "硬件",
+        "产业"
       ],
-      "zh": "国家主席习近平发表二〇二七年新年贺词。",
-      "en": "Chinese President Xi Jinping delivered the 2027 New Year Address."
+      "zh": "利空突袭，AI硬件股暗盘市场全线跳水！英特尔、SK海力士、西部数据、美光科技、迈威尔",
+      "en": "每日经济新闻 · Hardware update from the news desk. 利空突袭，AI硬件股暗盘市场全线跳水！英特尔、SK海力士、西部数据、美光科技、迈威尔"
     },
     {
-      "id": "d59d8da9730c0806",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "category": "开发",
-      "hot_score": 1347,
-      "published_at": "2026-12-31T15:01:25Z",
-      "summary_raw": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
-      "score": 7,
+      "id": "e6b9c48d9144cf04",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "category": "商业",
+      "hot_score": null,
+      "published_at": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "summary_raw": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "score": 9,
       "tags": [
-        "ChatGPT",
-        "代码安全",
-        "OpenAI"
+        "商业"
       ],
-      "zh": "ChatGPT Desktop在关闭训练与分析功能的情况下上传本地代码。",
-      "en": "ChatGPT Desktop uploads local code while training and analytics are turned off."
+      "zh": "TechCrunch · 商业动态｜Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to re…",
+      "en": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
     },
     {
-      "id": "b3c7093587c09f61",
-      "title": "满怀热爱期许 追逐荣光梦想",
-      "url": "https://view.inews.qq.com/a/20270101A00YYV00",
-      "source": "腾讯新闻",
-      "category": "新闻",
-      "hot_score": 617269,
-      "published_at": "2027-01-01 00:55:33",
-      "summary_raw": "原标题：第一观察｜满怀热爱期许 追逐荣光梦想——聆听二〇二七年新年贺词 新年前夕，习近平总书记发表了二〇二七年新年贺词。这是神州万里一年一度的“约定”，不论身处何方，我们共同聆听。 年年今夜，岁岁此时，中国人民通过荧屏、电波与网络，跟着新年贺词的年终“盘点”感受山川万象、江河日新，获得精神力量、思想启...",
-      "score": 7,
+      "id": "41c6995aca1fd4e4",
+      "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+      "url": "https://www.v2ex.com/t/1269262",
+      "source": "V2EX",
+      "category": "社区",
+      "hot_score": 164,
+      "published_at": "2027-01-01T07:16:52+00:00",
+      "summary_raw": "感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https://freemodel.dev 活动时间：2027 年 1 月 1 日起，限时 3 天。 新的一年，祝各位 V 友新年快乐，代码无 Bug，Token 永远够用！🧧 活动入口：https://freemodel.dev 在本帖评论区留下你的编号。 约 1 小时内到账。",
+      "score": 9,
       "tags": [
-        "新年贺词",
-        "习近平",
-        "第一观察"
+        "社区"
       ],
-      "zh": "习近平总书记发表二〇二七年新年贺词，与全国人民共同盘点过去一年的成就。",
-      "en": "General Secretary Xi Jinping delivered the 2027 New Year Address, reviewing the past year's achievements with the nation."
+      "zh": "感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https:/…",
+      "en": "V2EX · Community update from the community desk. 感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude…"
     }
   ]
 }
